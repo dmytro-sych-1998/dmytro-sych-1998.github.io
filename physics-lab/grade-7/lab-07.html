@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>№ 7 · Тертя ковзання · Дмитро Сич</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f7;color:#163443;font:15px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dae4e7}main,header>div{width:min(1170px,94%);margin:auto}header>div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:15px 0}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:750;line-height:1.25;letter-spacing:-.5px}.brand i{font:34px/44px Arial;background:#087f79;color:white;border-radius:13px;width:44px;text-align:center}small{font-size:12px;color:#627d89;display:block;font-weight:500;letter-spacing:0}a{color:#087770;text-decoration:none;font-weight:650}button,input,textarea,select,.btn{color:inherit;font:inherit;border:1px solid #d8e3e7;background:white;padding:10px 14px;border-radius:10px;min-width:0}button,.btn{cursor:pointer;font-weight:650;font-size:14px}button:hover,a.btn:hover{border-color:#099789;box-shadow:0 2px 9px #124c4815}button:disabled{opacity:.48;cursor:default}.on,.btn{background:#087e77;color:white;border-color:#087e77}h1,h2,h3{line-height:1.2;letter-spacing:-.6px;margin:10px 0}h1{font-size:clamp(24px,3vw,34px)}h2{font-size:21px}h3{font-size:18px}p{margin:8px 0 15px;color:#516e7d}.cap{font-size:12px;color:#087d74;letter-spacing:1.3px;font-weight:750;text-transform:uppercase}.box{border:1px solid #dbe6ea;border-radius:17px;background:white;padding:22px}.night{background:#102e3e;color:white;overflow:hidden;border-radius:18px;position:relative}.night:before{content:"";position:absolute;inset:0;background:linear-gradient(#89dfeb0b 1px,transparent 1px),linear-gradient(90deg,#89dfeb0b 1px,transparent 1px),radial-gradient(ellipse at 70% 50%,#265166,transparent 64%);background-size:25px 25px,25px 25px,auto;pointer-events:none}.night>*{position:relative}.night .cap{color:#72dac5}.night p{color:#c2d6de}footer{margin:30px 0;color:#66808c;font-size:13px}svg{display:block;width:100%}input[type=checkbox],input[type=range]{accent-color:#087e77}textarea{width:100%;min-height:95px}label{display:block;margin:12px 0}button:focus-visible,a:focus-visible{outline:3px solid #eea351} @media(max-width:620px){.brand{font-size:15px}.box{padding:15px}header a{font-size:12px}header>div{gap:6px}.brand i{width:36px;font:26px/36px Arial}body{font-size:14px}}
+</style><header><div><div class="brand"><i>⚛</i><div>Фізична лабораторія<small>Дмитро Сич</small></div></div><a href="../index.html#grade-7">← Каталог робіт</a></div></header><main>
+<style>
+#tabs,#modes,.seg{display:flex;gap:5px;overflow:auto}#tabs{border-bottom:1px solid #d4e0e4;margin:8px 0 18px}#tabs button{border:none;border-bottom:3px solid transparent;background:none;white-space:nowrap;color:#5a7484;border-radius:0}#tabs .on{color:#087f79;border-color:#087f79}#modes{background:#e4edef;border-radius:12px;padding:4px}#modes button{background:none;border:0;padding:8px 12px;font-size:13px}#modes .on{background:white;color:#087f79}.grid{display:grid;grid-template-columns:1.8fr minmax(310px,1fr);gap:17px;align-items:start}.seg button{flex:1;padding:10px 4px}.night{padding:16px}.night button{background:#214554;color:#deedf1;border:1px solid #446775;font-size:12px;padding:7px 11px}.night small{color:#bdd6de}.night svg{max-height:510px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metrics div{padding:11px;background:#f1f6f8;border-radius:10px;font-size:19px;font-weight:bold}.metrics div:last-child,.hint{background:#e4f6f2;color:#08766e}.hint{padding:13px;border-radius:10px;margin-top:12px;font-size:14px}.wide{width:100%}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:left}td,th{padding:11px;border-bottom:1px solid #dfebed}th{font-size:12px;background:#f1f6f8}td button{padding:4px 9px}#journal{margin:18px 0}#chart{max-height:355px}#error{color:#9d431c;font-size:13px}#stage:fullscreen{display:flex;flex-direction:column;justify-content:center}#stage:fullscreen svg{max-height:80vh}#report{white-space:pre-wrap}#journal h3{margin-top:20px} [hidden]{display:none!important}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:10px}.night svg{max-height:440px}#tabs button{padding:9px}#tabs{gap:0}#modes button{font-size:12px}.night .row{gap:6px}}
+@media print{header,#heading,#tabs,#work,#actions,#counter,footer,button,.no{display:none!important}#journal,#report,#graph{display:block!important;border:0;padding:0}main{width:100%}td,th{padding:5px;font-size:11px}.scroll{overflow:visible}#chart{max-height:210px}body{font-size:12px}tr,#graph{break-inside:avoid}}
+</style>
+<div id="heading" style="margin-top:22px"><div class="row"><div class="cap">7 клас · Лабораторна робота № 7</div><div id="modes"><button>Учень</button><button>Демонстрація</button><button>Дослідник</button></div></div><h1>Визначення коефіцієнта тертя ковзання</h1><p>Чому зрушити брусок з місця буває важче, ніж тягнути його рівномірно?</p></div>
+<nav id="tabs"></nav>
+<style>.grid>*{min-width:0}#stage input{width:100%;margin:14px 0;accent-color:#78e5ca}#stage #play{background:#7de3ca;color:#123643;font-size:14px}#stage .row{gap:6px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:64vh}.night #phase{color:#80e2ce;font-size:14px}.seg .on{background:#087e77}summary{cursor:pointer}#report{overflow-wrap:anywhere}#table{font-variant-numeric:tabular-nums}#error{margin-top:8px}select{width:100%}.grid{grid-template-columns:minmax(0,1.8fr) minmax(310px,1fr)}@media(max-width:780px){.grid{grid-template-columns:1fr}}@media print{#graph{break-inside:avoid}#report{white-space:pre-wrap}}</style>
+<div id="work">
+<section class="box" hidden><h2>Що зміниться, якщо подвоїти масу?</h2><p>Дерев’яний брусок масою 200 г тягнуть горизонтально. Передбач, як зміняться сила тертя ковзання та коефіцієнт тертя, якщо покласти на нього ще 200 г. Що слід залишити сталим?</p><label>Моя гіпотеза<textarea id="hyp"></textarea></label><button class="btn" onclick="go(3)">Перевірити прогноз →</button></section>
+<section class="box" hidden><h2>Що показує динамометр?</h2><p>Динамометр вимірює силу тяги. Поки брусок нерухомий, силу тяги врівноважує тертя спокою. Під час розгону сила тяги перевищує силу тертя ковзання.</p><h2>Fтер = Fтяги　за рівномірного ковзання</h2><p>Коли швидкість стала й відмінна від нуля, горизонтальні сили врівноважені. На горизонтальній поверхні за горизонтальної тяги сила нормальної реакції опори N = mg, де m — маса бруска з вантажами.</p><h2>μ = Fтер / N</h2><p>Коефіцієнт тертя безрозмірний. Наприклад, якщо за рівномірного ковзання прилад показує 1,4 Н, а N = 4 Н, то μ = 0,35.</p></section>
+<section class="box" hidden><h2>Обладнання та хід роботи</h2><p>Дерев’яний брусок масою 200 г, три тягарці по 100 г, змінні поверхні й динамометр 0–5 Н з ціною поділки 0,1 Н.</p><ol><li>Вибери дерево та зніми всі додаткові тягарці. Перевір нуль приладу.</li><li>Натисни «Тягнути». Зупини відтворення поблизу початку руху, потім перейди до рівномірного ковзання. Порівняй покази.</li><li>Запиши показ за рівномірного руху. Кінець анімації зберігає останній кадр. У режимі учня самостійно обчисли N та μ.</li><li>Повтори з одним, двома й трьома тягарцями на тій самій поверхні. Порівняй коефіцієнти.</li><li>Зміни поверхню, залишивши масу сталою. Порівняй результати на графіку.</li></ol><details><summary>Як працює модель</summary><p>Сила тяжіння обчислюється за g ≈ 10 Н/кг. Перші 2 с сила тяги зростає до граничного тертя спокою. Наступні 0,4 с тяга стала, брусок розганяється. Далі тяга зменшується до сили тертя ковзання. Останній кадр показує рух зі сталою швидкістю. Довжини на схемі умовні. Для дерева, пластику й гуми задано навчальні значення μ 0,30, 0,20 і 0,50 відповідно. Граничний коефіцієнт тертя спокою в кожному прикладі на 0,10 більший. Це умовні параметри пар матеріалів. Реальні результати залежать від стану поверхонь. Коливання приладу й опір повітря відсутні.</p></details></section>
+<section class="grid">
+<div class="night" id="stage"><div class="row"><b id="phase"></b><button onclick="reset()">↺ Спочатку</button><button onclick="expand()" aria-label="На весь екран">⛶</button></div>
+<svg viewBox="0 0 640 395" id="rig" role="img" aria-label="Динамометр і дерев’яний брусок на горизонтальній поверхні"></svg>
+<div class="row"><small>Час досліду</small><small id="clock"></small></div>
+<input type="range" id="time" aria-label="Час досліду в секундах" value="0" min="0" max="6" step="0.01">
+<div class="row"><button id="play" onclick="toggle()">▶ Тягнути</button><button onclick="seek(2)">Межа спокою</button><button onclick="seek(4)">Рівномірний рух</button></div></div>
+<div class="box"><h2>Керування дослідом</h2><label>Поверхня під бруском<select id="surface" onchange="reset()"><option>Дерево</option><option>Пластик</option><option>Гума</option></select></label>
+<label>Додаткові тягарці по 100 г</label><div class="seg" id="loads"></div>
+<div class="metrics" id="metrics"></div>
+<label><input type="checkbox" id="vectors" checked onchange="paint()"> Показати горизонтальні сили</label>
+<label id="show"><input type="checkbox" id="visible" checked onchange="paint()"> Показати числові значення</label>
+<label id="slow" hidden><input type="checkbox" id="slower"> Уповільнити відтворення в 4 рази</label>
+<div id="manual" hidden><label>Показ приладу, Н<input class="wide" id="force" inputmode="decimal"></label><label>Реакція опори N, Н<input class="wide" id="normal" inputmode="decimal"></label><label>Коефіцієнт μ<input class="wide" id="mu" inputmode="decimal"></label></div>
+<button class="wide btn" onclick="record()">Записати вимірювання</button><div id="error" role="status"></div><div class="hint" id="hint"></div></div></section>
+<section class="box" hidden><h2>Що показує графік?</h2>Для однієї поверхні порівняй силу тертя за загальної маси 200 і 400 г. Потім порівняй різні поверхні за однакового навантаження.</section>
+<section class="box" hidden><h2>Висновки</h2><label>Як залежить сила тертя від N? Наведи два числові приклади. Чи змінюється μ зі зміною маси?<textarea id="result"></textarea></label><label>Чому найбільший показ динамометра не підходить для визначення μ ковзання? Що може вплинути на результат реального досліду?<textarea id="answer"></textarea></label><button class="btn" onclick="go(6)">До звіту →</button></section>
+<section class="box" hidden><div class="row"><input id="student" placeholder="Ім’я та клас (за бажанням)"><button class="btn" onclick="print()">Друк / PDF</button></div></section>
+</div>
+<section id="report" class="box" hidden></section>
+<section id="journal" class="box"><div class="row"><h2>Журнал вимірювань</h2><small id="counter"></small><button id="graphLink" onclick="go(4)">До графіка →</button></div><div id="table" class="scroll"></div>
+<div id="graph" hidden><h3>Залежність сили тертя ковзання від сили нормальної реакції опори</h3><svg viewBox="0 0 620 295" id="chart"></svg><div id="key" class="row"></div><small>Точки відповідають записаним відлікам. Відрізки лише з’єднують точки. Нахил залежності характеризує коефіцієнт тертя.</small></div>
+<div id="actions" class="row" style="margin-top:16px"><button onclick="csv()">Зберегти CSV</button><button onclick="if(confirm('Очистити всі вимірювання?')){rows=[];pending=null;draw()}">Очистити журнал</button><button class="btn" onclick="go(5)">Висновки →</button></div></section>
+<footer>Фізична лабораторія · Дмитро Сич · Версія 0.3 · Дані залишаються у вкладці до перезавантаження.</footer></main>
+<script>
+const $=s=>document.getElementById(s),titles=['Завдання','Теорія','Обладнання','Експеримент','Результати','Висновки','Звіт'],names=['Пружина','Шнур'],col=['#70dfc7','#ffab68'],fmt=v=>String(Math.round(v*10)/10).replace('.',',')
+function select(id,i){[...$(id).children].forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)})}
+function go(i){pause();tab=i;select('tabs',i);[...$('work').children].forEach((s,j)=>s.hidden=i!==j);$('journal').hidden=![3,4,6].includes(i);$('graph').hidden=i===3;$('actions').hidden=i===6;$('graphLink').hidden=i!==3;$('report').hidden=i!==6;draw();$('tabs').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
+function expand(){if(document.fullscreenElement)document.exitFullscreen();else if($('stage').requestFullscreen)$('stage').requestFullscreen().catch(()=>alert('Відкрий файл у звичайній вкладці браузера.'));else alert('Скористайся масштабуванням браузера.')}
+const line=(x,y,X,Y,c,w=1)=>`<path d="M${x} ${y}L${X} ${Y}" stroke="${c}" stroke-width="${w}"/>`,txt=(x,y,t,c='#dfefef',size=14)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="${c}" font-weight="600">${t}</text>`,rect=(x,y,w,h,c,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`
+function csv(){if(!rows.length)return alert('Журнал поки порожній.');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+data().map((r,i)=>[...r,i?'Симуляція':'Джерело'].join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='lab-07.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+let mode=1,tab=3,n=0,t=0,rows=[],pending=null,frame=0,last=0
+const surfaces=['Дерево','Пластик','Гума'],colors=['#007c74','#5054b2','#c15e1c'],coeff=[.3,.2,.5]
+$('tabs').innerHTML=titles.map((x,i)=>'<button onclick="go('+i+')">0'+(i+1)+'　'+x+'</button>').join('')
+$('loads').innerHTML=[0,1,2,3].map(i=>'<button onclick="n='+i+';reset()">'+i+'</button>').join('')
+;[...$('modes').children].forEach((b,i)=>b.onclick=()=>{mode=i;$('visible').checked=i!==0;go(3)})
+function state(j,n,t){
+let N=n+2,mu=coeff[j],peak=(mu+.1)*N,phase=t===0?0:t<=2?1:t<2.4?2:3
+let F=phase<2?peak*t/2:phase===2?peak:mu*N,v=Math.max(0,Math.min(.4,t-2)),s=v*v/2+.4*Math.max(0,t-2.4)
+return {N,mu,peak,phase,F,fr:phase<2?F:mu*N,v,s}
+}
+function pause(){cancelAnimationFrame(frame);frame=0;$('play').textContent=t===6?'↻ Повторити':t?'▶ Далі':'▶ Тягнути'}
+function seek(v){t=v;pause();paint()}
+function reset(){for(let id of ['force','normal','mu'])$(id).value='';seek(0)}
+function toggle(){
+if(frame){pause();return}
+if(t>=6)t=0
+last=performance.now();$('play').textContent='Ⅱ Пауза'
+function tick(now){t=Math.min(6,t+(now-last)/(mode===2&&$('slower').checked?4000:1000));last=now;paint();if(t<6)frame=requestAnimationFrame(tick);else pause()}
+frame=requestAnimationFrame(tick)
+}
+$('time').oninput=e=>seek(+e.target.value)
+const metal='url(#metal)',wood='url(#wood)'
+let base='<defs><linearGradient id="metal" x2="0%" y2="100%"><stop stop-color="#f1fcff"/><stop offset=".45" stop-color="#abbdc7"/><stop offset="1" stop-color="#496e7f"/></linearGradient><linearGradient id="wood" x2="0%" y2="100%"><stop stop-color="#ffd494"/><stop offset="1" stop-color="#c57d3b"/></linearGradient><clipPath id="clip"><rect x="5" y="130" width="630" height="245"/></clipPath></defs>'
+base+=rect(12,13,616,106,'#e9f1ee',12)+txt(134,37,'ДИНАМОМЕТР   •   0–5 Н','#325461',15)+txt(503,37,'Поділка 0,1 Н','#325461',15)
+for(let i=0;i<=50;i++){let x=40+i*11.2;base+=line(x,53,x,i%10===0?81:i%5===0?74:65,'#183644',i%5?1.3:2);if(i%10===0)base+=txt(x,103,i/10,'#173342',17)}
+function arrow(x,y,dx,c,title){if(Math.abs(dx)<1)return '';let end=x+dx,d=Math.sign(dx);return line(x,y,end,y,c,4)+'<path fill="'+c+'" d="M'+end+' '+y+' l'+(-10*d)+' -6v12Z"/>'+txt(x+dx/2,y-10,title,c,15)}
+function paint(){
+let j=$('surface').selectedIndex,{N,mu,peak,phase,F,fr,v,s}=state(j,n,t),x=115+s*111,mark=40+Math.round(F*10)*11.2,show=mode!==0&&$('visible').checked
+$('phase').textContent=['Готово до досліду',t===2?'Граничне тертя спокою':'Тертя спокою','Розгін','Рівномірне ковзання'][phase]
+$('time').value=t;$('clock').textContent=t.toFixed(2).replace('.',',')+' с / 6 с'
+let a=base+line(mark,46,mark,84,'#dc592c',3)+'<path d="M'+mark+' 57l-7 -13h14Z" fill="#dc592c"/>'
+a+=rect(9,310,622,29,[wood,'#8eb9ca','#55717e'][j],3)+rect(9,339,622,8,'#0c2130')+txt(110,375,surfaces[j]+'  •  опора','#dce8eb',16)+txt(480,375,'g ≈ 10 Н/кг','#c7dce4',16)
+for(let i=0;i<20;i++)a+=line(18+i*30,332,35+i*30,316,'#16344433',2)
+a+=rect(x-70,243,140,67,wood,6)+rect(x-70,243,140,7,'#ffdb9d')+txt(x,283,'200 г','#65371a',19)
+for(let i=0;i<n;i++)a+=rect(x-49,220-i*23,98,23,metal)+txt(x,236-i*23,'100 г','#123544',14)
+let d=x+106+F*7
+a+=line(x+70,275,d+197,275,'#dce8ed',3)+rect(d,248,178,54,metal,13)+rect(d+10,254,158,41,'#173c49',9)
+let coil='M'+(d+19-F*7)+' 275'
+for(let i=0;i<22;i++)coil+=' l'+((125+F*7)/22)+' '+(i===0?-10:i%2?20:-20)
+a+='<path d="'+coil+'" stroke="#70deca" stroke-width="3" fill="none"/>'+line(d+144,285,d+157,275,'#70deca',3)+line(d+19-F*7,275,x+70,275,'#c9dbe1',3)+rect(d+193,257,11,36,'#e7a668')
+if($('vectors').checked){a+=arrow(x-5,306,-fr*30,'#ffb172','Fтер')+arrow(x+65,219,F*30,'#7ce7d2','Fтяги')}
+a+=txt(476,157,'v = '+v.toFixed(2).replace('.',',')+' м/с','#c2e9e6',18)
+$('rig').innerHTML=a
+$('metrics').innerHTML=['Загальна маса','Реакція опори N','Сила тяги','μ ковзання'].map((l,i)=>'<div><small>'+l+'</small>'+[N*100+' г',show?N+' Н':'—',show?fmt(F)+' Н':'—',show&&phase===3?fmt(mu):'—'][i]+'</div>').join('')
+$('hint').textContent=['Запусти дослід і простеж, коли брусок зрушить з місця.','Прилад уже показує силу. Чи ковзає брусок?','Швидкість зростає. Чи однакові сили тяги й тертя?','Тепер швидкість стала. Зніми показ і запиши результат.'][phase]
+$('error').textContent='';select('loads',n)
+}
+function draw(){select('modes',mode);$('manual').hidden=mode!==0;$('show').hidden=mode===0;$('slow').hidden=mode!==2;paint();update()}
+function record(){
+pause()
+let j=$('surface').selectedIndex,{phase,F,N,mu}=state(j,n,t)
+if(phase!==3){$('error').textContent='Для вимірювання потрібне рівномірне ковзання. Перемісти повзунок часу далі.';return}
+if(!mode){
+let vals=['force','normal','mu'].map(id=>Number($(id).value.trim().replace(',','.')))
+let bad=vals.findIndex((v,i)=>!Number.isFinite(v)||Math.abs(v-[F,N,mu][i])>1e-6)
+if(bad>=0){$('error').textContent=['Перевір ціну поділки динамометра.','Переведи загальну масу в кілограми й помнож на g.','Поділи силу тертя на N.'][bad];return}}
+let id=j+'-'+n
+rows=rows.filter(r=>r.id!==id);rows.push({id,j,N,F,mu});update();$('error').textContent='Записано · '+surfaces[j]+' · '+N*100+' г'
+}
+function data(){return [['Опора','m, г','N, Н','Fтер, Н','μ'],...rows.map(r=>[surfaces[r.j],r.N*100,r.N,fmt(r.F),fmt(r.mu)])]}
+function update(){
+$('counter').textContent='Записано '+rows.length+' з 12 комбінацій'
+$('table').innerHTML=rows.length?'<table>'+data().map((r,i)=>'<tr>'+r.map(v=>i?'<td>'+v+'</td>':'<th>'+v+'</th>').join('')+(i&&tab!==6?'<td><button aria-label="Видалити запис" onclick="rows.splice('+(i-1)+',1);update()">×</button></td>':'')+'</tr>').join('')+'</table>':'<p>Запиши перший показ динамометра за рівномірного руху.</p>'
+let X=a=>56+102*a,Y=b=>249-82*b,c='#476777',s=txt(43,16,'Fтер, Н',c)+txt(584,288,'N, Н',c)
+for(let i=0;i<=5;i++){s+=line(X(i),29,X(i),249,'#d2e1e6')+txt(X(i),270,i,c,12)+line(56,Y(i/2),566,Y(i/2),'#d2e1e6')+txt(35,Y(i/2)+4,fmt(i/2),c,13)}
+let key=''
+surfaces.forEach((title,j)=>{let a=rows.filter(r=>r.j===j).sort((a,b)=>a.N-b.N),color=colors[j];if(!a.length)return
+key+='<b style="color:'+color+'">'+['●','■','▲'][j]+' '+title+' · μ = '+fmt(a[0].mu)+'</b>'
+s+='<polyline fill="none" stroke="'+color+'" stroke-width="2.5" points="'+a.map(p=>X(p.N)+','+Y(p.F)).join(' ')+'"/>'
+for(let r of a){let x=X(r.N),y=Y(r.F);s+=j===0?'<circle cx="'+x+'" cy="'+y+'" r="5" fill="'+color+'"/>':j===1?rect(x-5,y-5,10,10,color,0):'<path d="M'+x+' '+(y-6)+'l6 12h-12Z" fill="'+color+'"/>'}})
+$('chart').innerHTML=s;$('key').innerHTML=key
+$('report').textContent=['7 клас · Лабораторна робота № 7 · '+new Date().toLocaleDateString('uk-UA'),'Визначення коефіцієнта тертя ковзання',$('student').value,'Дані симуляції. Горизонтальна тяга, g ≈ 10 Н/кг, ціна поділки 0,1 Н. Параметри матеріалів умовні.','Гіпотеза. '+$('hyp').value,rows.length?'Приклад обчислення. μ = '+fmt(rows[0].F)+' Н / '+rows[0].N+' Н = '+fmt(rows[0].mu):'','Висновок. '+$('result').value,'Вибір моменту вимірювання. '+$('answer').value].join('\n')
+}
+$('student').oninput=update;window.onbeforeprint=update;go(3)
+</script></html>
