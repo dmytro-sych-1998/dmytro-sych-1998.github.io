@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Фізична лабораторія · Дмитро Сич</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f7;color:#163443;font:15px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dae4e7}main,header>div{width:min(1170px,94%);margin:auto}header>div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:15px 0}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:750;line-height:1.25;letter-spacing:-.5px}.brand i{font:34px/44px Arial;background:#087f79;color:white;border-radius:13px;width:44px;text-align:center}small{font-size:12px;color:#627d89;display:block;font-weight:500;letter-spacing:0}a{color:#087770;text-decoration:none;font-weight:650}button,input,textarea,select,.btn{color:inherit;font:inherit;border:1px solid #d8e3e7;background:white;padding:10px 14px;border-radius:10px;min-width:0}button,.btn{cursor:pointer;font-weight:650;font-size:14px}button:hover,a.btn:hover{border-color:#099789;box-shadow:0 2px 9px #124c4815}button:disabled{opacity:.48;cursor:default}.on,.btn{background:#087e77;color:white;border-color:#087e77}h1,h2,h3{line-height:1.2;letter-spacing:-.6px;margin:10px 0}h1{font-size:clamp(24px,3vw,34px)}h2{font-size:21px}h3{font-size:18px}p{margin:8px 0 15px;color:#516e7d}.cap{font-size:12px;color:#087d74;letter-spacing:1.3px;font-weight:750;text-transform:uppercase}.box{border:1px solid #dbe6ea;border-radius:17px;background:white;padding:22px}.night{background:#102e3e;color:white;overflow:hidden;border-radius:18px;position:relative}.night:before{content:"";position:absolute;inset:0;background:linear-gradient(#89dfeb0b 1px,transparent 1px),linear-gradient(90deg,#89dfeb0b 1px,transparent 1px),radial-gradient(ellipse at 70% 50%,#265166,transparent 64%);background-size:25px 25px,25px 25px,auto;pointer-events:none}.night>*{position:relative}.night .cap{color:#72dac5}.night p{color:#c2d6de}footer{margin:30px 0;color:#66808c;font-size:13px}svg{display:block;width:100%}input[type=checkbox],input[type=range]{accent-color:#087e77}textarea{width:100%;min-height:95px}label{display:block;margin:12px 0}button:focus-visible,a:focus-visible{outline:3px solid #eea351} @media(max-width:620px){.brand{font-size:15px}.box{padding:15px}header a{font-size:12px}header>div{gap:6px}.brand i{width:36px;font:26px/36px Arial}body{font-size:14px}}
+</style><header><div><div class="brand"><i>⚛</i><div>Фізична лабораторія<small>Дмитро Сич</small></div></div><a href="../index.html#grade-7">← Каталог робіт</a></div></header><main>
+<style>
+#tabs,#modes,.seg{display:flex;gap:5px;overflow:auto}#tabs{border-bottom:1px solid #d4e0e4;margin:8px 0 18px}#tabs button{border:none;border-bottom:3px solid transparent;background:none;white-space:nowrap;color:#5a7484;border-radius:0}#tabs .on{color:#087f79;border-color:#087f79}#modes{background:#e4edef;border-radius:12px;padding:4px}#modes button{background:none;border:0;padding:8px 12px;font-size:13px}#modes .on{background:white;color:#087f79}.grid{display:grid;grid-template-columns:1.8fr minmax(310px,1fr);gap:17px;align-items:start}.seg button{flex:1;padding:10px 4px}.night{padding:16px}.night button{background:#214554;color:#deedf1;border:1px solid #446775;font-size:12px;padding:7px 11px}.night small{color:#bdd6de}.night svg{max-height:510px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metrics div{padding:11px;background:#f1f6f8;border-radius:10px;font-size:19px;font-weight:bold}.metrics div:last-child,.hint{background:#e4f6f2;color:#08766e}.hint{padding:13px;border-radius:10px;margin-top:12px;font-size:14px}.wide{width:100%}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:left}td,th{padding:11px;border-bottom:1px solid #dfebed}th{font-size:12px;background:#f1f6f8}td button{padding:4px 9px}#journal{margin:18px 0}#chart{max-height:355px}#error{color:#9d431c;font-size:13px}#stage:fullscreen{display:flex;flex-direction:column;justify-content:center}#stage:fullscreen svg{max-height:80vh}#report{white-space:pre-wrap}#journal h3{margin-top:20px} [hidden]{display:none!important}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:10px}.night svg{max-height:440px}#tabs button{padding:9px}#tabs{gap:0}#modes button{font-size:12px}.night .row{gap:6px}}
+@media print{header,#heading,#tabs,#work,#actions,#counter,footer,button,.no{display:none!important}#journal,#report,#graph{display:block!important;border:0;padding:0}main{width:100%}td,th{padding:5px;font-size:11px}.scroll{overflow:visible}#chart{max-height:210px}body{font-size:12px}tr,#graph{break-inside:avoid}}
+</style>
+<div id="heading" style="margin-top:22px"><div class="row"><div class="cap">7 клас · Лабораторна робота № 6</div><div id="modes"><button>Учень</button><button>Демонстрація</button><button>Дослідник</button></div></div><h1>Дослідження пружних властивостей тіл</h1><p>Чи кожна пружна деформація підкоряється закону Гука?</p></div>
+<nav id="tabs"></nav>
+<div id="work">
+<section class="box" hidden><h2>Чи подвоїться видовження, якщо подвоїти навантаження?</h2><p>Зроби прогноз окремо для пружини й гумового шнура. Які величини потрібно виміряти для перевірки?</p><label>Моя гіпотеза<textarea id="hyp" placeholder="Я припускаю, що…"></textarea></label><button class="btn" onclick="go(3)">Почати дослід →</button></section>
+<section class="box" hidden><h2>Пружність і закон Гука</h2><p>Якщо тіло після розвантаження відновлює початкову форму й розміри, деформація є пружною. Визнач видовження за різницею двох відліків.</p><h2>x = l − l₀</h2><p>Для нерухомого тягарця модуль сили пружності дорівнює mg. За g ≈ 10 Н/кг кожні 100 г додають 1 Н навантаження.</p><h2>F = kx</h2><p>Для лінійної пружної деформації відношення F/x стале в межах точності вимірювань. Щоб отримати жорсткість у Н/м, переведи видовження в метри. За x = 0 відношення не визначене.</p><button onclick="go(3)">Перевірити →</button></section>
+<section class="box" hidden><h2>Обладнання та хід роботи</h2><p>Штатив, пружина, гумовий шнур, лінійка з поділками через 1 мм і тягарці по 100 г. Нуль шкали суміщено з верхніми мітками.</p><ol><li>Зніми вантаж і перевір початкову довжину.</li><li>Підвісь 100 г та зчитай довжину за нижньою кольоровою міткою. Збільшений фрагмент праворуч показує шкалу для вибраного тіла.</li><li>Запиши вимірювання, зніми вантаж і зафіксуй довжину після розвантаження.</li><li>Повтори для 200, 300 і 400 г, потім зміни тіло. Порівняй графіки.</li></ol><p>У кабінеті перевір кріплення штатива. Тримай руки подалі від підвішених вантажів.</p><details><summary>Припущення моделі</summary><p>Довжина без навантаження 150 мм. Для пружини F = kx, стандартно k = 50 Н/м. Для шнура F = ax + bx², a = 20 Н/м, b = 100 Н/м². Це умовний приклад оборотної нелінійної деформації без калібрування на реальній гумі. Діапазон 0–4 Н. Масами тіл і підвісів нехтуємо. Моделюємо рівновагу без гістерезису та залишкової деформації.</p></details></section>
+<section class="grid">
+<div class="night" id="stage"><div class="row"><small>🟢　Рівновага · симуляція</small><button onclick="mass(0)">↺ Зняти вантаж</button><button onclick="expand()" aria-label="На весь екран">⛶</button></div>
+<svg viewBox="0 0 620 465" id="rig" role="img" aria-label="Пружина й гумовий шнур на штативі, шкала в міліметрах"></svg>
+<div class="row"><button onclick="mass(n-1)">− 100 г</button><button id="which" onclick="pick(1-o)"></button><button onclick="mass(n+1)">+ 100 г</button><small>g ≈ 10 Н/кг</small></div></div>
+<div class="box"><h2>Керування дослідом</h2><p>Об’єкт дослідження</p><div class="seg" id="objects"><button onclick="pick(0)">Пружина</button><button onclick="pick(1)">Шнур</button></div>
+<label>Маса тягарців</label><div class="seg" id="loads"></div>
+<label id="advanced" hidden>Жорсткість пружини · <b id="kv"></b> Н/м<input class="wide" type="range" min="35" max="100" value="50" step="5" id="stiff"></label>
+<div class="metrics" id="metrics"></div>
+<label id="hideLabel"><input type="checkbox" id="visible" checked onchange="draw()"> Показувати числові результати</label>
+<label><input type="checkbox" id="both" onchange="draw()"> Навантажити обидва тіла</label>
+<label id="manual" hidden>Відлік лінійки, мм<input class="wide" inputmode="decimal" id="entry" autocomplete="off"></label>
+<button id="save" class="wide btn" onclick="record()">Записати вимірювання</button><div role="status" id="error"></div><div class="hint" id="hint"></div></div></section>
+<section hidden class="box"><h2>Як читати графік</h2>Порівняй видовження за однакової сили. Перевір, чи однакове відношення F/x для кожного навантаження в межах точності відліку.</section>
+<section class="box" hidden><h2>Висновки</h2><label>Для якого тіла відношення F/x залишалося приблизно сталим? Наведи дві пари значень.<textarea id="result"></textarea></label><label>Чи достатньо відновлення початкової довжини, щоб підтвердити закон Гука? Як перевірити це в кабінеті фізики?<textarea id="answer"></textarea></label><button class="btn" onclick="go(6)">Сформувати звіт →</button></section>
+<section class="box" hidden><div class="row"><input placeholder="Ім’я та клас (за бажанням)" id="student" style="flex:1"><button class="btn" onclick="print()">Друк / PDF</button></div></section>
+</div>
+<section id="report" class="box" hidden></section>
+<section id="journal" class="box"><div class="row"><h2>Журнал вимірювань</h2><small id="counter"></small><button id="graphLink" onclick="go(4)">До графіка →</button></div><div id="table" class="scroll"></div>
+<div id="graph" hidden><h3>Залежність сили пружності від видовження</h3><svg viewBox="0 0 620 295" id="chart"></svg><div id="key" class="row"></div><small>Точки відповідають записаним відлікам. Відрізки лише з’єднують точки. Риска в таблиці означає, що повторний відлік ще не виконано.</small></div>
+<div id="actions" class="row" style="margin-top:16px"><button onclick="csv()">Зберегти CSV</button><button onclick="if(confirm('Очистити всі вимірювання?')){rows=[];pending=null;draw()}">Очистити журнал</button><button class="btn" onclick="go(5)">Висновки →</button></div></section>
+<footer>Фізична лабораторія · Дмитро Сич · Версія 0.2 · Дані зберігаються в цій вкладці до перезавантаження.</footer></main>
+<script>
+const $=s=>document.getElementById(s),titles=['Завдання','Теорія','Обладнання','Експеримент','Результати','Висновки','Звіт'],names=['Пружина','Шнур'],col=['#70dfc7','#ffab68'],fmt=v=>String(Math.round(v*10)/10).replace('.',',')
+let o=1,n=2,k=50,mode=1,tab=3,rows=[],pending=null
+$('tabs').innerHTML=titles.map((t,i)=>'<button onclick="go('+i+')">0'+(i+1)+'　'+t+'</button>').join('')
+$('loads').innerHTML=[0,1,2,3,4].map(i=>'<button onclick="mass('+i+')">'+i*100+' г</button>').join('')
+function select(id,i){[...$(id).children].forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)})}
+function go(i){tab=i;select('tabs',i);[...$('work').children].forEach((s,j)=>s.hidden=i!==j);$('journal').hidden=![3,4,6].includes(i);$('graph').hidden=i===3;$('actions').hidden=i===6;$('graphLink').hidden=i!==3;$('report').hidden=i!==6;draw();$('tabs').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
+function mass(v){n=Math.min(4,Math.max(0,v));draw()}
+function pick(i){o=i;draw()}
+function expand(){if(document.fullscreenElement)document.exitFullscreen();else if($('stage').requestFullscreen)$('stage').requestFullscreen().catch(()=>alert('Відкрий файл у звичайній вкладці браузера.'));else alert('Скористайся масштабуванням браузера.')}
+function L(i,m){return 150+Math.round(i?100*(Math.sqrt(1+m)-1):1000*m/k)}
+$('stiff').oninput=e=>{k=+e.target.value;draw()}
+;[...$('modes').children].forEach((b,i)=>b.onclick=()=>{mode=i;if(i!==2)k=50;$('stiff').value=k;$('visible').checked=i!==0;go(3)})
+const line=(x,y,X,Y,c,w=1)=>`<path d="M${x} ${y}L${X} ${Y}" stroke="${c}" stroke-width="${w}"/>`,txt=(x,y,t,c='#dfefef',size=14)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="${c}" font-weight="600">${t}</text>`,rect=(x,y,w,h,c,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`
+let metal='url(#steel)',base='<defs><linearGradient id="steel"><stop stop-color="#547483"/><stop offset=".38" stop-color="#e5f2f7"/><stop offset=".7" stop-color="#9fbcc8"/><stop offset="1" stop-color="#526e80"/></linearGradient></defs>'
+base+=rect(53,39,13,389,metal)+rect(42,44,455,10,'#a9c2cd')+rect(43,34,34,30,metal)+rect(48,392,24,31,metal)+rect(10,415,143,17,'#557a8b')+rect(10,414,143,6,'#b4cbd2')+rect(266,60,58,326,'#e5eeea')+txt(295,381,'мм','#294550',11)
+for(let j=0;j<=300;j++){let w=j%10===0?11:j%5===0?7:4;base+=line(266,68+j,266+w,68+j,'#34505a',.65)+line(324,68+j,324-w,68+j,'#34505a',.65);if(j%20===0||j===150)base+=txt(295,72+j,j,'#294550',11)}
+base+='<path d="M95 218H523" stroke="#a4c3cf" stroke-dasharray="5 5"/>'+txt(556,221,'l₀ = 150 мм','#c5dce4',13)
+function draw(){
+let l=L(o,n),show=mode&&$('visible').checked,s=base
+for(let i=0;i<2;i++){
+let x=i?404:186,m=i===o||$('both').checked?n:0,y=68+L(i,m),c=col[i]
+s+='<g opacity="'+(o===i||$('both').checked?1:.62)+'">'+txt(x,23,i?'Гумовий шнур':'Пружина',c,16)+rect(x-14,39,28,19,metal)+line(x,55,x,69,'#bbd1d8',4)
+if(i){let w=13*Math.sqrt(150/(y-68));s+=rect(x-w/2,68,w,y-68,'#e58848')+line(x-2,68,x-2,y,'#ffc086',3)+rect(x-11,66,22,5,c)}
+else{let p=(y-80)/15;s+=line(x,68,x-18,74,c,4);for(let j=0;j<15;j++){let a=74+j*p;s+=line(x-18,a,x+18,a+p/2,'#319688',4)+line(x+18,a+p/2,x-18,a+p,c,4)}s+=line(x-18,y-6,x,y,c,4)}
+s+=rect(x-14,y-2,28,5,c)+line(x,y,i?324:266,y,c,1.6)+line(x,y+3,x,y+14,'#bfd2db',3)
+for(let j=0;j<m;j++)s+=rect(x-30,y+13+j*17,60,16,metal)+txt(x,y+25+j*17,'100 г','#193e4e',11)
+s+='</g>'
+}
+let center=Math.round(l/5)*5
+s+=rect(491,258,121,150,'#153b4d',9)+txt(551,280,'Шкала · мм','#b3d6de',13)
+for(let j=-6;j<=6;j++){let y=338+j*8;s+=line(500,y,j%5?512:525,y,'#cedfe7');if(j%5===0)s+=txt(550,y+5,center+j)}
+s+=line(498,338+(l-center)*8,529,338+(l-center)*8,col[o],3)+txt(552,402,names[o],col[o],12)+txt(545,107,'Ціна поділки','#bddae3',13)+txt(545,133,'1 мм','#ffffff',20)
+$('rig').innerHTML=s;$('which').textContent=names[o]+' · '+100*n+' г'
+select('objects',o);select('loads',n);select('modes',mode);$('manual').hidden=mode!==0;$('hideLabel').hidden=mode===0;$('advanced').hidden=mode!==2;$('kv').textContent=k
+$('metrics').innerHTML=['Початкова l₀','Сила F','Довжина l','Видовження x'].map((t,i)=>'<div><small>'+t+'</small>'+['150 мм',n+' Н',show?l+' мм':'—',show?(l-150)+' мм':'—'][i]+'</div>').join('')
+$('entry').value='';$('error').textContent=''
+let ready=pending&&pending.o===o&&(o||pending.k===k)
+$('save').disabled=!n&&!ready;$('save').textContent=n?'Записати вимірювання':'Записати після зняття'
+$('hint').textContent=ready?(n?'Зніми вантаж і запиши довжину після розвантаження.':'Зчитай довжину ще раз. Чи повернулася нижня мітка до початкового положення?'):n?'Прогнозуй, як зміниться видовження, якщо змінити масу вдвічі. У журнал потрапить лише вибране тіло.':'Перевір початкову довжину й додай перший тягарець.'
+update()
+}
+function record(){
+let l=L(o,n)
+if(!mode){let v=Number($('entry').value.replace(',','.'));if(!Number.isInteger(v)||Math.abs(v-l)>1){$('error').textContent='Перевір шкалу й запиши відлік у цілих міліметрах.';return}l=v}
+if(n){let id=[o,n,o?0:k].join('-');pending={id,o,n,k:o?0:k,l,x:l-150};rows=rows.filter(r=>r.id!==id);rows.push(pending)}
+else if(pending){pending.after=l;pending=null}
+draw();$('error').textContent='Запис збережено в журналі.'
+}
+function nameOf(r){return r.o?'Шнур':'Пружина · '+r.k+' Н/м'}
+function data(){return [['Тіло','m, г','F, Н','l₀, мм','l, мм','Після, мм','x, мм','F/x, Н/м'],...rows.map(r=>[nameOf(r),100*r.n,r.n,150,r.l,r.after??'—',r.x,fmt(1000*r.n/r.x)])]}
+function csv(){if(!rows.length)return alert('Журнал поки порожній.');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+data().map(r=>[...r,'Симуляція'].join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='lab-06.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+function update(){
+$('counter').textContent='Базові вимірювання · '+rows.filter(r=>r.o||r.k===50).length+' / 8'
+$('table').innerHTML=rows.length?'<table>'+data().map((r,i)=>'<tr>'+r.map(v=>i?'<td>'+v+'</td>':'<th>'+v+'</th>').join('')+(i&&tab!==6?'<td><button aria-label="Видалити" onclick="if(pending===rows['+(i-1)+'])pending=null;rows.splice('+(i-1)+',1);draw()">×</button></td>':'')+'</tr>').join('')+'</table>':'<p>Додай тягарець і запиши перше вимірювання.</p>'
+let X=x=>44+x*3.85,Y=y=>250-54*y,c='#405e69',s=txt(23,18,'F, Н',c)+txt(564,289,'x, мм',c)
+for(let j=0;j<=140;j+=20)s+=line(X(j),25,X(j),250,'#d6e2e6')+txt(X(j),270,j,c,12)
+for(let i=0;i<=4;i++)s+=line(44,Y(i),583,Y(i),'#dae5e9')+txt(28,Y(i)+4,i,c)
+let keys=''
+for(let a of new Set(rows.map(nameOf))){let group=rows.filter(r=>nameOf(r)===a).sort((u,v)=>u.n-v.n),r=group[0],color=r.o?'#bc591a':r.k===50?'#087e77':'hsl('+r.k*3+',55%,37%)';keys+='<b style="color:'+color+'">● '+a+'</b>';s+='<polyline fill="none" stroke="'+color+'" stroke-width="2.5" points="'+group.map(p=>X(p.x)+','+Y(p.n)).join(' ')+'"/>';for(let p of group)s+='<circle cx="'+X(p.x)+'" cy="'+Y(p.n)+'" r="5" fill="'+color+'"/>'}
+$('chart').innerHTML=s;$('key').innerHTML=keys
+$('report').textContent='7 клас · Лабораторна робота № 6 · '+new Date().toLocaleDateString('uk-UA')+'\nДослідження пружних властивостей тіл\n'+$('student').value+'\n\nДані комп’ютерної симуляції. Поділка 1 мм, g ≈ 10 Н/кг. Модель шнура умовна, без залишкової деформації.\n\nГіпотеза. '+$('hyp').value+'\nВисновок. '+$('result').value+'\nЧи достатньо відновлення довжини для підтвердження закону Гука? '+$('answer').value
+}
+$('student').oninput=update;window.onbeforeprint=update;go(3)
+</script></html>
