@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>№ 3 · Тепловий баланс · Дмитро Сич</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f7;color:#163443;font:15px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dae4e7}main,header>div{width:min(1170px,94%);margin:auto}header>div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:15px 0}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:750;line-height:1.25;letter-spacing:-.5px}.brand i{font:34px/44px Arial;background:#087f79;color:white;border-radius:13px;width:44px;text-align:center}small{font-size:12px;color:#627d89;display:block;font-weight:500;letter-spacing:0}a{color:#087770;text-decoration:none;font-weight:650}button,input,textarea,select,.btn{color:inherit;font:inherit;border:1px solid #d8e3e7;background:white;padding:10px 14px;border-radius:10px;min-width:0}button,.btn{cursor:pointer;font-weight:650;font-size:14px}button:hover,a.btn:hover{border-color:#099789;box-shadow:0 2px 9px #124c4815}button:disabled{opacity:.48;cursor:default}.on,.btn{background:#087e77;color:white;border-color:#087e77}h1,h2,h3{line-height:1.2;letter-spacing:-.6px;margin:10px 0}h1{font-size:clamp(24px,3vw,34px)}h2{font-size:21px}h3{font-size:18px}p{margin:8px 0 15px;color:#516e7d}.cap{font-size:12px;color:#087d74;letter-spacing:1.3px;font-weight:750;text-transform:uppercase}.box{border:1px solid #dbe6ea;border-radius:17px;background:white;padding:22px}.night{background:#102e3e;color:white;overflow:hidden;border-radius:18px;position:relative}.night:before{content:"";position:absolute;inset:0;background:linear-gradient(#89dfeb0b 1px,transparent 1px),linear-gradient(90deg,#89dfeb0b 1px,transparent 1px),radial-gradient(ellipse at 70% 50%,#265166,transparent 64%);background-size:25px 25px,25px 25px,auto;pointer-events:none}.night>*{position:relative}.night .cap{color:#72dac5}.night p{color:#c2d6de}footer{margin:30px 0;color:#66808c;font-size:13px}svg{display:block;width:100%}input[type=checkbox],input[type=range]{accent-color:#087e77}textarea{width:100%;min-height:95px}label{display:block;margin:12px 0}button:focus-visible,a:focus-visible{outline:3px solid #eea351} @media(max-width:620px){.brand{font-size:15px}.box{padding:15px}header a{font-size:12px}header>div{gap:6px}.brand i{width:36px;font:26px/36px Arial}body{font-size:14px}}
+</style><header><div><div class="brand"><i>⚛</i><div>Фізична лабораторія<small>Дмитро Сич</small></div></div><a href="../index.html#grade-8">← Каталог робіт</a></div></header><main>
+<style>
+#tabs,#modes,.seg{display:flex;gap:5px;overflow:auto}#tabs{border-bottom:1px solid #d4e0e4;margin:8px 0 18px}#tabs button{border:none;border-bottom:3px solid transparent;background:none;white-space:nowrap;color:#5a7484;border-radius:0}#tabs .on{color:#087f79;border-color:#087f79}#modes{background:#e4edef;border-radius:12px;padding:4px}#modes button{background:none;border:0;padding:8px 12px;font-size:13px}#modes .on{background:white;color:#087f79}.grid{display:grid;grid-template-columns:1.8fr minmax(310px,1fr);gap:17px;align-items:start}.seg button{flex:1;padding:10px 4px}.night{padding:16px}.night button{background:#214554;color:#deedf1;border:1px solid #446775;font-size:12px;padding:7px 11px}.night small{color:#bdd6de}.night svg{max-height:510px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metrics div{padding:11px;background:#f1f6f8;border-radius:10px;font-size:19px;font-weight:bold}.metrics div:last-child,.hint{background:#e4f6f2;color:#08766e}.hint{padding:13px;border-radius:10px;margin-top:12px;font-size:14px}.wide{width:100%}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:left}td,th{padding:11px;border-bottom:1px solid #dfebed}th{font-size:12px;background:#f1f6f8}td button{padding:4px 9px}#journal{margin:18px 0}#chart{max-height:355px}#error{color:#9d431c;font-size:13px}#stage:fullscreen{display:flex;flex-direction:column;justify-content:center}#stage:fullscreen svg{max-height:80vh}#report{white-space:pre-wrap}#journal h3{margin-top:20px} [hidden]{display:none!important}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:10px}.night svg{max-height:440px}#tabs button{padding:9px}#tabs{gap:0}#modes button{font-size:12px}.night .row{gap:6px}}
+@media print{header,#heading,#tabs,#work,#actions,#counter,footer,button,.no{display:none!important}#journal,#report,#graph{display:block!important;border:0;padding:0}main{width:100%}td,th{padding:5px;font-size:11px}.scroll{overflow:visible}#chart{max-height:210px}body{font-size:12px}tr,#graph{break-inside:avoid}}
+</style>
+<div id="heading" style="margin-top:22px"><div class="row"><div class="cap">8 клас · Лабораторна робота № 3</div><div id="modes"><button>Учень</button><button>Демонстрація</button><button>Дослідник</button></div></div><h1>Тепловий баланс під час змішування води</h1><p>Куди переходить теплота, яку віддає гаряча вода?</p></div>
+<nav id="tabs"></nav>
+<style>
+.grid{grid-template-columns:minmax(0,1.85fr) minmax(310px,1fr)}.grid>*{min-width:0}.night .row{gap:6px}.night #flip{background:#7de3ca;color:#103b42;font-size:14px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:65vh}.night small{color:#cbe3e7}.night b{color:#86e5ce;font-size:14px}#tabs button{white-space:nowrap}.fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fields label{margin:0;font-size:13px}.fields input{width:100%;padding:8px;margin-top:4px}.fields label:last-child{grid-column:1/-1}#error{margin-top:8px;color:#954510}.good{color:#087e77!important}.grid h2{margin-top:0}.seg svg{width:54px;margin:0 auto 3px}#faces button{padding:6px 2px}summary{cursor:pointer}#report{overflow-wrap:anywhere}#stage figure{margin:0}#stage figcaption{color:#c0d6dc;font-size:12px;padding:10px 0;border-top:1px solid #315260}#table{font-variant-numeric:tabular-nums}#compare{gap:12px;display:flex;flex-wrap:wrap;margin:12px 0}#compare div{flex:1;min-width:125px;padding:12px;background:#e9f6f4;border-radius:10px}#compare small{margin-bottom:4px}#material{max-width:100%}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:12px}.night svg{max-height:430px}}@media print{#graph{break-inside:avoid}#chart{max-height:230px}#report{white-space:pre-wrap}#journal h2{font-size:16px}td,th{padding:4px}#graphLink{display:none}}
+</style><style>
+#stage{align-self:start}#stage #run{background:#7ce5cd;color:#123c44;font-size:15px}#stage figcaption{color:#c1d8df;font-size:12px;margin-top:12px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:64vh}#stage input{width:100%;padding:0;accent-color:#7ce5cd}#stage b{font-size:14px}#stage .row{gap:6px}#rig{max-height:590px}#panel h2{margin-top:0}#panel label{font-size:14px;margin:8px 0 5px}#panel select,#panel input[type=range]{width:100%;padding:6px}#panel input[type=range]{padding:0}.bath{padding:10px 13px 7px;margin:9px 0;border-radius:12px;background:#e6f5fc;color:#18597d}.hot{background:#fff1e5;color:#974818}.bath input[type=range]{accent-color:#2282ac}.hot input[type=range]{accent-color:#c36027}.bath output{font-weight:700}.bath .row{gap:4px}.metrics{margin:10px 0}.metrics div{font-size:17px}#manual label{display:block}#manual input{padding:7px;width:100%}#manual{margin-bottom:10px}#comparison,.eq{background:#e9f6f3;border-radius:12px;padding:14px;color:#145e5a;margin:15px 0}.eq{font-size:18px;font-weight:650}li{margin-bottom:9px}#error{font-size:13px}#key{font-size:13px;font-weight:600}#chart{max-height:300px}summary{cursor:pointer}#plotPick{max-width:100%}#table{font-size:13px}td,th{padding:8px}.no{display:block}
+@media(max-width:470px){#stage .row button{font-size:12px;padding:8px}#stage #run{font-size:13px}#stage{padding:9px}.night svg{min-height:0}}@media print{#table td,#table th{font-size:9px;padding:4px}#table table{white-space:normal}.no{display:none!important}}
+</style>
+<div id="work">
+<section class="box" hidden><h2>Чи вийде 50 °C?</h2><p>У калориметрі 100 г води за температури 20 °C. Додай 100 г води за 80 °C. Тепер повтори дослід, збільшивши лише масу холодної води до 200 г. Що станеться з температурою суміші?</p><p>Мета — порівняти кількість теплоти, яку віддала гаряча вода, із кількістю теплоти, яку отримала холодна вода, та пояснити можливу різницю.</p><label>Моя гіпотеза<textarea id="hyp" placeholder="Як вплинуть маси порцій і нагрівання посудини?"></textarea></label><button class="btn" onclick="preset(100);go(3)">Почати з рівних мас →</button></section>
+<section class="box" hidden><h2>Як скласти тепловий баланс?</h2><p>Гаряча вода охолоджується, а холодна нагрівається. Для обох порцій води приймаємо c = 4200 Дж/(кг·°C). Під час обчислень переведи грами в кілограми. Обидві кількості теплоти записуємо як додатні величини.</p>
+<div class="eq">Qвідд = c · mг · (tг − t)<br>Qотр = c · mх · (t − tх)</div>
+<p>В ізольованій системі з нехтовно малою теплоємністю посудини Qвідд = Qотр. Звідси знаходимо температуру суміші.</p><div class="eq">t = (mг · tг + mх · tх) / (mг + mх)</div>
+<p>Якщо обидві порції мають однакову масу, ця формула дає середнє арифметичне. За різних мас температура суміші ближча до початкової температури більшої порції.</p>
+<h3>Яку роль відіграє калориметр?</h3><p>Посудина спочатку має температуру холодної води. Її теплоємність C показує, скільки енергії потрібно, щоб нагріти її на 1 °C.</p><div class="eq">Qвідд = Qотр + C · (t − tх) + Qдовк</div><p>Qдовк — теплота, що перейшла до навколишнього середовища. Відлік термометра округлено до 0,1 °C, тому невелика різниця між розрахунками можлива й без тепловтрат.</p><button onclick="go(3)">Перевірити на досліді →</button></section>
+<section class="box" hidden><h2>Обладнання і хід роботи</h2><p>Віртуальна установка містить калориметр із холодною водою, мензурку з гарячою водою та два температурні датчики. Датчики відстежують теплішу й холоднішу частини суміші. Цифрові покази наведено з кроком 0,1 °C. Для шкал об’єму прийнято 1 г води ≈ 1 мл.</p><ol>
+<li>Вибери ідеальну ізоляцію, по 100 г води, температури 20 і 80 °C. Спрогнозуй кінцеву температуру.</li>
+<li>Натисни «Змішати». Простеж, як зближуються покази датчиків. Для порівняння дослідів фіксуй показ на 30-й секунді модельного часу.</li>
+<li>Обчисли Qвідд і Qотр у джоулях за округленим кінцевим показом. Додай дослід до журналу.</li>
+<li>Зміни лише масу холодної води до 200 г і повтори дослід.</li>
+<li>Залиш маси й температури незмінними. Спершу врахуй нагрівання посудини, потім додай теплообмін із довкіллям. Поясни різницю між Qвідд і Qотр.</li></ol>
+<details><summary>Як працює модель</summary><p>Переливання показано схематично. Відлік часу починається після нього. Використовуємо дві частини системи з теплоємностями H = c·mг і K = c·mх + C. Друга частина включає посудину. Усередині системи різниця температур згасає експоненційно зі сталою часу 2,5 с. Для теплообміну з кімнатою обидві частини втрачають енергію за законом Ньютона з однаковим відносним коефіцієнтом k, кімната має 20 °C.</p><p>Середньозважена температура T змінюється за законом T = 20 + (T₀ − 20)exp(−kτ), де T₀ = (Htг + Ktх)/(H + K). Різниця показів Δ = (tг − tх)exp(−(0,4 + k)τ). Тоді датчики показують T + KΔ/(H + K) і T − HΔ/(H + K). На 30-й секунді різниця менша за 0,001 °C, тому як спільний відлік беремо округлену T. За наявності втрат суміш продовжує охолоджуватися. Це внутрішня рівновага з точністю приладу, а не рівновага з кімнатою.</p><p>У стандартних режимах C = 0 або 84 Дж/°C, k = 0 або 0,002 с⁻¹. Випаровування й теплоємність датчиків не враховано. Параметри ілюстративні.</p></details>
+<p>Під час реального досліду температуру води й порядок дій визначає вчитель. Не перенось налаштування симуляції автоматично на роботу з гарячою водою.</p><button onclick="go(3)">До установки →</button></section>
+<section class="grid">
+<div class="night" id="stage"><div class="row"><b id="state"></b><button onclick="reset()">↺ Спочатку</button><button onclick="expand()" aria-label="На весь екран">⛶</button></div>
+<svg id="rig" viewBox="0 0 700 580" role="img" aria-label="Калориметр, мензурка, датчики температури та графік теплообміну"></svg>
+<div class="row"><small>Час після переливання</small><small id="clock"></small></div><input type="range" min="0" max="30" step="0.1" id="time" value="0" aria-label="Час після переливання, с" oninput="seek(+this.value)">
+<div class="row"><button id="run" onclick="play()">▶ Змішати</button><button onclick="seek(30)">До 30 с</button><button id="speed" onclick="slower()">Швидкість ×4</button></div>
+<figcaption>Блакитна крива — холодніша частина, помаранчева — тепліша. Після переливання обидва датчики відстежують температуру в калориметрі. Кольори води умовні.</figcaption></div>
+<aside class="box" id="panel"><h2>Керування дослідом</h2>
+<div class="bath"><b>Холодна вода</b><label class="row" for="mc">Маса <output id="v0"></output></label><input type="range" min="50" max="250" step="25" value="100" id="mc" oninput="reset()"><label class="row" for="tc">Температура <output id="v1"></output></label><input type="range" min="20" max="35" step="5" value="20" id="tc" oninput="reset()"></div>
+<div class="bath hot"><b>Гаряча вода</b><label class="row" for="mh">Маса <output id="v2"></output></label><input type="range" min="50" max="250" step="25" value="100" id="mh" oninput="reset()"><label class="row" for="th">Температура <output id="v3"></output></label><input type="range" min="50" max="90" step="5" value="80" id="th" oninput="reset()"></div>
+<label for="env">Умови теплообміну</label><select id="env" onchange="setEnv()"><option>Ідеальна ізоляція · C = 0</option><option>Ізоляція · C = 84 Дж/°C</option><option>Посудина й втрати в кімнату</option><option disabled>Власні параметри</option></select>
+<div id="research" hidden><label class="row" for="cap">C, Дж/°C <output id="cv"></output></label><input id="cap" type="range" min="0" max="210" step="21" value="0" oninput="custom()"><label class="row" for="leak">k, с⁻¹ <output id="kv"></output></label><input id="leak" type="range" min="0" max="4" step="1" value="0" oninput="custom()"></div>
+<div id="metrics" class="metrics"></div>
+<div id="studentTask" hidden><label>Мій прогноз, °C<input class="wide" id="prediction" inputmode="decimal"></label><div id="manual"><label>Температура через 30 с, °C<input id="finalT" inputmode="decimal"></label><label>Гаряча вода віддала, Дж<input id="give" inputmode="decimal"></label><label>Холодна вода отримала, Дж<input id="take" inputmode="decimal"></label></div></div>
+<button class="wide btn" style="margin-top:12px" onclick="record()">Записати дослід</button><div role="status" id="error"></div><div class="hint" id="hint"></div></aside></section>
+<section class="box" hidden><h2>Тепловий баланс</h2><div id="comparison"></div><p>ΔQ у таблиці — різниця Qвідд − Qотр за показом термометра. Вона враховує енергію, передану посудині й довкіллю, а також вплив округлення.</p><button onclick="go(3)">← До установки</button></section>
+<section class="box" hidden><h2>Висновки</h2><label>Порівняй досліди з однаковими й різними масами води. Коли можна взяти середнє арифметичне температур?<textarea id="result"></textarea></label><label>Чому віддана й отримана водою кількості теплоти можуть відрізнятися? Наведи приклад із журналу.<textarea id="answer"></textarea></label><button class="btn" onclick="go(6)">Сформувати звіт →</button></section>
+<section class="box" hidden><div class="row"><input id="student" placeholder="Ім’я та клас (за бажанням)"><button class="btn" onclick="print()">Друк / PDF</button></div></section>
+</div>
+<section id="report" class="box" hidden></section>
+<section id="journal" class="box"><div class="row"><h2>Журнал вимірювань</h2><small id="counter"></small><button id="graphLink" onclick="go(4)">До графіка →</button></div><div id="table" class="scroll"></div>
+<div id="graph" hidden><h3>Температура води під час теплообміну</h3><div class="no"><label>Дослід для графіка <select id="plotPick" onchange="plotReport()"></select></label></div><svg id="chart" viewBox="0 0 660 250"></svg><div id="key"></div><p id="insight"></p></div><div id="actions" class="row" style="margin-top:16px"><button onclick="csv()">Зберегти CSV</button><button onclick="if(confirm('Очистити всі вимірювання?')){rows=[];draw()}">Очистити журнал</button><button class="btn" onclick="go(5)">Висновки →</button></div></section>
+<footer>Фізична лабораторія · Дмитро Сич · Версія 0.9 · Дані залишаються у вкладці до перезавантаження.</footer></main>
+<script>
+const $=s=>document.getElementById(s),titles=['Завдання','Теорія','Обладнання','Експеримент','Результати','Висновки','Звіт'],fmt=v=>String(Math.round(v*10)/10).replace('.',',')
+function select(id,i){[...$(id).children].forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)})}
+function go(i){pause();tab=i;select('tabs',i);[...$('work').children].forEach((s,j)=>s.hidden=i!==j);$('journal').hidden=![3,4,6].includes(i);$('graph').hidden=i===3;$('actions').hidden=i===6;$('graphLink').hidden=i!==3;$('report').hidden=i!==6;draw();$('tabs').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
+function expand(){if(document.fullscreenElement)document.exitFullscreen();else if($('stage').requestFullscreen)$('stage').requestFullscreen().catch(()=>alert('Відкрий файл у звичайній вкладці браузера.'));else alert('Скористайся масштабуванням браузера.')}
+const line=(x,y,X,Y,c,w=1)=>`<path d="M${x} ${y}L${X} ${Y}" stroke="${c}" stroke-width="${w}"/>`,txt=(x,y,t,c='#dfefef',size=14)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="${c}" font-weight="600">${t}</text>`,rect=(x,y,w,h,c,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`
+function csv(){if(!rows.length)return alert('Журнал поки порожній.');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+data().map((r,i)=>[...r,i?'Симуляція':'Джерело'].join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='lab-03.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+let tab=3,mode=1,rows=[],phase='ready',t=0,pour=0,frame=0,last=0,speed=4,selected=0
+const ids=['mc','tc','mh','th','cap','leak'],fixed=(v,n=1)=>Number(v).toFixed(n).replace('.',','),num=s=>Number(String(s).trim().replace(',','.')),energy=x=>Math.round(x*100)/100,pretty=x=>String(energy(x)).replace('.',',')
+function model(mc,tc,mh,th,C,k){
+let H=4.2*mh,K=4.2*mc+C,T0=(H*th+K*tc)/(H+K)
+return {mc,tc,mh,th,C,k,H,K,T0,key:[mc,tc,mh,th,C,k].join(':')}}
+function state(r,s){
+let {H,K,T0,tc,th,C,k}=r,T=20+(T0-20)*Math.exp(-k*s),d=(th-tc)*Math.exp(-(.4+k)*s),cold=T-H*d/(H+K),hot=T+K*d/(H+K)
+return {T,cold,hot,room:(H+K)*(T0-T),cup:C*(cold-tc)}}
+function result(r){
+let e=state(r,30),T=Math.round(e.T*10+1e-9)/10,give=energy(r.H*(r.th-T)),take=energy(4.2*r.mc*(T-r.tc))
+return {...r,...e,T,give,take,diff:energy(give-take)}}
+function current(){return model(...ids.map((id,i)=>+$(id).value/(i===5?1000:1)))}
+$('tabs').innerHTML=titles.map((s,i)=>'<button onclick="go('+i+')">0'+(i+1)+'　'+s+'</button>').join('')
+;[...$('modes').children].forEach((b,i)=>b.onclick=()=>{if(mode!==i){mode=i;if(mode!==2&&$('env').selectedIndex===3){$('env').selectedIndex=0;setEnv()}else reset()}go(3)})
+function message(s,ok=false){$('error').textContent=s;$('error').className=ok?'good':''}
+function preset(m){ids.forEach((id,i)=>$(id).value=[m,20,100,80,0,0][i]);$('env').selectedIndex=0;reset()}
+function setEnv(){let e=$('env').selectedIndex;if(e===3)return;$('cap').value=e?84:0;$('leak').value=e===2?2:0;reset()}
+function custom(){let {C,k}=current();$('env').selectedIndex=!C&&!k?0:C===84&&!k?1:C===84&&k===.002?2:3;reset()}
+function reset(){
+cancelAnimationFrame(frame);t=pour=0;phase='ready';for(let id of ['prediction','finalT','give','take'])$(id).value='';message('');draw()}
+function allow(){
+let a=$('prediction').value.trim(),x=num(a)
+if(mode===0&&(!a||!Number.isFinite(x)||x<0||x>100)){message('Спершу запиши прогноз температури від 0 до 100 °C.');$('prediction').focus();$('time').value=0;return false}
+message('');return true}
+function pause(){if(phase==='moving'){cancelAnimationFrame(frame);phase='paused';paint()}}
+function seek(s){if(!allow())return;cancelAnimationFrame(frame);pour=1;t=s;phase=s===30?'done':'paused';paint()}
+function slower(){speed=speed===4?1:4;$('speed').textContent='Швидкість ×'+speed}
+function play(){
+if(phase==='moving'){pause();return}
+if(!allow())return
+if(phase==='done')t=pour=0
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){seek(30);return}
+phase='moving';last=performance.now();frame=requestAnimationFrame(tick);paint()}
+function tick(now){
+if(phase!=='moving')return
+let dt=Math.max(0,Math.min(.08,(now-last)/1000));last=now
+if(pour<1)pour=Math.min(1,pour+dt/2.6);else t=Math.min(30,t+dt*speed)
+if(t===30)phase='done';else frame=requestAnimationFrame(tick)
+paint()}
+const cool='#65cbff',warm='#ffae75',clamp=a=>Math.max(0,Math.min(1,a)),ease=a=>a*a*(3-2*a)
+function plot(r,end,dark){
+let X=x=>51+x*19.6,Y=a=>209-(a-10)*2.22,c=dark?'#c2dce8':'#395565',grid=dark?'#335769':'#d2e2ea',s=''
+for(let a=10;a<=90;a+=20)s+=line(51,Y(a),639,Y(a),grid)+txt(30,Y(a)+5,a,c,14)
+for(let i=0;i<=30;i+=5)s+=line(X(i),26,X(i),209,grid)+txt(X(i),229,i,c,14)
+s+=txt(29,16,'°C',c,14)+txt(618,247,'Час, с',c,14)
+for(let key of ['hot','cold']){
+let path='',color=key==='hot'?(dark?warm:'#bc521d'):(dark?cool:'#1266a4')
+for(let i=0;i<Math.ceil(end*4);i++){let a=i/4;path+=X(a).toFixed(1)+','+Y(state(r,a)[key]).toFixed(2)+' '}
+let y=Y(state(r,end)[key]);path+=X(end)+','+y
+s+='<polyline points="'+path+'" fill="none" stroke="'+color+'" stroke-width="3" '+(key==='hot'?'stroke-dasharray="8 4"':'')+'/><circle cx="'+X(end)+'" cy="'+y+'" r="4" fill="'+color+'"/>'}
+return s}
+function thermometer(x,T,c,label){
+let y=307-2.4*T
+let s=txt(x,27,label,c,16)+rect(x-49,40,98,42,'#20485a',10)+txt(x,68,fixed(T)+' °C',c,19)+rect(x-25,92,50,232,'#dfebeb',20)+rect(x-14,99,9,209,'#bbcbd1')+rect(x-14,y,9,309-y,c,3)+'<circle cx="'+(x-9.5)+'" cy="307" r="12" fill="'+c+'"/>'
+for(let j=10;j<=80;j+=5){let v=307-j*2.4;s+=line(x-3,v,x+(j%10?2:6),v,'#294b5b',1.2);if(j%10===0)s+=txt(x+15,v+4,j,'#153342',11)}
+return s}
+const defs='<defs><linearGradient id="steel"><stop stop-color="#7797a6"/><stop offset=".32" stop-color="#dfedef"/><stop offset=".69" stop-color="#9bb3c0"/><stop offset="1" stop-color="#537487"/></linearGradient><linearGradient id="water" x2="0%" y2="100%"><stop stop-color="#56bde6"/><stop offset="1" stop-color="#256c98"/></linearGradient></defs>'
+function scene(r,time,progress){
+let e=state(r,time),done=time===30,ct=done?result(r).T:e.cold,ht=done?ct:e.hot
+let f=clamp((progress-.25)/.5),lift=ease(clamp(progress/.25))-ease(clamp((progress-.75)/.25)),x=431-103*lift,y=153-30*lift
+let W=108,H=170,h0=r.mh*.60,area=h0*W*(1-f),full=area>=W*H/2,slope=full?2*(H-area/W)/W:H*H/(2*Math.max(.0001,area)),angle=Math.atan(slope)*180/Math.PI*lift
+let fluidPath
+if(f===0){let b=Math.tan(angle*Math.PI/180),a=H-h0-W*b/2;fluidPath=b*W<=2*h0?'M0 '+a+' L108 '+(2*(H-h0)-a)+'V170H0Z':'M0 '+(H-Math.sqrt(2*area*b))+'L'+Math.sqrt(2*area/b)+' 170H0Z'}
+else fluidPath=full?'M0 0L108 '+(W*slope)+'V170H0Z':'M0 0L'+(2*area/H)+' 170H0Z'
+let V=r.mc+f*r.mh,yw=323-.278*V
+let s=defs+thermometer(66,ct,cool,'Датчик 1')+thermometer(634,ht,warm,'Датчик 2')
+s+=rect(118,329,456,9,'#668698')+rect(134,168,222,161,'url(#steel)',10)+rect(146,167,198,156,'#133849',5)+rect(146,yw,198,323-yw,'url(#water)',1)
+let hotHeight=.278*r.mh*f*Math.exp(-.4*time)
+if(hotHeight>0)s+='<rect x="146" y="'+yw+'" width="198" height="'+hotHeight+'" fill="'+warm+'" opacity=".72"/>'
+s+=line(146,yw,344,yw,'#b6f3ff',2)
+for(let v=100;v<=500;v+=100){let Y=323-.278*v;s+=line(146,Y,159,Y,'#d9f3fc',2)+txt(178,Y+4,v,'#edfaff',12)}
+s+=line(213,149,213,316,'#cae9f1',5)+rect(207,302,12,16,cool,4)
+
+if(progress===1)s+=line(290,151,290,307,'#ffdfc9',5)+rect(284,297,12,14,warm,4)
+if(f>0&&f<1)s+='<path d="M'+x+' '+y+' Q'+(x-30)+' '+(y+15)+' '+(x-28)+' '+(yw+4)+'" stroke="'+warm+'" fill="none" stroke-width="8" stroke-linecap="round"/>'
+if(f===1)fluidPath='M0 0';s+='<g transform="translate('+x+' '+y+') rotate('+(-angle)+')"><path d="'+fluidPath+'" fill="'+warm+'" opacity=".77"/><path d="M-9 -1L0 5V170H108V0H117" fill="none" stroke="#b8dce9" stroke-width="4" stroke-linejoin="round"/>'
+for(let v=50;v<=250;v+=50){let Y=170-.6*v;s+=line(87,Y,108,Y,'#dceef5',2)+txt(68,Y+4,v,v<r.mh&&progress===0?'#5d361d':'#e5f5ff',12)}
+s+='</g>';if(progress===0)s+=line(462,131,462,311,'#ffdfc9',5)+rect(456,301,12,14,warm,4)
+s+=txt(245,359,'Калориметр · '+Math.round(V)+' мл','#e5f4f7',16)+txt(484,359,'Мензурка · '+Math.round(r.mh*(1-f))+' мл','#e5f4f7',15)
+if(progress===0||progress===1)s+=txt(347,29,done?'Спільний відлік · '+fixed(ct)+' °C':progress===0?'До змішування':'Теплообмін','#bdeade',18)
+s+='<g transform="translate(42 369) scale(.9 .82)">'+plot(r,time,true)+'</g>'
+return s}
+function paint(){
+let r=current(),done=phase==='done',a=result(r)
+$('state').textContent=phase==='ready'?'Підготовка':phase==='paused'?'Пауза':done?'Відлік через 30 с':pour<1?'Переливання':'Теплообмін'
+$('run').textContent=phase==='moving'?'Ⅱ Пауза':phase==='paused'?'▶ Далі':done?'↻ Повторити':'▶ Змішати'
+$('rig').innerHTML=scene(r,t,pour);$('time').value=t;$('clock').textContent=fixed(t)+' с / 30 с'
+$('prediction').disabled=phase!=='ready'
+$('metrics').innerHTML=['Віддано водою','Отримано водою'].map((name,i)=>'<div><small>'+name+'</small>'+(done&&mode!==0?pretty(i?a.take:a.give)+' Дж':'—')+'</div>').join('')
+$('hint').textContent=mode===0?'Введи спільний відлік до 0,1 °C. Кількість теплоти можна округлити до цілого джоуля.':done?'ΔQ за відліком = '+pretty(a.diff)+' Дж. За моделлю посудина отримала '+fixed(a.cup)+' Дж, довкілля — '+fixed(a.room)+' Дж.':'Зміни лише одну величину й повтори змішування. Налаштування нового досліду не стирають журнал.'
+}
+function draw(){
+select('modes',mode);$('research').hidden=mode!==2;$('studentTask').hidden=mode!==0
+let r=current();[r.mc+' г',r.tc+' °C',r.mh+' г',r.th+' °C'].forEach((v,i)=>$('v'+i).textContent=v)
+$('cv').textContent=r.C;$('kv').textContent=fixed(r.k,3);paint();update()}
+function record(){
+if(phase!=='done')return message('Дочекайся відліку через 30 секунд.')
+let a=result(current())
+if(!mode){
+for(let [id,v,hint] of [['finalT',a.T,'Перевір показ датчиків через 30 с.'],['give',a.give,'Qвідд = 4200 · mг · (tг − t). Масу переведи в кг.'],['take',a.take,'Qотр = 4200 · mх · (t − tх). Масу переведи в кг.']]){
+let value=$(id).value.trim(),x=num(value);if(!value||!Number.isFinite(x)||Math.abs(x-v)>(id==='finalT'?1e-7:.500001)){message(hint);$(id).focus();return}}}
+if(rows.some(r=>r.key===a.key))return message('Такий дослід уже записано. Зміни параметр для порівняння.')
+a.predict=mode===0?num($('prediction').value):null;rows.push(a);selected=rows.length-1;update();message('Записано · '+fixed(a.T)+' °C'+(a.predict===null?'':'. Відхилення від прогнозу '+fixed(Math.abs(a.predict-a.T))+' °C'),true)}
+function data(){return [['№','mх, г','tх, °C','mг, г','tг, °C','C, Дж/°C','k, с⁻¹','t, °C','Qвідд, Дж','Qотр, Дж','ΔQ, Дж','Прогноз, °C'],...rows.map((r,i)=>[i+1,r.mc,r.tc,r.mh,r.th,r.C,fixed(r.k,3),fixed(r.T),pretty(r.give),pretty(r.take),pretty(r.diff),r.predict===null?'—':fixed(r.predict)])]}
+function plotReport(){
+selected=Math.max(0,$('plotPick').selectedIndex);let a=rows[selected];$('chart').innerHTML=a?plot(a,30,false):'';$('chart').style.display=a?'block':'none'
+$('key').innerHTML=a?'<span style="color:#1266a4">━ Холодніша частина</span>　<span style="color:#ac501d">┅ Тепліша частина</span>':''
+$('insight').textContent=a?'Дослід № '+(selected+1)+'. Температура через 30 с — '+fixed(a.T)+' °C. Різниця за відліком '+pretty(a.diff)+' Дж. У моделі посудині передано '+fixed(a.cup)+' Дж, довкіллю — '+fixed(a.room)+' Дж. Розбіжність від округлення — '+fixed(a.diff-a.cup-a.room)+' Дж.':'Запиши дослід для побудови графіка.'
+$('report').textContent=['8 клас · Лабораторна робота № 3 · '+new Date().toLocaleDateString('uk-UA'),'Тепловий баланс під час змішування води',$('student').value,'Дані симуляції. c = 4200 Дж/(кг·°C), крок відліку 0,1 °C. Кімната 20 °C. Час вимірювання 30 с.','Гіпотеза. '+$('hyp').value,a?'Приклад № '+(selected+1)+'. Qвідд = 4200 · '+fixed(a.mh/1000,3)+' · ('+a.th+' − '+fixed(a.T)+') = '+pretty(a.give)+' Дж. Qотр = 4200 · '+fixed(a.mc/1000,3)+' · ('+fixed(a.T)+' − '+a.tc+') = '+pretty(a.take)+' Дж.':'','Висновки. '+$('result').value,'Розбіжність. '+$('answer').value].join('\n')}
+function update(){
+$('counter').textContent='Дослідів · '+rows.length
+$('table').innerHTML=rows.length?'<table>'+data().map((r,i)=>'<tr>'+r.map(v=>i?'<td>'+v+'</td>':'<th>'+v+'</th>').join('')+(i&&tab!==6?'<td><button aria-label="Видалити рядок" onclick="rows.splice('+(i-1)+',1);update()">×</button></td>':'')+'</tr>').join('')+'</table>':'<p>Змішай воду й запиши перше вимірювання.</p>'
+$('plotPick').innerHTML=rows.map((r,i)=>'<option>№ '+(i+1)+' · '+r.mc+' + '+r.mh+' г · '+fixed(r.T)+' °C</option>').join('')
+$('plotPick').selectedIndex=Math.min(selected,rows.length-1);plotReport()
+let latest=rows.at(-1),pair=latest&&rows.slice(0,-1).reverse().find(r=>['mc','tc','mh','th','C','k'].filter(k=>r[k]!==latest[k]).length===1)
+$('comparison').textContent=pair?'Досліди № '+(rows.indexOf(pair)+1)+' і № '+rows.length+' відрізняються одним параметром. Температура через 30 с змінилася з '+fixed(pair.T)+' до '+fixed(latest.T)+' °C. Різниця ΔQ змінилася з '+pretty(pair.diff)+' до '+pretty(latest.diff)+' Дж.':'Зміни лише один параметр та запиши ще один дослід для порівняння.'
+}
+$('student').oninput=plotReport;window.onbeforeprint=plotReport;go(3)
+</script></html>

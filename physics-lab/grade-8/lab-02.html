@@ -1,0 +1,156 @@
+<!DOCTYPE html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>№ 2 · ККД похилої площини · Дмитро Сич</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f7;color:#163443;font:15px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dae4e7}main,header>div{width:min(1170px,94%);margin:auto}header>div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:15px 0}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:750;line-height:1.25;letter-spacing:-.5px}.brand i{font:34px/44px Arial;background:#087f79;color:white;border-radius:13px;width:44px;text-align:center}small{font-size:12px;color:#627d89;display:block;font-weight:500;letter-spacing:0}a{color:#087770;text-decoration:none;font-weight:650}button,input,textarea,select,.btn{color:inherit;font:inherit;border:1px solid #d8e3e7;background:white;padding:10px 14px;border-radius:10px;min-width:0}button,.btn{cursor:pointer;font-weight:650;font-size:14px}button:hover,a.btn:hover{border-color:#099789;box-shadow:0 2px 9px #124c4815}button:disabled{opacity:.48;cursor:default}.on,.btn{background:#087e77;color:white;border-color:#087e77}h1,h2,h3{line-height:1.2;letter-spacing:-.6px;margin:10px 0}h1{font-size:clamp(24px,3vw,34px)}h2{font-size:21px}h3{font-size:18px}p{margin:8px 0 15px;color:#516e7d}.cap{font-size:12px;color:#087d74;letter-spacing:1.3px;font-weight:750;text-transform:uppercase}.box{border:1px solid #dbe6ea;border-radius:17px;background:white;padding:22px}.night{background:#102e3e;color:white;overflow:hidden;border-radius:18px;position:relative}.night:before{content:"";position:absolute;inset:0;background:linear-gradient(#89dfeb0b 1px,transparent 1px),linear-gradient(90deg,#89dfeb0b 1px,transparent 1px),radial-gradient(ellipse at 70% 50%,#265166,transparent 64%);background-size:25px 25px,25px 25px,auto;pointer-events:none}.night>*{position:relative}.night .cap{color:#72dac5}.night p{color:#c2d6de}footer{margin:30px 0;color:#66808c;font-size:13px}svg{display:block;width:100%}input[type=checkbox],input[type=range]{accent-color:#087e77}textarea{width:100%;min-height:95px}label{display:block;margin:12px 0}button:focus-visible,a:focus-visible{outline:3px solid #eea351} @media(max-width:620px){.brand{font-size:15px}.box{padding:15px}header a{font-size:12px}header>div{gap:6px}.brand i{width:36px;font:26px/36px Arial}body{font-size:14px}}
+</style><header><div><div class="brand"><i>⚛</i><div>Фізична лабораторія<small>Дмитро Сич</small></div></div><a href="../index.html#grade-8">← Каталог робіт</a></div></header><main>
+<style>
+#tabs,#modes,.seg{display:flex;gap:5px;overflow:auto}#tabs{border-bottom:1px solid #d4e0e4;margin:8px 0 18px}#tabs button{border:none;border-bottom:3px solid transparent;background:none;white-space:nowrap;color:#5a7484;border-radius:0}#tabs .on{color:#087f79;border-color:#087f79}#modes{background:#e4edef;border-radius:12px;padding:4px}#modes button{background:none;border:0;padding:8px 12px;font-size:13px}#modes .on{background:white;color:#087f79}.grid{display:grid;grid-template-columns:1.8fr minmax(310px,1fr);gap:17px;align-items:start}.seg button{flex:1;padding:10px 4px}.night{padding:16px}.night button{background:#214554;color:#deedf1;border:1px solid #446775;font-size:12px;padding:7px 11px}.night small{color:#bdd6de}.night svg{max-height:510px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metrics div{padding:11px;background:#f1f6f8;border-radius:10px;font-size:19px;font-weight:bold}.metrics div:last-child,.hint{background:#e4f6f2;color:#08766e}.hint{padding:13px;border-radius:10px;margin-top:12px;font-size:14px}.wide{width:100%}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:left}td,th{padding:11px;border-bottom:1px solid #dfebed}th{font-size:12px;background:#f1f6f8}td button{padding:4px 9px}#journal{margin:18px 0}#chart{max-height:355px}#error{color:#9d431c;font-size:13px}#stage:fullscreen{display:flex;flex-direction:column;justify-content:center}#stage:fullscreen svg{max-height:80vh}#report{white-space:pre-wrap}#journal h3{margin-top:20px} [hidden]{display:none!important}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:10px}.night svg{max-height:440px}#tabs button{padding:9px}#tabs{gap:0}#modes button{font-size:12px}.night .row{gap:6px}}
+@media print{header,#heading,#tabs,#work,#actions,#counter,footer,button,.no{display:none!important}#journal,#report,#graph{display:block!important;border:0;padding:0}main{width:100%}td,th{padding:5px;font-size:11px}.scroll{overflow:visible}#chart{max-height:210px}body{font-size:12px}tr,#graph{break-inside:avoid}}
+</style>
+<div id="heading" style="margin-top:22px"><div class="row"><div class="cap">8 клас · Лабораторна робота № 2</div><div id="modes"><button>Учень</button><button>Демонстрація</button><button>Дослідник</button></div></div><h1>Визначення ККД похилої площини</h1><p>Чи завжди менша сила тяги означає вищий ККД?</p></div>
+<nav id="tabs"></nav>
+<style>
+.grid{grid-template-columns:minmax(0,1.85fr) minmax(310px,1fr)}.grid>*{min-width:0}.night .row{gap:6px}.night #flip{background:#7de3ca;color:#103b42;font-size:14px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:65vh}.night small{color:#cbe3e7}.night b{color:#86e5ce;font-size:14px}#tabs button{white-space:nowrap}.fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fields label{margin:0;font-size:13px}.fields input{width:100%;padding:8px;margin-top:4px}.fields label:last-child{grid-column:1/-1}#error{margin-top:8px;color:#954510}.good{color:#087e77!important}.grid h2{margin-top:0}.seg svg{width:54px;margin:0 auto 3px}#faces button{padding:6px 2px}summary{cursor:pointer}#report{overflow-wrap:anywhere}#stage figure{margin:0}#stage figcaption{color:#c0d6dc;font-size:12px;padding:10px 0;border-top:1px solid #315260}#table{font-variant-numeric:tabular-nums}#compare{gap:12px;display:flex;flex-wrap:wrap;margin:12px 0}#compare div{flex:1;min-width:125px;padding:12px;background:#e9f6f4;border-radius:10px}#compare small{margin-bottom:4px}#material{max-width:100%}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:12px}.night svg{max-height:430px}}@media print{#graph{break-inside:avoid}#chart{max-height:230px}#report{white-space:pre-wrap}#journal h2{font-size:16px}td,th{padding:4px}#graphLink{display:none}}
+</style><style>
+#stage{align-self:start}#stage #run{background:#78e3c9;color:#113a43;font-size:15px}#stage figcaption{font-size:13px;color:#c4dde5;margin-top:14px}#rig{max-height:560px}#stage:fullscreen{overflow:auto}#stage:fullscreen #rig{max-height:70vh}#stage b{font-size:14px}#stage .row{gap:6px}#panel h2{margin-top:0}#panel label{margin:10px 0 6px;font-size:14px}#panel select{width:100%}#panel output{font-weight:700;color:#087970}#manual input{padding:8px}#metrics{margin:12px 0}.metrics div{font-size:18px}.eq,#comparison{padding:14px;border-radius:12px;background:#e9f6f3;color:#185e5b}.eq{font-size:18px;font-weight:650}summary{cursor:pointer}li{margin:8px 0}#chart{max-height:290px}.small{font-size:13px}#panel .seg button{padding:9px 4px}#key{font-size:13px}.fields label:last-child{grid-column:auto}#stage input[type=range]{width:100%;padding:0;accent-color:#6ddfc6}
+@media(max-width:490px){#stage .row button{padding:8px;font-size:12px}#stage #run{font-size:13px}#stage{padding:10px}.night svg{min-height:0}}
+</style>
+<div id="work">
+<section class="box" hidden><h2>Два шляхи на одну висоту</h2><p>Треба підняти вантаж масою 400 г на висоту 40 см. Є дві дошки з однаковим покриттям, довжиною 50 см та 100 см. Якою дошкою легше тягнути вантаж? На якій доведеться виконати більшу роботу?</p><p>Мета — виміряти силу тяги, обчислити корисну й затрачену роботу та дослідити, як нахил і тертя впливають на ККД.</p><label>Мій прогноз<textarea id="hyp" placeholder="Для короткої дошки я очікую… Для довгої…"></textarea></label><button class="btn" onclick="preset(50);go(3)">Розпочати з короткої дошки →</button></section>
+<section class="box" hidden><h2>Що дає похила площина?</h2><p>Піднімаючи тіло на висоту h, ми збільшуємо його потенціальну енергію. Якщо тягнути брусок уздовж дошки, сила тяги діє на всьому шляху ℓ.</p><div class="eq">Aкор = mgh　·　Aзатр = Fℓ<br>η = Aкор / Aзатр · 100 %</div><p>Масу виражай у кілограмах, довжини — у метрах, силу — у ньютонах, роботу — у джоулях.</p><h3>Чому затрачена робота більша?</h3><p>Під час рівномірного руху кінетична енергія стала. Частина роботи йде на подолання тертя й збільшує внутрішню енергію бруска та опори.</p><div class="eq">Aзатр − Aкор = Fтер · ℓ</div><p>У моделі без тертя η = 100 %. За наявності тертя ККД менший. Порівнюй досліди, змінюючи по одному параметру.</p><button onclick="go(3)">Перевірити на моделі →</button></section>
+<section class="box" hidden><h2>Обладнання та послідовність дій</h2><p>Похила площина зі змінною довжиною, підставка, брусок із вантажами, динамометр 0–12 Н із ціною поділки 0,1 Н. Прийми g ≈ 10 Н/кг.</p><ol><li>Вибери масу 400 г, висоту 40 см, довжину 50 см і μ = 0,2. Замалюй установку й зроби прогноз.</li><li>Запусти рух. Під час рівномірного ковзання зчитай показ динамометра за помаранчевою стрілкою. Зверни увагу, що тяга паралельна площині.</li><li>Після проходження всієї відстані обчисли обидві роботи та ККД. Введи результат у журнал.</li><li>Повтори для 80 та 100 см, залишивши масу, висоту й поверхню без змін. Зістав сили, роботи та ККД.</li><li>За сталої геометрії зміни лише коефіцієнт тертя. Окремо перевір ідеальний випадок без тертя.</li></ol>
+<details><summary>Математична модель для дослідника</summary><p>sin α = h/ℓ. Сила нормальної реакції N = mg cos α. За рівномірного ковзання вгору F = mg sin α + μN. У моделі сила тертя ковзання не залежить від швидкості. Навчальні значення μ не прив’язані до конкретних матеріалів.</p><p>Динамометр округлює силу до 0,1 Н. У журналі обчислення виконуються за цим показом. Модельний баланс енергії та теоретичний ККД використовують неокруглену силу. Невелика розбіжність очікувана.</p><p>Рух починається зі сталою швидкістю 0,2 м/с, розгін і гальмування поза ділянкою вимірювання. Схема показує відстань між двома положеннями середини основи бруска. Краї напрямної подовжено для опори. Вигляд приладу умовний.</p></details><p>Для реального досліду закріпи дошку й підставку та не тримай руки на шляху бруска.</p><button onclick="go(3)">До установки →</button></section>
+<section class="grid">
+<div class="night" id="stage"><div class="row"><b id="state" aria-live="polite"></b><button onclick="reset()">↺ Спочатку</button><button onclick="expand()" aria-label="На весь екран">⛶</button></div>
+<svg id="rig" viewBox="0 0 720 540" role="img" aria-label="Брусок на похилій площині, шкала динамометра та розподіл енергії"></svg>
+<div class="row"><small id="path"></small><small id="clock"></small></div>
+<input type="range" min="0" max="100" step="1" id="position" aria-label="Прогрес руху у відсотках" value="0" oninput="seek(+this.value/100)">
+<div class="row"><button id="run" onclick="play()">▶ Тягнути</button><button onclick="seek(1)">Останній кадр</button><button id="speed" onclick="slower()">Уповільнити</button></div>
+<figcaption>Динамометр показує силу тяги під час рівномірного руху. Останній кадр зберігає цей показ. Бірюзовий колір позначає приріст потенціальної енергії, помаранчевий — роботу на подолання тертя.</figcaption></div>
+<aside class="box" id="panel"><h2>Керування дослідом</h2>
+<label>Загальна маса, г</label><div id="mass" class="seg"></div>
+<label>Висота підйому h, см</label><div id="height" class="seg"></div>
+<label>Довжина шляху ℓ, см</label><div id="length" class="seg"></div>
+<label>Коефіцієнт тертя μ</label><div id="friction" class="seg"></div>
+<div class="metrics" id="metrics"></div>
+<label id="show"><input type="checkbox" id="visible" checked onchange="paint()"> Показати результати</label>
+<label id="research" hidden><input type="checkbox" id="forces" checked onchange="paint()"> Складові сили тяги</label>
+<div id="pred" hidden><label for="prediction">За якої довжини ККД найбільший за фіксованих h, m та μ?</label><select id="prediction"><option value="">Обери прогноз</option><option>50 см</option><option>80 см</option><option>100 см</option><option>Однаковий</option></select></div>
+<div id="manual" class="fields" hidden><label>Сила тяги, Н<input id="force" inputmode="decimal"></label><label>Aкор, Дж<input id="useful" inputmode="decimal"></label><label>Aзатр, Дж<input id="spent" inputmode="decimal"></label><label>ККД, %<input id="eta" inputmode="decimal"></label></div>
+<button class="wide btn" onclick="record()" style="margin-top:12px">Записати дослід</button><div id="error" role="status"></div><div class="hint" id="hint"></div></aside></section>
+<section class="box" hidden><h2>Порівняння за сталої висоти</h2><div id="comparison"></div><p>Який шлях дає виграш у силі? Скільки джоулів припадає на подолання тертя? Поясни це за діаграмою.</p><button onclick="go(3)">← Продовжити досліди</button></section>
+<section class="box" hidden><h2>Висновки</h2><label>Порівняй дві довжини за тієї самої висоти. Наведи значення сили тяги, корисної й затраченої роботи та ККД.<textarea id="result"></textarea></label><label>Що відбувається з ККД, коли тертя зменшується? Чому для пандуса може бути важливо зменшити силу тяги навіть за більшої затраченої роботи?<textarea id="answer"></textarea></label><button class="btn" onclick="go(6)">Сформувати звіт →</button></section>
+<section class="box" hidden><div class="row"><input id="student" placeholder="Ім’я та клас (за бажанням)"><button class="btn" onclick="print()">Друк / PDF</button></div></section>
+</div>
+<section id="report" class="box" hidden></section>
+<section id="journal" class="box"><div class="row"><h2>Журнал вимірювань</h2><small id="counter"></small><button id="graphLink" onclick="go(4)">До графіка →</button></div><div id="table" class="scroll"></div>
+<div id="graph" hidden><h3>Затрачена робота та її складові, Дж</h3><svg id="chart" viewBox="0 0 620 322"></svg><div id="key" class="row"></div><p id="insight"></p><small>Уся висота стовпчика — затрачена робота за показом приладу. Номер під стовпчиком відповідає номеру досліду.</small></div><div id="actions" class="row" style="margin-top:16px"><button onclick="csv()">Зберегти CSV</button><button onclick="if(confirm('Очистити всі вимірювання?')){rows=[];draw()}">Очистити журнал</button><button class="btn" onclick="go(5)">Висновки →</button></div></section>
+<footer>Фізична лабораторія · Дмитро Сич · Версія 0.8 · Дані залишаються у вкладці до перезавантаження.</footer></main>
+<script>
+const $=s=>document.getElementById(s),titles=['Завдання','Теорія','Обладнання','Експеримент','Результати','Висновки','Звіт'],fmt=v=>String(Math.round(v*10)/10).replace('.',',')
+function select(id,i){[...$(id).children].forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)})}
+function go(i){pause();tab=i;select('tabs',i);[...$('work').children].forEach((s,j)=>s.hidden=i!==j);$('journal').hidden=![3,4,6].includes(i);$('graph').hidden=i===3;$('actions').hidden=i===6;$('graphLink').hidden=i!==3;$('report').hidden=i!==6;draw();$('tabs').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
+function expand(){if(document.fullscreenElement)document.exitFullscreen();else if($('stage').requestFullscreen)$('stage').requestFullscreen().catch(()=>alert('Відкрий файл у звичайній вкладці браузера.'));else alert('Скористайся масштабуванням браузера.')}
+const line=(x,y,X,Y,c,w=1)=>`<path d="M${x} ${y}L${X} ${Y}" stroke="${c}" stroke-width="${w}"/>`,txt=(x,y,t,c='#dfefef',size=14)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="${c}" font-weight="600">${t}</text>`,rect=(x,y,w,h,c,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`
+function csv(){if(!rows.length)return alert('Журнал поки порожній.');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+data().map((r,i)=>[...r,i?'Симуляція':'Джерело'].join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='lab-02.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+let tab=3,mode=1,rows=[],cfg=[400,40,50,2],p=0,phase='ready',frame=0,slow=false,last=0
+const sets=[[400,800,1200],[10,20,30,40],[50,80,100],[0,1,2,3]],ids=['mass','height','length','friction'],inputs=['force','useful','spent','eta'],dec=(x,k=2)=>(+x.toFixed(k)).toString().replace('.',','),fix=(x,k=2)=>x.toFixed(k).replace('.',',')
+function model(m,h,l,u){
+let sin=h/l,cos=Math.sqrt(1-sin*sin),deg=Math.asin(sin)*180/Math.PI,G=m/100,mu=u/10,normal=G*cos,fr=mu*normal,F=G*sin+fr,read=Math.round(F*10)/10,A=m*h/10000,B=Math.round(read*l*10)/1000,eta=100*A/B,loss=fr*l/100
+return {m,h,l,mu,sin,cos,deg,G,normal,fr,F,read,A,B,eta,loss,theory:100*A/(A+loss),key:[m,h,l,u].join('-')}}
+const current=()=>model(...cfg)
+$('tabs').innerHTML=titles.map((s,i)=>'<button onclick="go('+i+')">0'+(i+1)+'　'+s+'</button>').join('')
+ids.forEach((id,i)=>$(id).innerHTML=sets[i].map(a=>'<button onclick="choose('+i+','+a+')">'+(i===3?dec(a/10):a)+'</button>').join(''))
+;[...$('modes').children].forEach((b,i)=>b.onclick=()=>{if(mode!==i){mode=i;$('visible').checked=i!==0;reset()}go(3)})
+function message(s,ok=false){$('error').textContent=s;$('error').className=ok?'good':''}
+function choose(i,a){if(cfg[i]!==a){cfg[i]=a;reset()}}
+function preset(l){cfg=[400,40,l,2];reset()}
+function reset(){cancelAnimationFrame(frame);p=0;phase='ready';for(let id of inputs)$(id).value='';$('prediction').value='';message('');draw()}
+function allow(){if(mode===0&&!$('prediction').value){message('Спершу обери прогноз. Він не впливає на правильність вимірювань.');$('prediction').focus();$('position').value=0;return false}message('');return true}
+function pause(){if(phase==='moving'){cancelAnimationFrame(frame);phase='paused';paint()}}
+function seek(value){if(value>0&&!allow())return;cancelAnimationFrame(frame);p=value;phase=p===1?'done':p?'paused':'ready';paint()}
+function slower(){slow=!slow;$('speed').textContent=slow?'Звичайна швидкість':'Уповільнити'}
+function play(){
+if(phase==='moving'){pause();return}
+if(!allow())return
+if(phase==='done')p=0
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){seek(1);return}
+phase='moving';last=performance.now();frame=requestAnimationFrame(tick);paint()}
+function tick(now){
+if(phase!=='moving')return
+p=Math.min(1,p+Math.max(0,Math.min(.08,(now-last)/1000))*(slow?5:20)/cfg[2]);last=now
+if(p===1)phase='done';else frame=requestAnimationFrame(tick)
+paint()}
+const defs='<defs><linearGradient id="steel" x2="0%" y2="100%"><stop stop-color="#e0eef2"/><stop offset=".45" stop-color="#98b4c4"/><stop offset="1" stop-color="#5c8296"/></linearGradient><linearGradient id="wood" x2="0%" y2="100%"><stop stop-color="#ffe0ac"/><stop offset="1" stop-color="#db8e46"/></linearGradient></defs>'
+let scale=defs+rect(10,5,700,98,'#edf3ec',12)+txt(154,29,'ДИНАМОМЕТР  ·  0–12 Н','#164050',16)+txt(581,29,'Поділка 0,1 Н','#214859',16)
+for(let i=0;i<=120;i++){let x=30+5.5*i;scale+=line(x,48,x,i%10===0?76:i%5===0?67:60,'#264a5c',i%10===0?2:1);if(i%10===0)scale+=txt(x,94,i/10,'#123747',16)}
+function scene(r,f,show,more){
+let {m,h,l,deg,sin,cos,F,fr,read,A,B,loss,eta,theory}=r
+let X=76,Y=421,L=l*5,ex=X+L*cos,ey=Y-h*5,mark=30+55*(f?read:0),dx=ex+44
+let info=l===50?572:110;let s=scale+line(mark,39,mark,77,'#d54e1f',2.6)+'<path d="M'+mark+' 55l-7 -17h14Z" fill="#d54e1f"/>'
+s+=rect(info-94,119,188,64,'#214b5c',12)+txt(info,141,'СИЛА ТЯГИ','#c4e4ed',14)+txt(info,170,show?fix(f?read:0,1)+' Н':'Зчитай шкалу','#84e9d3',21)
+if(more)s+=txt(info,211,'mg sin α = '+fix(r.G*sin)+' Н','#cbebf2',16)+txt(info,235,'Fтер = '+fix(fr)+' Н','#ffb775',16)+txt(info,259,'η моделі = '+fix(theory,1)+' %','#9ce6d9',16)
+s+='<path d="M'+X+' '+Y+'L'+ex+' '+ey+'V'+Y+'Z" fill="#285469" opacity=".8"/>'
+s+=rect(ex-11,ey+5,20,Y-ey+26,'url(#steel)',4)+rect(17,452,684,9,'#7194a3')+line(X,Y,dx+12,Y,'#83adbf',1.5)+line(ex,ey,dx+12,ey,'#90c9d2',1.2)+line(dx,ey,dx,Y,'#75e4cb',2.4)
+s+='<path d="M'+dx+' '+ey+'l-6 10h12Z M'+dx+' '+Y+'l-6 -10h12Z" fill="#75e4cb"/>'
+s+=txt(dx+46,(ey+Y)/2+5,'h = '+h+' см','#85e7cd',16)
+s+='<g transform="translate('+X+' '+Y+') rotate('+(-deg)+')">'+rect(-34,0,L+68,16,'url(#steel)',3)+line(0,2,L,2,'#64edd1',3)
+for(let i=0;i<=l;i+=5)s+=line(5*i,4,5*i,i%10?9:14,'#234354',1.6)
+s+=txt(L/2,32,'ℓ = '+l+' см','#e3f4fa',16)
+for(let a of [0,L])s+=line(a,-7,a,18,'#ffcc7a',3)
+s+='<g transform="translate('+(f*L)+' 0)">'+rect(-32,-42,64,42,'url(#wood)',5)+rect(-32,-5,64,5,'#814b23',2)+txt(0,-16,m+' г','#523421',15)
+let end=100+read*.85
+s+=line(32,-22,end,-22,'#eaf6fa',3)+rect(49,-34,46,24,'url(#steel)',7)+rect(55,-30,34,16,'#14404c',4)
+let coil='M55 -22'
+for(let i=0;i<9;i++)coil+='l3.6 '+(i===0?-4:i%2?8:-8)
+s+='<path d="'+coil+'" stroke="#7aead2" stroke-width="2" fill="none"/>'+rect(end,-32,6,20,'#ffb570',2)+'</g></g>'
+s+=txt(173,446,'α = '+fix(deg,1)+'°','#cee9ed',16)+txt(518,446,'g ≈ 10 Н/кг','#cee9ed',15)
+s+=rect(16,478,688,17,'#355565',6)
+let used=688*f*A/(A+loss)
+if(f>0){s+=rect(16,478,used,17,'#71dfc5',3);if(loss>0)s+=rect(16+used,478,688*f-used,17,'#ffae70',3)}
+s+=txt(179,523,'Корисна робота'+(show?' · '+fix(A*f)+' Дж':''),'#8ce7cf',16)+txt(528,523,'Проти тертя'+(show?' · '+fix(loss*f)+' Дж':''),'#ffc294',16)
+return s}
+function paint(){
+let r=current(),done=phase==='done',show=mode!==0&&$('visible').checked,more=mode===2&&$('forces').checked&&show
+$('rig').innerHTML=scene(r,p,show,more)
+$('state').textContent=phase==='ready'?'Готово до підйому':phase==='paused'?'Пауза':done?'Останній кадр':'Рівномірний рух'
+$('run').textContent=phase==='moving'?'Ⅱ Пауза':phase==='paused'?'▶ Далі':done?'↻ Повторити':'▶ Тягнути'
+$('position').value=p*100;$('path').textContent='Шлях '+fix(p*r.l,1)+' / '+r.l+' см';$('clock').textContent='Час '+fix(p*r.l/20,2)+' с'
+$('prediction').disabled=p>0||phase==='moving'
+$('metrics').innerHTML=['Кут нахилу','ККД за відліком','Aкор','Aзатр'].map((t,i)=>'<div><small>'+t+'</small>'+(i&&(!done||!show)?'—':[fix(r.deg,1)+'°',fix(r.eta,1)+' %',fix(r.A)+' Дж',fix(r.B)+' Дж'][i])+'</div>').join('')
+$('hint').textContent=mode===0?'Зчитай F з точністю до 0,1 Н. Роботи введи в джоулях, ККД округли до 0,1 %.':more?'Порівняй модельний ККД з результатом за округленим відліком. Енергетична смуга відповідає точній моделі.':'Зміни лише довжину шляху. За тієї самої маси й висоти корисна робота залишиться сталою.'
+}
+function draw(){select('modes',mode);ids.forEach((id,i)=>select(id,sets[i].indexOf(cfg[i])));$('pred').hidden=$('manual').hidden=mode!==0;$('research').hidden=mode!==2;$('show').hidden=mode===0;paint();update()}
+function record(){
+if(phase!=='done')return message('Доведи брусок до кінцевої позначки.')
+let r=current()
+if(mode===0){
+let tips=['Перевір, на яку поділку вказує стрілка.','Aкор = mgh. Використай кілограми та метри.','Aзатр = Fℓ. Переведи довжину в метри.','Поділи корисну роботу на затрачену й помнож на 100. Округли до десятих.']
+for(let [i,value] of [r.read,r.A,r.B,r.eta].entries()){
+let field=$(inputs[i]),x=Number(field.value.trim().replace(',','.'))
+if(!Number.isFinite(x)||Math.abs(x-value)>(i===3?.0500001:1e-7)){message(tips[i]);field.focus();return}}}
+if(rows.some(v=>v.key===r.key))return message('Такий дослід уже записано. Зміни один параметр.')
+r.forecast=mode===0?$('prediction').value:'—';rows.push(r);update();message('Дослід записано. ККД за показом приладу '+fix(r.eta,1)+' %.',true)
+}
+function data(){return [['№','m, г','h, см','ℓ, см','μ','F, Н','Aкор, Дж','Aзатр, Дж','η, %','Прогноз'],...rows.map((r,i)=>[i+1,r.m,r.h,r.l,dec(r.mu),fix(r.read,1),fix(r.A),fix(r.B),fix(r.eta,1),r.forecast])]}
+function update(){
+$('counter').textContent='Дослідів · '+rows.length
+$('table').innerHTML=rows.length?'<table>'+data().map((r,i)=>'<tr>'+r.map(v=>i?'<td>'+v+'</td>':'<th>'+v+'</th>').join('')+(i&&tab!==6?'<td><button aria-label="Видалити запис" onclick="rows.splice('+(i-1)+',1);update()">×</button></td>':'')+'</tr>').join('')+'</table>':'<p>Після підйому запиши перше вимірювання.</p>'
+let arr=rows.slice(-10),max=Math.max(1,Math.ceil(Math.max(0,...arr.map(r=>r.B)))),Y=a=>271-235*a/max,c='#3d5668',s='',step=530/Math.max(arr.length,1)
+for(let i=0;i<=5;i++)s+=line(53,Y(i*max/5),587,Y(i*max/5),'#d4e3e9')+txt(30,Y(i*max/5)+5,dec(i*max/5),c,14)
+arr.forEach((r,i)=>{let x=55+(i+.5)*step,w=Math.min(step*.64,80);s+=rect(x-w/2,Y(r.A),w,271-Y(r.A),'#087e77',1)+rect(x-w/2,Y(r.B),w,Math.max(0,Y(r.A)-Y(r.B)),'#dc803b',1)+txt(x,294,rows.length-arr.length+i+1,c,15)+txt(x,Y(r.B)-9,fix(r.eta,1)+' %',c,12)})
+$('chart').innerHTML=s;$('key').innerHTML='<b style="color:#087e77">■ Корисна робота</b><b style="color:#ae551a">■ Робота проти тертя</b>'
+$('insight').textContent=rows.length>10?'На діаграмі останні 10 дослідів. У таблиці збережено всі результати.':''
+let note='Запиши два досліди з різними довжинами за однакових маси, висоти й тертя.'
+for(let a of [...rows].reverse()){let group=rows.filter(r=>r.m===a.m&&r.h===a.h&&r.mu===a.mu).sort((x,y)=>x.l-y.l)
+if(group.length<2)continue
+let u=group[0],v=group.at(-1)
+note='Маса '+a.m+' г, висота '+a.h+' см, μ = '+dec(a.mu)+'. Для '+u.l+' та '+v.l+' см сила тяги становить '+fix(u.read,1)+' і '+fix(v.read,1)+' Н, а ККД — '+fix(u.eta,1)+' % і '+fix(v.eta,1)+' %. Корисна робота в обох випадках '+fix(a.A)+' Дж.'
+break}
+$('comparison').textContent=note
+let r=rows[0]
+$('report').textContent=['8 клас · Лабораторна робота № 2 · '+new Date().toLocaleDateString('uk-UA'),'Визначення ККД похилої площини',$('student').value,'Симуляція · g ≈ 10 Н/кг · ціна поділки 0,1 Н · рівномірний рух. Прогноз стосується довжини з найбільшим ККД.','Гіпотеза. '+$('hyp').value,r?'Приклад. Aкор = '+dec(r.m/1000)+' · 10 · '+dec(r.h/100)+' = '+fix(r.A)+' Дж. Aзатр = '+fix(r.read,1)+' · '+dec(r.l/100)+' = '+fix(r.B)+' Дж. η ≈ '+fix(r.eta,1)+' %.':'','Висновок. '+$('result').value,'Вплив тертя. '+$('answer').value].join('\n')
+}
+$('student').oninput=update;window.onbeforeprint=update;go(3)
+</script></html>
