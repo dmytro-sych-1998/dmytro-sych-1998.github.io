@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>№ 9 · Гідростатичне зважування · Дмитро Сич</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f7;color:#163443;font:15px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dae4e7}main,header>div{width:min(1170px,94%);margin:auto}header>div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:15px 0}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:750;line-height:1.25;letter-spacing:-.5px}.brand i{font:34px/44px Arial;background:#087f79;color:white;border-radius:13px;width:44px;text-align:center}small{font-size:12px;color:#627d89;display:block;font-weight:500;letter-spacing:0}a{color:#087770;text-decoration:none;font-weight:650}button,input,textarea,select,.btn{color:inherit;font:inherit;border:1px solid #d8e3e7;background:white;padding:10px 14px;border-radius:10px;min-width:0}button,.btn{cursor:pointer;font-weight:650;font-size:14px}button:hover,a.btn:hover{border-color:#099789;box-shadow:0 2px 9px #124c4815}button:disabled{opacity:.48;cursor:default}.on,.btn{background:#087e77;color:white;border-color:#087e77}h1,h2,h3{line-height:1.2;letter-spacing:-.6px;margin:10px 0}h1{font-size:clamp(24px,3vw,34px)}h2{font-size:21px}h3{font-size:18px}p{margin:8px 0 15px;color:#516e7d}.cap{font-size:12px;color:#087d74;letter-spacing:1.3px;font-weight:750;text-transform:uppercase}.box{border:1px solid #dbe6ea;border-radius:17px;background:white;padding:22px}.night{background:#102e3e;color:white;overflow:hidden;border-radius:18px;position:relative}.night:before{content:"";position:absolute;inset:0;background:linear-gradient(#89dfeb0b 1px,transparent 1px),linear-gradient(90deg,#89dfeb0b 1px,transparent 1px),radial-gradient(ellipse at 70% 50%,#265166,transparent 64%);background-size:25px 25px,25px 25px,auto;pointer-events:none}.night>*{position:relative}.night .cap{color:#72dac5}.night p{color:#c2d6de}footer{margin:30px 0;color:#66808c;font-size:13px}svg{display:block;width:100%}input[type=checkbox],input[type=range]{accent-color:#087e77}textarea{width:100%;min-height:95px}label{display:block;margin:12px 0}button:focus-visible,a:focus-visible{outline:3px solid #eea351} @media(max-width:620px){.brand{font-size:15px}.box{padding:15px}header a{font-size:12px}header>div{gap:6px}.brand i{width:36px;font:26px/36px Arial}body{font-size:14px}}
+</style><header><div><div class="brand"><i>⚛</i><div>Фізична лабораторія<small>Дмитро Сич</small></div></div><a href="../index.html#grade-7">← Каталог робіт</a></div></header><main>
+<style>
+#tabs,#modes,.seg{display:flex;gap:5px;overflow:auto}#tabs{border-bottom:1px solid #d4e0e4;margin:8px 0 18px}#tabs button{border:none;border-bottom:3px solid transparent;background:none;white-space:nowrap;color:#5a7484;border-radius:0}#tabs .on{color:#087f79;border-color:#087f79}#modes{background:#e4edef;border-radius:12px;padding:4px}#modes button{background:none;border:0;padding:8px 12px;font-size:13px}#modes .on{background:white;color:#087f79}.grid{display:grid;grid-template-columns:1.8fr minmax(310px,1fr);gap:17px;align-items:start}.seg button{flex:1;padding:10px 4px}.night{padding:16px}.night button{background:#214554;color:#deedf1;border:1px solid #446775;font-size:12px;padding:7px 11px}.night small{color:#bdd6de}.night svg{max-height:510px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metrics div{padding:11px;background:#f1f6f8;border-radius:10px;font-size:19px;font-weight:bold}.metrics div:last-child,.hint{background:#e4f6f2;color:#08766e}.hint{padding:13px;border-radius:10px;margin-top:12px;font-size:14px}.wide{width:100%}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:left}td,th{padding:11px;border-bottom:1px solid #dfebed}th{font-size:12px;background:#f1f6f8}td button{padding:4px 9px}#journal{margin:18px 0}#chart{max-height:355px}#error{color:#9d431c;font-size:13px}#stage:fullscreen{display:flex;flex-direction:column;justify-content:center}#stage:fullscreen svg{max-height:80vh}#report{white-space:pre-wrap}#journal h3{margin-top:20px} [hidden]{display:none!important}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:10px}.night svg{max-height:440px}#tabs button{padding:9px}#tabs{gap:0}#modes button{font-size:12px}.night .row{gap:6px}}
+@media print{header,#heading,#tabs,#work,#actions,#counter,footer,button,.no{display:none!important}#journal,#report,#graph{display:block!important;border:0;padding:0}main{width:100%}td,th{padding:5px;font-size:11px}.scroll{overflow:visible}#chart{max-height:210px}body{font-size:12px}tr,#graph{break-inside:avoid}}
+</style>
+<div id="heading" style="margin-top:22px"><div class="row"><div class="cap">7 клас · Лабораторна робота № 9</div><div id="modes"><button>Учень</button><button>Демонстрація</button><button>Дослідник</button></div></div><h1>Гідростатичне зважування тіла</h1><p>Як визначити густину тіла за двома показами динамометра?</p></div>
+<nav id="tabs"></nav>
+<style>
+.grid{grid-template-columns:minmax(0,1.85fr) minmax(310px,1fr)}.grid>*{min-width:0}.night .row{gap:6px}.night #flip{background:#7de3ca;color:#103b42;font-size:14px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:65vh}.night small{color:#cbe3e7}.night b{color:#86e5ce;font-size:14px}#tabs button{white-space:nowrap}.fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fields label{margin:0;font-size:13px}.fields input{width:100%;padding:8px;margin-top:4px}.fields label:last-child{grid-column:1/-1}#error{margin-top:8px;color:#954510}.good{color:#087e77!important}.grid h2{margin-top:0}.seg svg{width:54px;margin:0 auto 3px}#faces button{padding:6px 2px}summary{cursor:pointer}#report{overflow-wrap:anywhere}#stage figure{margin:0}#stage figcaption{color:#c0d6dc;font-size:12px;padding:10px 0;border-top:1px solid #315260}#table{font-variant-numeric:tabular-nums}#compare{gap:12px;display:flex;flex-wrap:wrap;margin:12px 0}#compare div{flex:1;min-width:125px;padding:12px;background:#e9f6f4;border-radius:10px}#compare small{margin-bottom:4px}#material{max-width:100%}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:12px}.night svg{max-height:430px}}@media print{#graph{break-inside:avoid}#chart{max-height:230px}#report{white-space:pre-wrap}#journal h2{font-size:16px}td,th{padding:4px}#graphLink{display:none}}
+</style>
+<style>
+#stage input{width:100%;margin:14px 0;accent-color:#70e1cc;cursor:pointer}#stage .row button{padding:9px 12px}#stage button.on{background:#73dec7;color:#133e47}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:63vh}#rig{max-height:478px}#rig text{font-family:Arial,sans-serif}#fluid{width:100%;margin-top:5px}#pair div{font-size:18px}#entry{margin-bottom:9px}#calc{margin:12px 0}#calc input{padding:8px}#calc label{margin:5px 0}.badge{background:#e1f3ef;border-radius:8px;padding:9px 12px;color:#08776c}#readings{background:#eaf4f9;padding:12px;border-radius:10px}#actions small{color:#437b7a}.row button{touch-action:manipulation}#graph small{margin-top:10px} input[type=range]{padding:0} @media(max-width:480px){#stage .row button{font-size:12px;padding:9px 7px}#stage{padding:9px}#stage b{font-size:13px}#rig{min-height:0}.seg button{font-size:13px}}
+</style>
+<div id="work">
+<section class="box" hidden><h2>Три зразки однакового об’єму</h2><p>Перед тобою три суцільні циліндри з різних матеріалів. Немає ні терезів, ні мензурки. Як дізнатися, який матеріал найгустіший?</p><p>Мета роботи — визначити густину зразка за показами динамометра в повітрі та в рідині відомої густини.</p><label>Мій прогноз<textarea id="hyp" placeholder="Як змінюватиметься показ, якщо опускати циліндр дедалі глибше?"></textarea></label><button class="btn" onclick="go(3)">Перейти до установки →</button></section>
+<section class="box" hidden><h2>Чому динамометр показує менше?</h2><p>У повітрі динамометр показує силу натягу F₁ ≈ mg. У рідині на нерухоме тіло додатково діє спрямована вгору архімедова сила. Маса тіла залишається сталою.</p><h3>Fₐ = F₁ − F₂ = ρᵣ g Vзан</h3><p>Після повного занурення об’єм витісненої рідини Vзан дорівнює об’єму тіла V. Тоді V = (F₁ − F₂)/(ρᵣ g). Поділи масу m = F₁/g на цей об’єм.</p><div class="hint"><h2>ρ = ρᵣ · F₁ / (F₁ − F₂)</h2>ρᵣ — густина рідини, кг/м³. F₁ та F₂ вимірюємо в ньютонах. Для підвішеного зразка в цьому досліді F₁ &gt; F₂ &gt; 0.</div><h3>Приклад</h3><p>У повітрі показ становив 3,6 Н, у воді — 2,8 Н. Тоді ρ = 1000 · 3,6 / (3,6 − 2,8) = 4500 кг/м³.</p><p>Якщо тіло торкається дна, частину його ваги сприймає опора. Застосовувати цю формулу за таких умов не можна.</p></section>
+<section class="box" hidden><h2>Обладнання та хід роботи</h2><p>Штатив із динамометром від 0 до 8 Н, три циліндри А, Б, В, посудина з водою. Ціна поділки приладу 0,1 Н.</p><ol><li>Вибери зразок і натисни «У повітрі». Зчитай відлік за помаранчевим покажчиком та зафіксуй F₁.</li><li>Поступово опускай циліндр повзунком. Стеж за рівнем води та за зміною сили натягу.</li><li>Повністю занур зразок, залишивши проміжок до дна. Зафіксуй F₂. Опусти його ще трохи й порівняй покази.</li><li>Знайди різницю відліків та обчисли густину. Додай результат до журналу. Повтори з іншими зразками.</li><li>У режимі дослідника заміни воду іншою рідиною. Чи змінилася обчислена густина того самого тіла?</li></ol><details><summary>Межі моделі</summary><p>Об’єм кожного суцільного циліндра 100 см³. Висота 5 см, площа перерізу 20 см². Площа перерізу посудини 100 см². За повного занурення рівень піднімається на 1 см. Прийнято g ≈ 10 Н/кг. Враховуємо рівновагу в кожному положенні. Нехтуємо масою нитки, виштовхуванням у повітрі, бульбашками, опором під час руху й коливаннями. Розміри на схемі умовні. Значення густини рідин задані для цього досліду.</p></details><p>Для реального досліду перевір стійкість штатива й кріплення вантажу. Опускай зразок повільно, без ударів об посудину.</p><button onclick="go(3)">До експерименту →</button></section>
+<section class="grid">
+<div class="night" id="stage"><div class="row"><b id="state"></b><button onclick="expand()" aria-label="На весь екран">⛶</button></div>
+<svg viewBox="0 0 640 480" id="rig" role="img" aria-label="Занурення циліндра та збільшена шкала динамометра"></svg>
+<div class="row"><small>Положення зразка</small><small id="fraction"></small></div><input id="level" type="range" aria-label="Опустити зразок" min="0" max="100" step="1" value="0" oninput="move(+this.value)">
+<div class="row" id="stops"><button onclick="move(0)">У повітрі</button><button onclick="move(40)">Половина</button><button onclick="move(70)">Повністю</button><button onclick="move(100)">Глибше</button></div>
+<figcaption>Бірюзова стрілка — сила натягу, помаранчева — архімедова сила, біла — сила тяжіння. Схема сил подана окремо.</figcaption></div>
+<div class="box"><h2>Керування дослідом</h2><p>Зразок</p><div class="seg" id="samples"></div>
+<label id="fluids" hidden>Рідина<select id="fluid" onchange="change(obj)"><option>Вода · 1000 кг/м³</option><option>Олія · 800 кг/м³</option><option>Розчин солі · 1200 кг/м³</option></select></label>
+<p class="badge" id="medium"></p>
+<label><input id="vectors" type="checkbox" checked onchange="paint()"> Схема сил</label>
+<label id="show"><input id="visible" type="checkbox" checked onchange="paint()"> Показати числовий відлік</label>
+<div id="manual" hidden><label for="entry">Показ динамометра, Н</label><input class="wide" id="entry" inputmode="decimal" placeholder="Відлік до 0,1 Н"></div>
+<button class="wide btn" id="capture" onclick="take()">Зафіксувати F₁</button>
+<div class="metrics" id="pair"></div>
+<div id="calc" hidden><label>Архімедова сила, Н<input id="fa" class="wide" inputmode="decimal"></label><label>Густина тіла, кг/м³<input id="rho" class="wide" inputmode="decimal"></label></div>
+<button class="wide" onclick="record()">Додати до журналу</button><div role="status" id="error"></div><div class="hint" id="hint"></div></div></section>
+<section class="box" hidden><h2>Порівняння результатів</h2><p>Для різних тіл у воді порівняй різниці показів. Для одного тіла в різних рідинах порівняй знайдені густини.</p><div id="readings"></div><button style="margin-top:12px" onclick="go(3)">← Продовжити дослід</button></section>
+<section hidden class="box"><h2>Висновки</h2><label>Яку густину має кожен досліджений зразок? Наведи приклад розрахунку за двома відліками.<textarea id="result"></textarea></label><label>Чому після повного занурення показ перестав змінюватися? Як вплине часткове занурення на обчислену густину?<textarea id="answer"></textarea></label><button class="btn" onclick="go(6)">Сформувати звіт →</button></section>
+<section hidden class="box"><div class="row"><input id="student" placeholder="Ім’я та клас (за бажанням)"><button class="btn" onclick="print()">Друк / PDF</button></div></section>
+</div>
+<section id="report" class="box" hidden></section>
+<section id="journal" class="box"><div class="row"><h2>Журнал вимірювань</h2><small id="counter"></small><button id="graphLink" onclick="go(4)">До графіка →</button></div><div id="table" class="scroll"></div>
+<div id="graph" hidden><h3>Покази динамометра, Н</h3><svg id="chart" viewBox="0 0 620 322"></svg><div id="key" class="row"></div><p id="insight"></p><small>Номер на осі відповідає рядку журналу. Різниця висот стовпчиків показує модуль архімедової сили.</small></div><div id="actions" class="row" style="margin-top:16px"><button onclick="csv()">Зберегти CSV</button><button onclick="if(confirm('Очистити всі вимірювання?')){rows=[];clearPair();draw()}">Очистити журнал</button><button class="btn" onclick="go(5)">Висновки →</button></div></section>
+<footer>Фізична лабораторія · Дмитро Сич · Версія 0.5 · Дані залишаються у вкладці до перезавантаження.</footer></main>
+<script>
+const $=s=>document.getElementById(s),titles=['Завдання','Теорія','Обладнання','Експеримент','Результати','Висновки','Звіт'],fmt=v=>String(Math.round(v*10)/10).replace('.',',')
+function select(id,i){[...$(id).children].forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)})}
+function go(i){tab=i;select('tabs',i);[...$('work').children].forEach((s,j)=>s.hidden=i!==j);$('journal').hidden=![3,4,6].includes(i);$('graph').hidden=i===3;$('actions').hidden=i===6;$('graphLink').hidden=i!==3;$('report').hidden=i!==6;draw();$('tabs').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
+function expand(){if(document.fullscreenElement)document.exitFullscreen();else if($('stage').requestFullscreen)$('stage').requestFullscreen().catch(()=>alert('Відкрий файл у звичайній вкладці браузера.'));else alert('Скористайся масштабуванням браузера.')}
+const line=(x,y,X,Y,c,w=1)=>`<path d="M${x} ${y}L${X} ${Y}" stroke="${c}" stroke-width="${w}"/>`,txt=(x,y,t,c='#dfefef',size=14)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="${c}" font-weight="600">${t}</text>`,rect=(x,y,w,h,c,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`
+function csv(){if(!rows.length)return alert('Журнал поки порожній.');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+data().map((r,i)=>[...r,i?'Симуляція':'Джерело'].join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='lab-09.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+let tab=3,mode=1,obj=0,z=0,rows=[],air=null,wet=null
+const fluids=['Вода','Олія','Розчин солі'],dens=[1000,800,1200],letters=['А','Б','В'],unit=x=>x.toFixed(1).replace('.',',')
+function model(i,j,u){
+ const q=Math.min(1,Math.max(0,(u-20)/40)),weight=[2.7,4.5,7.8][i],lift=dens[j]*.001*q,T=weight-lift
+ return {q,weight,lift,T,read:Math.round(T*10)/10,bottom:227+2*u,surface:267-20*q}
+}
+$('tabs').innerHTML=titles.map((x,i)=>'<button onclick="go('+i+')">0'+(i+1)+'　'+x+'</button>').join('')
+$('samples').innerHTML=letters.map((x,i)=>'<button onclick="change('+i+')">Тіло '+x+'</button>').join('')
+;[...$('modes').children].forEach((b,i)=>b.onclick=()=>{if(mode!==i){mode=i;$('visible').checked=i!==0;if(i!==2)$('fluid').selectedIndex=0;clearPair();z=0}go(3)})
+function clearPair(){air=wet=null;for(let key of ['entry','fa','rho'])$(key).value=''}
+function change(i){obj=i;z=0;clearPair();draw()}
+function move(u){z=u;$('level').value=z;$('entry').value='';$('error').textContent='';paint()}
+const steel='url(#steel)',defs='<defs><linearGradient id="steel"><stop stop-color="#527688"/><stop offset=".38" stop-color="#e0eff5"/><stop offset=".75" stop-color="#93adbd"/><stop offset="1" stop-color="#527185"/></linearGradient><linearGradient id="sample"><stop stop-color="#936441"/><stop offset=".36" stop-color="#ffdb98"/><stop offset=".75" stop-color="#e1a262"/><stop offset="1" stop-color="#956036"/></linearGradient></defs>'
+function arrow(x,y,h,color,title){
+if(Math.abs(h)<.1)return ''
+let head=Math.min(9,Math.abs(h)*.75);return line(x,y,x,y+h,color,Math.min(4,head))+'<path d="M'+x+' '+(y+h)+'l-'+head*.7+' '+(-head*Math.sign(h))+'h'+head*1.4+'Z" fill="'+color+'"/>'+txt(x,y+h+Math.sign(h)*15+5,title,color,16)}
+function scene(r,j,show){
+let {q,weight,lift,T,read,bottom,surface}=r,c=178,top=bottom-100,tip=80+T*5,blue=['#48b2e9','#ecc14c','#60d7c3'][j]
+let s=defs+rect(31,12,13,433,steel)+rect(14,445,313,14,steel)+rect(23,20,242,9,'#b4c9d4')+rect(22,9,32,31,steel)+line(c,29,c,41,'#d1e0e8',4)+rect(143,39,70,45,'#389a91',10)+txt(c,66,'8 Н','#fff',18)
+let wire='M178 81'
+for(let a=0;a<12;a++)wire+=' L'+(a%2?191:165)+' '+(82+(tip-82)*(a+1)/13)
+s+='<path d="'+wire+'L178 '+tip+'" fill="none" stroke="#b6d3df" stroke-width="2.4"/>'+line(c,tip,c,top,'#f1e9ce',2)+rect(c-6,top-4,12,8,steel)
+s+=rect(64,surface,228,441-surface,blue+'33',0)
+s+=rect(129,top,98,100,'url(#sample)',5)+rect(129,top,98,6,'#ffdfaa',3)+txt(c,top+38,letters[obj],'#543522',27)
+s+='<rect x="64" y="'+surface+'" width="228" height="'+(441-surface)+'" fill="'+blue+'" opacity=".31"/><path d="M63 214V441H293V214" fill="none" stroke="#c8e3ed" stroke-width="5" stroke-linejoin="round"/>'
+s+=line(64,surface,292,surface,blue,3)+'<path d="M68 267H292" stroke="#ecf9ff" stroke-dasharray="4 5" opacity=".8"/>'+txt(179,474,fluids[j],'#eefaff',16)
+s+=rect(331,10,136,448,'#ebf2ee',12)+txt(399,36,'Шкала, Н','#1f4053',16)
+for(let a=0;a<=80;a++){let y=56+a*4.64;s+=line(349,y,a%10===0?392:a%5===0?383:368,y,'#21475b',a%10===0?2:1);if(a%10===0)s+=txt(415,y+5,a/10,'#193749',16)}
+let mark=56+read*46.4
+s+=line(335,mark,395,mark,'#c04d16',2.5)+'<path d="M365 '+mark+'l-22 -7v14Z" fill="#db561c"/>'
+s+=txt(554,42,'Поділка','#bfd4df',16)+txt(554,68,'0,1 Н','#fff',22)+rect(482,94,145,66,'#20495d',13)+txt(554,118,'Показ','#cae2ec',15)+txt(554,146,show?unit(read)+' Н':'? Н','#85e5cb',24)
+if($('vectors').checked){
+s+=txt(554,202,'Сили','#e3f2f7',18)+line(508,323,606,323,'#a1bac5',1)+arrow(511,323,-T*10,'#78e5cb','T')+arrow(600,323,-lift*10,'#ffb675','Fₐ')+arrow(554,323,weight*10,'#ffffff','mg')+rect(546,315,16,16,steel)}
+return s
+}
+function paint(){
+const j=$('fluid').selectedIndex,r=model(obj,j,z),show=mode!==0&&$('visible').checked
+$('level').value=z;$('rig').innerHTML=scene(r,j,show)
+$('state').textContent=z<20?'У повітрі':z===20?'Дотик до поверхні':z<60?'Часткове занурення':'Повне занурення'
+$('fraction').textContent='Занурено '+fmt(100*r.q)+' %'
+select('stops',[0,40,70,100].indexOf(z))
+$('capture').textContent=z<20?'Зафіксувати F₁':z<60?'Перевірити положення':'Зафіксувати F₂'
+$('pair').innerHTML=['F₁ · повітря','F₂ · рідина'].map((l,i)=>'<div><small>'+l+'</small>'+([air,wet][i]===null?'—':unit([air,wet][i])+' Н')+'</div>').join('')
+$('calc').hidden=mode!==0||wet===null
+$('hint').textContent=air===null?'Спершу зафіксуй показ у повітрі.':wet!==null?'Знайди різницю F₁ − F₂. Перевір, чи зміниться F₂, якщо опустити тіло глибше.':z<60?'Поступово опускай зразок. Для визначення густини вся верхня грань має опинитися на рівні рідини або нижче.':'Тіло повністю занурене і не торкається дна. Зафіксуй F₂.'
+}
+function draw(){
+select('modes',mode);select('samples',obj);$('manual').hidden=mode!==0;$('show').hidden=mode===0;$('fluids').hidden=mode!==2
+let j=$('fluid').selectedIndex
+$('medium').textContent=fluids[j]+' · '+dens[j]+' кг/м³'
+$('error').textContent='';paint();update()
+}
+function message(s,ok=false){$('error').className=ok?'good':'';$('error').textContent=s}
+function valid(id,x){const v=Number($(id).value.trim().replace(',','.'));return Number.isFinite(v)&&Math.abs(v-x)<1e-7}
+function take(){
+if(z>=20&&z<60)return message('Зразок не занурено повністю. Потрібно витіснити об’єм усього тіла.')
+if(z>=60&&air===null)return message('Спочатку виміряй F₁ в повітрі.')
+let r=model(obj,$('fluid').selectedIndex,z)
+if(!mode&&!valid('entry',r.read))return message('Зчитай показ за помаранчевою стрілкою. Кожна мала поділка дорівнює 0,1 Н.')
+if(z<20){air=r.read;wet=null;$('fa').value=$('rho').value=''}else wet=r.read
+$('entry').value='';paint();message(z<20?'Відлік у повітрі збережено.':'Відлік у рідині збережено.',true)
+}
+function record(){
+if(wet===null||air===null)return message('Потрібні обидва відліки для одного зразка.')
+let j=$('fluid').selectedIndex,F=Math.round((air-wet)*10)/10,rho=Math.round(dens[j]*air/F)
+if(!mode&&!valid('fa',F))return message('Перевір різницю показів у повітрі та в рідині.')
+if(!mode&&!valid('rho',rho))return message('Помнож густину рідини на F₁ та поділи на F₁ − F₂.')
+if(rows.some(r=>r.i===obj&&r.j===j))return message('Ця пара вже є в журналі. Зміни зразок або рідину.')
+rows.push({i:obj,j,air,wet,F,rho});update();message('Тіло '+letters[obj]+' · '+rho+' кг/м³. Дослід записано.',true)
+}
+function data(){return [['№','Тіло','Рідина','ρᵣ, кг/м³','F₁, Н','F₂, Н','Fₐ, Н','ρ, кг/м³'],...rows.map((r,i)=>[i+1,letters[r.i],fluids[r.j],dens[r.j],unit(r.air),unit(r.wet),unit(r.F),r.rho])]}
+function update(){
+$('counter').textContent='У воді '+rows.filter(r=>r.j===0).length+' / 3 · усього '+rows.length+' / 9'
+$('table').innerHTML=rows.length?'<table>'+data().map((row,i)=>'<tr>'+row.map(v=>i?'<td>'+v+'</td>':'<th>'+v+'</th>').join('')+(i&&tab!==6?'<td><button aria-label="Видалити запис" onclick="rows.splice('+(i-1)+',1);draw()">×</button></td>':'')+'</tr>').join('')+'</table>':'<p>Зроби два відліки й додай перший дослід.</p>'
+let y=v=>274-30*v,c='#32566a',s='',step=546/Math.max(rows.length,1)
+for(let a=0;a<=8;a++)s+=line(40,y(a),596,y(a),'#d2e0e5')+txt(22,y(a)+5,a,c)
+rows.forEach((r,i)=>{let x=44+step*(i+.5),w=Math.min(38,step*.34)
+s+=rect(x-w-2,y(r.air),w,30*r.air,'#087e77',3)+rect(x+2,y(r.wet),w,30*r.wet,'#d97839',3)+txt(x,298,i+1,c,16)})
+$('chart').innerHTML=s;$('key').innerHTML='<b style="color:#087e77">■ F₁ · у повітрі</b><b style="color:#a8531e">■ F₂ · у рідині</b>'
+let a=rows[0]
+$('insight').textContent=a?'Дослід № 1. '+unit(a.air)+' Н − '+unit(a.wet)+' Н = '+unit(a.F)+' Н.':''
+$('readings').textContent=rows.length?rows.map((r,i)=>(i+1)+'. '+letters[r.i]+' · '+fluids[r.j].toLowerCase()+' → '+r.rho+' кг/м³').join('　'):'Запиши результати хоча б одного досліду.'
+$('report').textContent=['7 клас · Лабораторна робота № 9 · '+new Date().toLocaleDateString('uk-UA'),'Гідростатичне зважування тіла',$('student').value,'Дані симуляції. Ціна поділки 0,1 Н. Виштовхуванням у повітрі нехтуємо. Зразок повністю занурений і не торкається дна.','Мета — визначити густину тіла за двома відліками.','Гіпотеза. '+$('hyp').value,a?'Приклад. ρ = '+dens[a.j]+' · '+unit(a.air)+' / ('+unit(a.air)+' − '+unit(a.wet)+') = '+a.rho+' кг/м³.':'','Висновок. '+$('result').value,'Вплив глибини. '+$('answer').value].join('\n')
+}
+$('student').oninput=update;window.onbeforeprint=update;go(3)
+</script></html>
