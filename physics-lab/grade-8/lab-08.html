@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>№ 8 · Паралельне з’єднання · Дмитро Сич</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f7;color:#163443;font:15px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dae4e7}main,header>div{width:min(1170px,94%);margin:auto}header>div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:15px 0}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:750;line-height:1.25;letter-spacing:-.5px}.brand i{font:34px/44px Arial;background:#087f79;color:white;border-radius:13px;width:44px;text-align:center}small{font-size:12px;color:#627d89;display:block;font-weight:500;letter-spacing:0}a{color:#087770;text-decoration:none;font-weight:650}button,input,textarea,select,.btn{color:inherit;font:inherit;border:1px solid #d8e3e7;background:white;padding:10px 14px;border-radius:10px;min-width:0}button,.btn{cursor:pointer;font-weight:650;font-size:14px}button:hover,a.btn:hover{border-color:#099789;box-shadow:0 2px 9px #124c4815}button:disabled{opacity:.48;cursor:default}.on,.btn{background:#087e77;color:white;border-color:#087e77}h1,h2,h3{line-height:1.2;letter-spacing:-.6px;margin:10px 0}h1{font-size:clamp(24px,3vw,34px)}h2{font-size:21px}h3{font-size:18px}p{margin:8px 0 15px;color:#516e7d}.cap{font-size:12px;color:#087d74;letter-spacing:1.3px;font-weight:750;text-transform:uppercase}.box{border:1px solid #dbe6ea;border-radius:17px;background:white;padding:22px}.night{background:#102e3e;color:white;overflow:hidden;border-radius:18px;position:relative}.night:before{content:"";position:absolute;inset:0;background:linear-gradient(#89dfeb0b 1px,transparent 1px),linear-gradient(90deg,#89dfeb0b 1px,transparent 1px),radial-gradient(ellipse at 70% 50%,#265166,transparent 64%);background-size:25px 25px,25px 25px,auto;pointer-events:none}.night>*{position:relative}.night .cap{color:#72dac5}.night p{color:#c2d6de}footer{margin:30px 0;color:#66808c;font-size:13px}svg{display:block;width:100%}input[type=checkbox],input[type=range]{accent-color:#087e77}textarea{width:100%;min-height:95px}label{display:block;margin:12px 0}button:focus-visible,a:focus-visible{outline:3px solid #eea351} @media(max-width:620px){.brand{font-size:15px}.box{padding:15px}header a{font-size:12px}header>div{gap:6px}.brand i{width:36px;font:26px/36px Arial}body{font-size:14px}}
+</style><header><div><div class="brand"><i>⚛</i><div>Фізична лабораторія<small>Дмитро Сич</small></div></div><a href="../index.html#grade-8">← Каталог робіт</a></div></header><main>
+<style>
+#tabs,#modes,.seg{display:flex;gap:5px;overflow:auto}#tabs{border-bottom:1px solid #d4e0e4;margin:8px 0 18px}#tabs button{border:none;border-bottom:3px solid transparent;background:none;white-space:nowrap;color:#5a7484;border-radius:0}#tabs .on{color:#087f79;border-color:#087f79}#modes{background:#e4edef;border-radius:12px;padding:4px}#modes button{background:none;border:0;padding:8px 12px;font-size:13px}#modes .on{background:white;color:#087f79}.grid{display:grid;grid-template-columns:1.8fr minmax(310px,1fr);gap:17px;align-items:start}.seg button{flex:1;padding:10px 4px}.night{padding:16px}.night button{background:#214554;color:#deedf1;border:1px solid #446775;font-size:12px;padding:7px 11px}.night small{color:#bdd6de}.night svg{max-height:510px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metrics div{padding:11px;background:#f1f6f8;border-radius:10px;font-size:19px;font-weight:bold}.metrics div:last-child,.hint{background:#e4f6f2;color:#08766e}.hint{padding:13px;border-radius:10px;margin-top:12px;font-size:14px}.wide{width:100%}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:left}td,th{padding:11px;border-bottom:1px solid #dfebed}th{font-size:12px;background:#f1f6f8}td button{padding:4px 9px}#journal{margin:18px 0}#chart{max-height:355px}#error{color:#9d431c;font-size:13px}#stage:fullscreen{display:flex;flex-direction:column;justify-content:center}#stage:fullscreen svg{max-height:80vh}#report{white-space:pre-wrap}#journal h3{margin-top:20px} [hidden]{display:none!important}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:10px}.night svg{max-height:440px}#tabs button{padding:9px}#tabs{gap:0}#modes button{font-size:12px}.night .row{gap:6px}}
+@media print{header,#heading,#tabs,#work,#actions,#counter,footer,button,.no{display:none!important}#journal,#report,#graph{display:block!important;border:0;padding:0}main{width:100%}td,th{padding:5px;font-size:11px}.scroll{overflow:visible}#chart{max-height:210px}body{font-size:12px}tr,#graph{break-inside:avoid}}
+</style>
+<div id="heading" style="margin-top:22px"><div class="row"><div class="cap">8 клас · Лабораторна робота № 8</div><div id="modes"><button>Учень</button><button>Демонстрація</button><button>Дослідник</button></div></div><h1>Дослідження паралельного з’єднання провідників</h1><p>Як струм розподіляється між двома гілками? Що станеться, якщо одну з них вимкнути?</p></div>
+<nav id="tabs"></nav>
+<style>
+.grid{grid-template-columns:minmax(0,1.85fr) minmax(310px,1fr)}.grid>*{min-width:0}.night .row{gap:6px}.night #flip{background:#7de3ca;color:#103b42;font-size:14px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:65vh}.night small{color:#cbe3e7}.night b{color:#86e5ce;font-size:14px}#tabs button{white-space:nowrap}.fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fields label{margin:0;font-size:13px}.fields input{width:100%;padding:8px;margin-top:4px}.fields label:last-child{grid-column:1/-1}#error{margin-top:8px;color:#954510}.good{color:#087e77!important}.grid h2{margin-top:0}.seg svg{width:54px;margin:0 auto 3px}#faces button{padding:6px 2px}summary{cursor:pointer}#report{overflow-wrap:anywhere}#stage figure{margin:0}#stage figcaption{color:#c0d6dc;font-size:12px;padding:10px 0;border-top:1px solid #315260}#table{font-variant-numeric:tabular-nums}#compare{gap:12px;display:flex;flex-wrap:wrap;margin:12px 0}#compare div{flex:1;min-width:125px;padding:12px;background:#e9f6f4;border-radius:10px}#compare small{margin-bottom:4px}#material{max-width:100%}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:12px}.night svg{max-height:430px}}@media print{#graph{break-inside:avoid}#chart{max-height:230px}#report{white-space:pre-wrap}#journal h2{font-size:16px}td,th{padding:4px}#graphLink{display:none}}
+</style><style>
+#stage{align-self:start}#stage #run{background:#7ce5cd;color:#123c44;font-size:15px}#stage figcaption{color:#c1d8df;font-size:12px;margin-top:12px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:64vh}#stage input{width:100%;padding:0;accent-color:#7ce5cd}#stage b{font-size:14px}#stage .row{gap:6px}#rig{max-height:590px}#panel h2{margin-top:0}#panel label{font-size:14px;margin:8px 0 5px}#panel select,#panel input[type=range]{width:100%;padding:6px}#panel input[type=range]{padding:0}.bath{padding:10px 13px 7px;margin:9px 0;border-radius:12px;background:#e6f5fc;color:#18597d}.hot{background:#fff1e5;color:#974818}.bath input[type=range]{accent-color:#2282ac}.hot input[type=range]{accent-color:#c36027}.bath output{font-weight:700}.bath .row{gap:4px}.metrics{margin:10px 0}.metrics div{font-size:17px}#manual label{display:block}#manual input{padding:7px;width:100%}#manual{margin-bottom:10px}#comparison,.eq{background:#e9f6f3;border-radius:12px;padding:14px;color:#145e5a;margin:15px 0}.eq{font-size:18px;font-weight:650}li{margin-bottom:9px}#error{font-size:13px}#key{font-size:13px;font-weight:600}#chart{max-height:300px}summary{cursor:pointer}#plotPick{max-width:100%}#table{font-size:13px}td,th{padding:8px}.no{display:block}
+@media(max-width:470px){#stage .row button{font-size:12px;padding:8px}#stage #run{font-size:13px}#stage{padding:9px}.night svg{min-height:0}}@media print{#table td,#table th{font-size:9px;padding:4px}#table table{white-space:normal}.no{display:none!important}}
+</style>
+<style>
+#panel .seg button{padding:9px}#panel label{display:block}#panel .row{display:flex}#metrics b{display:block;font-size:21px;margin-top:4px}#metrics{grid-template-columns:1fr 1fr}.reference{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:8px 0}.reference span{display:flex;justify-content:space-between;background:#eef5f6;border-radius:8px;padding:7px 9px;font-size:13px}#panel input[type=text]{width:100%;padding:9px}#panel .choice{border-top:1px solid #dce8ea;margin-top:10px}#stage .row button{font-size:13px;padding:9px}#stage #run{font-size:14px}#stage .row{gap:6px}#stage:fullscreen{overflow:auto}#response{margin:8px 0}#panel .bath{padding:8px 12px}.reference b{color:#0c776f}#stage figcaption{line-height:1.5}#key{line-height:1.6}#identified{font-size:13px;margin:5px 0;color:#497080}#panel h2{font-size:18px}.titlebar{display:flex;align-items:center;justify-content:space-between;gap:5px}#showRef{font-size:12px;padding:6px 9px}
+</style>
+<style>#stage .row{flex-wrap:wrap}#panel select{width:100%;padding:9px}#panel .metrics div{font-size:14px}#rig [role=button]{cursor:pointer}#rig [role=button]:focus{outline:3px solid orange}.wire{animation:flow 1.3s linear infinite}@keyframes flow{to{stroke-dashoffset:-32}}@media(prefers-reduced-motion:reduce){.wire{animation:none}}#stage #run{padding:12px 18px}#panel .seg button{flex:1}#stage #rig{max-height:570px}#panel #hint{line-height:1.45}</style>
+<style>#panel .seg button{padding:9px 4px;font-size:13px}#stage .seg{margin:7px 0 14px}#stage .seg button{color:#e4f6ff;font-size:14px}#stage .seg button.on{background:#9fdfef;color:#142e40}#measure{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:12px 0}#measure div{background:#edf5f8;border-radius:10px;text-align:center;font-size:13px;padding:8px 1px}#measure b{display:block;font-size:15px;line-height:1.6;color:#14627c}#stage small{color:#cedfe8}#panel .bath{margin:6px 0}#stage .seg button{white-space:normal}#stage #rig{max-height:490px}</style>
+<style>#stage #rig{max-height:560px}#stage #keys button.on{background:#80ebcd}#stage .seg button{padding:10px 3px}#panel .wide{margin-top:10px}#panel h3{margin:13px 0 0}#measure b{font-size:14px}</style>
+<div id="work">
+<section class="box" hidden><h2>Що станеться, коли згасне одна лампа?</h2><p>Уяви дві лампи, кожна зі своїм вимикачем, під’єднані паралельно. У моделі замість ламп візьмемо провідники зі сталим опором. Перевір, що відбувається із загальним струмом та струмом у другій гілці після вимкнення першої.</p><label>Моя гіпотеза<textarea id="hyp" placeholder="Чи перейде весь струм із першої гілки у другу? Від чого залежить відповідь?"></textarea></label><button class="btn" onclick="go(3)">Перевірити гіпотезу →</button></section>
+<section class="box" hidden><h2>Спільні вузли та окремі гілки</h2><p>За двох замкнених ключів обидва провідники приєднані до тієї самої пари вузлів. Напруга на них однакова. Через провідник з меншим опором проходить більший струм.</p>
+<div class="eq">U = U₁ = U₂　　I = I₁ + I₂　　I₁ / I₂ = R₂ / R₁</div>
+<p>Еквівалентний опір двох увімкнених гілок менший за кожен з окремих опорів. Його можна знайти двома способами.</p><div class="eq">R = U / I　　R = R₁R₂ / (R₁ + R₂)</div>
+<p>Якщо ключ розімкнений, струм у цій гілці нульовий. Напруга на її резисторі дорівнює нулю, а вся напруга між вузлами припадає на розімкнений ключ. За однієї ввімкненої гілки опір навантаження дорівнює її опору.</p>
+<details><summary>Коли гілки впливають одна на одну?</summary><p>Якщо опір спільних проводів Rп дорівнює нулю, ідеальне джерело підтримує сталу напругу між вузлами. У режимі «Дослідник» можна додати опір спільної ділянки. Тоді частина напруги припадає на неї.</p><div class="eq">U = Uдж − I · Rп</div><p>Після від’єднання однієї гілки загальний струм зменшується, падіння напруги на проводах стає меншим, а напруга на іншій гілці зростає.</p></details><button onclick="go(3)">До установки →</button></section>
+<section class="box" hidden><h2>Хід роботи</h2><ol><li>У режимі «Учень» установи 6 В, 10 Ом і 20 Ом. Замкни обидва ключі.</li><li>Зчитай покази трьох амперметрів. Перемикай вольтметр між вузлами та кожним провідником. Покази зберігаються до зміни умов.</li><li>Додай покази I₁ та I₂. Для визначення опору поділи напругу між вузлами на показ загального амперметра. Запиши дослід.</li><li>Вимкни першу гілку. Повтори вимірювання. Порівняй I та I₂ до і після вимкнення. Перевір показ вольтметра на відключеному резисторі.</li><li>Увімкни обидві гілки, установи однакові опори й перевір, як поділиться струм.</li></ol>
+<p>У режимі «Дослідник» додай 5 Ом спільного опору й повтори перші два досліди. Що змінилося для другої гілки?</p><details><summary>Межі моделі</summary><p>Ідеальні прилади й джерело постійної напруги. Опори сталі, перехідні процеси не враховано. Опір спільних проводів зосереджено на верхній ділянці. Струм округлено до 0,001 А, напругу до 0,01 В. Через це показ загального амперметра й сума показів двох інших можуть різнитися на 0,001 А.</p></details><button onclick="go(3)">До установки →</button></section>
+<section class="grid"><div id="stage" class="night"><div class="row"><b id="state"></b><button id="run" onclick="both()">Увімкнути обидві</button><button onclick="expand()" aria-label="На весь екран">⛶</button></div>
+<svg id="rig" viewBox="0 0 700 555" role="group" aria-label="Дві паралельні гілки з незалежними ключами, три амперметри та вольтметр"></svg>
+<small>Ключі гілок</small><div class="seg" id="keys"><button onclick="branch(0)">К₁</button><button onclick="branch(1)">К₂</button></div>
+<small>Куди під’єднати вольтметр?</small><div class="seg" id="volts"><button onclick="probe(0)">Між вузлами</button><button onclick="probe(1)">До R₁</button><button onclick="probe(2)">До R₂</button></div>
+<figcaption>Ключі можна перемикати на схемі. Рухомі штрихи позначають умовний напрям струму. Силу струму зчитуй з приладів.</figcaption></div>
+<aside class="box" id="panel"><div class="titlebar"><h2>Умови досліду</h2><button id="showRef" onclick="go(1)">Формули</button></div>
+<div class="bath hot" ><label class="row" for="sourceV">Напруга джерела<output id="sourceVV"></output></label><input id="sourceV" type="range" min="3" max="12" step="1" value="6" oninput="change()"></div>
+<div class="bath " ><label class="row" for="one">Перший опір R₁<output id="oneV"></output></label><input id="one" type="range" min="5" max="40" step="5" value="10" oninput="change()"></div>
+<div class="bath " ><label class="row" for="two">Другий опір R₂<output id="twoV"></output></label><input id="two" type="range" min="5" max="40" step="5" value="20" oninput="change()"></div>
+<div class="bath hot" id="research" hidden><label class="row" for="extra">Спільний опір Rп<output id="extraV"></output></label><input id="extra" type="range" min="0" max="10" step="1" value="5" oninput="change()"></div>
+<div class="row"><button onclick="swap()">⇄ Поміняти опори</button><button onclick="reset()">↺ Спочатку</button></div>
+<h3>Покази приладів</h3><div id="measure"></div><div id="manual" hidden><label>Сума I₁ + I₂, А<input type="text" id="sumI" inputmode="decimal" placeholder="До тисячних"></label><label>Опір навантаження U / I, Ом<input type="text" id="calcR" inputmode="decimal" placeholder="До сотих"></label></div>
+<button class="btn wide" onclick="record()">Перевірити й записати</button><div id="error" role="status"></div><div id="hint" class="hint"></div></aside></section>
+<section class="box" hidden><h2>Перевірка вимірювань</h2><div id="comparison"></div><p>Для порівняння залиш незмінними опори та напругу джерела. Запиши один дослід з обома гілками й другий з однією. Вибирай записи над діаграмою.</p><button onclick="go(3)">← До установки</button></section>
+<section class="box" hidden><h2>Висновки</h2><label>Як пов’язані три сили струму? Які відліки напруги отримано за обох замкнених ключів?<textarea id="result"></textarea></label><label>Порівняй два досліди. Чи змінився струм у гілці, що залишилась увімкненою? Поясни роль спільного опору.<textarea id="answer"></textarea></label><button class="btn" onclick="go(6)">Сформувати звіт →</button></section>
+<section class="box" hidden><div class="row"><input id="student" placeholder="Ім’я та клас (за бажанням)"><button class="btn" onclick="print()">Друк / PDF</button></div></section></div>
+<section id="report" class="box" hidden></section>
+<section id="journal" class="box"><div class="row"><h2>Журнал вимірювань</h2><small id="counter"></small><button id="graphLink" onclick="go(4)">До графіка →</button></div><div id="table" class="scroll"></div>
+<div id="graph" hidden><h3>Сила струму до розгалуження й у гілках</h3><div class="no"><label>Дослід для діаграми <select id="plotPick" onchange="plotReport()"></select></label></div><svg id="chart" viewBox="0 0 660 250"></svg><div id="key"></div><p id="insight"></p></div><div id="actions" class="row" style="margin-top:16px"><button onclick="csv()">Зберегти CSV</button><button onclick="if(confirm('Очистити всі вимірювання?')){rows=[];draw()}">Очистити журнал</button><button class="btn" onclick="go(5)">Висновки →</button></div></section>
+<footer>Фізична лабораторія · Дмитро Сич · Версія 0.14 · Дані залишаються у вкладці до перезавантаження.</footer></main>
+<script>
+const $=s=>document.getElementById(s),titles=['Завдання','Теорія','Обладнання','Експеримент','Результати','Висновки','Звіт'],fmt=v=>String(Math.round(v*10)/10).replace('.',',')
+function select(id,i){[...$(id).children].forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)})}
+function go(i){pause();tab=i;select('tabs',i);[...$('work').children].forEach((s,j)=>s.hidden=i!==j);$('journal').hidden=![3,4,6].includes(i);$('graph').hidden=i===3;$('actions').hidden=i===6;$('graphLink').hidden=i!==3;$('report').hidden=i!==6;draw();$('tabs').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
+function expand(){if(document.fullscreenElement)document.exitFullscreen();else if($('stage').requestFullscreen)$('stage').requestFullscreen().catch(()=>alert('Відкрий файл у звичайній вкладці браузера.'));else alert('Скористайся масштабуванням браузера.')}
+const line=(x,y,X,Y,c,w=1)=>`<path d="M${x} ${y}L${X} ${Y}" stroke="${c}" stroke-width="${w}"/>`,txt=(x,y,t,c='#dfefef',size=14)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="${c}" font-weight="600">${t}</text>`,rect=(x,y,w,h,c,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`
+function csv(){if(!rows.length)return alert('Журнал поки порожній.');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+data().map((r,i)=>[...r,i?'Симуляція':'Джерело'].join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='lab-08.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+let tab=3,mode=1,rows=[],selected=0,vp=0,active=[true,true],seen=[null,null,null]
+const fixed=(v,n=2)=>v.toFixed(n).replace('.',','),letters='АБВ',mint='#78edd1',blue='#8ad6ff',gold='#ffbc79'
+function pause(){}
+$('tabs').innerHTML=titles.map((s,i)=>'<button onclick="go('+i+')">0'+(i+1)+'　'+s+'</button>').join('')
+;[...$('modes').children].forEach((b,i)=>b.onclick=()=>{if(mode!==i){mode=i;reset()}go(3)})
+function circle(x,y,r,fill,stroke,w=3){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+w+'"/>'}
+function wire(path,flow){return '<path d="'+path+'" fill="none" stroke="'+(flow? '#338c87':'#83a6b6')+'" stroke-width="5" stroke-linejoin="round"/>'+(flow?'<path class="wire" d="'+path+'" stroke="'+mint+'" fill="none" stroke-width="4" stroke-dasharray="10 22"/>':'')}
+function message(s,ok=false){$('error').style.color=ok?'#087063':'#a23e23';$('error').textContent=s}
+const round=(x,n=2)=>Math.round(x*10**n+1e-8)/10**n
+function model(E,A,B,W,x,y){
+let g=(x?1/A:0)+(y?1/B:0),U=E/(1+W*g),I=U*g,J=x?U/A:0,K=y?U/B:0
+let a=[I,J,K].map(v=>round(v,3)),v=[U,x?U:0,y?U:0].map(q=>round(q)),z=g?v[0]/a[0]:null
+return {E,A,B,W,x,y,U,I,J,K,a,v,z,R:g?1/g:null,sum:round(a[1]+a[2],3),name:x&&y?'Обидві':x?'Лише 1':y?'Лише 2':'Вимкнено'}}
+function read(){return model(+$('sourceV').value,+$('one').value,+$('two').value,mode===2?+$('extra').value:0,...active)}
+function meter(x,y,label,value,c){
+return circle(x,y,29,'#163a4d',c,3)+txt(x,y+8,label,c,22)+rect(x-62,y-76,124,36,'#224a5d',9)+txt(x,y-51,value,c,20)}
+function scene(r){
+let s=wire('M325 97H46V234',r.I)+wire('M654 234V97H358',r.I)
+s+=line(325,63,325,131,'#e8f5fa',6)+line(358,78,358,116,'#e8f5fa',9)+txt(301,76,'+',gold,22)+txt(379,76,'−',blue,22)+txt(341,40,'Джерело · '+r.E+' В','#e2f1fa',17)+meter(158,97,'A',fixed(r.a[0],3)+' А',gold)+txt(199,81,'+',gold,16)
+if(mode===2)s+=rect(470,80,113,34,'#f2ce99')+txt(527,104,r.W+' Ом','#163847',19)+txt(526,51,'Спільні проводи',gold,16)
+s+=wire('M46 234V412',r.y)+wire('M654 412V234',r.y)
+for(let j of [0,1]){
+let y=j?412:234,b=j?r.y:r.x,c=b?mint:gold
+s+=wire('M46 '+y+'H112',b)+wire('M184 '+y+'H654',b)
+s+='<g onclick="branch('+j+')" style="cursor:pointer"><rect x="87" y="'+(y-80)+'" width="123" height="112" fill="transparent"/>'+txt(148,y-57,j?'К₂':'К₁',c,19)+line(112,y,184,b?y:y-36,c,5)+circle(112,y,6,'#183c4e',c)+circle(184,y,6,'#183c4e',c)+'</g>'
+s+=meter(288,y,j?'A₂':'A₁',fixed(r.a[j+1],3)+' А',gold)+txt(246,y-15,'+',gold,16)
+s+=rect(415,y-23,136,46,'#b8e4f9')+rect(420,y-18,126,36,'#21455b')+txt(483,y+7,(j?'R₂ · ':'R₁ · ')+(j?r.B:r.A)+' Ом',blue,19)
+}
+for(let x of [46,654])s+=circle(x,234,6,blue,blue,1)
+let l=vp?381:46,h=vp?585:654,y=vp===1?234:412,k=y+89,m=vp?(l+h)/2:415
+s+=wire('M'+l+' '+y+'V'+k+'H'+h+'V'+y,false)
+for(let x of [l,h])s+=circle(x,y,5,blue,blue,1)
+s+=circle(m,k,29,'#153a4b',blue)+txt(m,k+8,'V',blue,22)+txt(m-43,k-12,'+',blue,16)+rect(m-60,k-65,120,31,'#224a5d',8)+txt(m,k-43,fixed(r.v[vp])+' В',blue,19)
+return s}
+function branch(i){active[i]=!active[i];change()}
+function both(){let b=!active.every(Boolean);active=[b,b];change()}
+function probe(i){vp=i;message('');draw()}
+function swap(){let a=$('one').value;$('one').value=$('two').value;$('two').value=a;change()}
+function reset(){active=[mode===1,mode===1];vp=0;$('sourceV').value=6;$('one').value=10;$('two').value=20;$('extra').value=5;change()}
+function change(){seen.fill(null);$('sumI').value=$('calcR').value='';message('');draw()}
+function draw(){
+let r=read()
+select('modes',mode);select('volts',vp)
+$('research').hidden=mode!==2;$('manual').hidden=mode!==0
+for(let [id,v] of Object.entries({sourceV:r.E+' В',one:r.A+' Ом',two:r.B+' Ом',extra:r.W+' Ом'}))$(id+'V').textContent=v
+for(let i=0;i<2;i++){let e=$('keys').children[i];e.textContent=(i?'К₂':'К₁')+(active[i]?' · замкнено':' · розімкнено');e.classList.toggle('on',active[i]);e.setAttribute('aria-pressed',active[i])}
+$('state').textContent=r.x&&r.y?'Обидві гілки':r.x?'Перша гілка':r.y?'Друга гілка':'Гілки вимкнено'
+$('run').textContent=r.x&&r.y?'Вимкнути обидві':'Увімкнути обидві'
+$('rig').innerHTML=scene(r);seen[vp]=r.v[vp]
+$('measure').innerHTML=[...r.a,...seen].map((x,i)=>'<div>'+['I','I₁','I₂','U','U₁','U₂'][i]+'<b>'+(x===null?'—':fixed(x,i<3?3:2)+(i<3?' А':' В'))+'</b></div>').join('')
+$('hint').textContent=!r.I?'Обидва ключі розімкнені. Між вузлами є напруга, але струм не проходить. Увімкни гілку.':seen.includes(null)?'Перемкни вольтметр. Залишилось виміряти '+['U','U₁','U₂'].filter((_,i)=>seen[i]===null).join(', ')+'.':mode===0?'Для опору використай показ загального амперметра I та напругу між вузлами U.':'I₁ + I₂ = '+fixed(r.sum,3)+' А. За показами U / I ≈ '+fixed(round(r.z))+' Ом.'
+update()}
+function record(){
+let r=read()
+if(!r.I)return message('Увімкни хоча б одну гілку. За нульового струму ділення U / I неможливе.')
+if(seen.includes(null))return message('Зніми покази вольтметра в усіх трьох положеннях.')
+if(!mode)for(let [id,v,d,msg] of [['sumI',r.sum,.00050001,'Додай виміряні струми обох гілок.'],['calcR',r.z,.0050001,'Поділи U між вузлами на загальний струм I. Округли до сотих.']]){
+let val=$(id).value.trim().replace(',','.'),x=Number(val);if(!val||!Number.isFinite(x)||Math.abs(x-v)>d)return message(msg)}
+if(rows.some(q=>['E','A','B','W','x','y'].every(k=>q[k]===r[k])))return message('Такі умови вже записано. Перемкни ключ або зміни параметри.')
+rows.push(r);selected=rows.length-1;update();message('Записано дослід № '+rows.length+'. Перейди до результатів або зміни стан гілки.',true)}
+function data(){return [['№','Гілки','Uдж, В','R₁, Ом','R₂, Ом','Rп, Ом','I, А','I₁, А','I₂, А','U, В','U₁, В','U₂, В','R, Ом'],...rows.map((r,i)=>[i+1,r.name,r.E,r.A,r.B,r.W,...r.a.map(v=>fixed(v,3)),...r.v.map(v=>fixed(v)),fixed(round(r.z))])]}
+function plot(r){
+let s='',c='#234a58',k=460/Math.max(r.a[0],r.sum)
+for(let [i,v] of [...r.a,r.sum].entries()){
+let y=15+i*54
+s+=txt(42,y+24,['I','I₁','I₂','I₁ + I₂'][i],c,17)+rect(84,y,460,36,'#e6f0f4',6)+rect(84,y,k*v,36,['#194b6a','#237eb5','#169784','#ce7427'][i],5)+txt(601,y+24,fixed(v,3)+' А',c,17)}
+return s}
+function compare(r){
+let others=rows.filter(q=>['E','A','B','W'].every(k=>q[k]===r[k])&&(q.x&&q.y)!==(r.x&&r.y))
+return others.map(q=>{let both=r.x&&r.y?r:q,only=both===r?q:r,j=only.x?1:2;return 'Гілка '+j+' · з обома гілками (№ '+(rows.indexOf(both)+1)+') струм у ній '+fixed(both.a[j],3)+' А, з однією (№ '+(rows.indexOf(only)+1)+') — '+fixed(only.a[j],3)+' А.'}).join(' ')}
+function plotReport(){
+selected=Math.max(0,$('plotPick').selectedIndex);let r=rows[selected]
+$('report').textContent=['8 клас · № 8 · Паралельне з’єднання провідників','Віртуальний дослід · '+$('student').value,'Гіпотеза — '+$('hyp').value,'Висновок — '+$('result').value,'Аналіз — '+$('answer').value].join('\n')
+$('chart').hidden=!r;$('chart').innerHTML=r?plot(r):''
+$('key').textContent=r?'№ '+(selected+1)+' · I = '+fixed(r.a[0],3)+' А. Сума I₁ + I₂ = '+fixed(r.sum,3)+' А. Розбіжність через округлення — '+fixed(Math.abs(r.sum-r.a[0]),3)+' А.':''
+$('comparison').textContent=r?$('key').textContent+' '+compare(r):'Запиши перший дослід.'
+$('insight').textContent=r?'Опір навантаження за моделлю ≈ '+fixed(round(r.R))+' Ом, за відліками ≈ '+fixed(round(r.z))+' Ом. '+(r.W?'Падіння напруги на спільній ділянці — '+fixed(r.E-r.v[0])+' В. ':'')+compare(r):''}
+function update(){
+$('counter').textContent='Дослідів · '+rows.length
+$('table').innerHTML=rows.length?'<table>'+data().map((r,i)=>'<tr>'+r.map(v=>i?'<td>'+v+'</td>':'<th>'+v+'</th>').join('')+(i&&tab!==6?'<td><button aria-label="Видалити рядок" onclick="rows.splice('+(i-1)+',1);update()">×</button></td>':'')+'</tr>').join('')+'</table>':'<p>Зніми покази приладів і запиши перший дослід.</p>'
+$('plotPick').innerHTML=rows.map((r,i)=>'<option>№ '+(i+1)+' · '+r.name+' · '+r.A+' і '+r.B+' Ом · '+r.E+' В · проводи '+r.W+' Ом</option>').join('')
+$('plotPick').selectedIndex=Math.max(0,Math.min(selected,rows.length-1));plotReport()}
+$('student').oninput=plotReport;window.onbeforeprint=plotReport;reset();go(3)
+</script></html>

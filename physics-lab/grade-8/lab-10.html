@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>№ 10 · ККД нагрівника · Дмитро Сич</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f7;color:#163443;font:15px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dae4e7}main,header>div{width:min(1170px,94%);margin:auto}header>div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:15px 0}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:750;line-height:1.25;letter-spacing:-.5px}.brand i{font:34px/44px Arial;background:#087f79;color:white;border-radius:13px;width:44px;text-align:center}small{font-size:12px;color:#627d89;display:block;font-weight:500;letter-spacing:0}a{color:#087770;text-decoration:none;font-weight:650}button,input,textarea,select,.btn{color:inherit;font:inherit;border:1px solid #d8e3e7;background:white;padding:10px 14px;border-radius:10px;min-width:0}button,.btn{cursor:pointer;font-weight:650;font-size:14px}button:hover,a.btn:hover{border-color:#099789;box-shadow:0 2px 9px #124c4815}button:disabled{opacity:.48;cursor:default}.on,.btn{background:#087e77;color:white;border-color:#087e77}h1,h2,h3{line-height:1.2;letter-spacing:-.6px;margin:10px 0}h1{font-size:clamp(24px,3vw,34px)}h2{font-size:21px}h3{font-size:18px}p{margin:8px 0 15px;color:#516e7d}.cap{font-size:12px;color:#087d74;letter-spacing:1.3px;font-weight:750;text-transform:uppercase}.box{border:1px solid #dbe6ea;border-radius:17px;background:white;padding:22px}.night{background:#102e3e;color:white;overflow:hidden;border-radius:18px;position:relative}.night:before{content:"";position:absolute;inset:0;background:linear-gradient(#89dfeb0b 1px,transparent 1px),linear-gradient(90deg,#89dfeb0b 1px,transparent 1px),radial-gradient(ellipse at 70% 50%,#265166,transparent 64%);background-size:25px 25px,25px 25px,auto;pointer-events:none}.night>*{position:relative}.night .cap{color:#72dac5}.night p{color:#c2d6de}footer{margin:30px 0;color:#66808c;font-size:13px}svg{display:block;width:100%}input[type=checkbox],input[type=range]{accent-color:#087e77}textarea{width:100%;min-height:95px}label{display:block;margin:12px 0}button:focus-visible,a:focus-visible{outline:3px solid #eea351} @media(max-width:620px){.brand{font-size:15px}.box{padding:15px}header a{font-size:12px}header>div{gap:6px}.brand i{width:36px;font:26px/36px Arial}body{font-size:14px}}
+</style><header><div><div class="brand"><i>⚛</i><div>Фізична лабораторія<small>Дмитро Сич</small></div></div><a href="../index.html#grade-8">← Каталог робіт</a></div></header><main>
+<style>
+#tabs,#modes,.seg{display:flex;gap:5px;overflow:auto}#tabs{border-bottom:1px solid #d4e0e4;margin:8px 0 18px}#tabs button{border:none;border-bottom:3px solid transparent;background:none;white-space:nowrap;color:#5a7484;border-radius:0}#tabs .on{color:#087f79;border-color:#087f79}#modes{background:#e4edef;border-radius:12px;padding:4px}#modes button{background:none;border:0;padding:8px 12px;font-size:13px}#modes .on{background:white;color:#087f79}.grid{display:grid;grid-template-columns:1.8fr minmax(310px,1fr);gap:17px;align-items:start}.seg button{flex:1;padding:10px 4px}.night{padding:16px}.night button{background:#214554;color:#deedf1;border:1px solid #446775;font-size:12px;padding:7px 11px}.night small{color:#bdd6de}.night svg{max-height:510px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metrics div{padding:11px;background:#f1f6f8;border-radius:10px;font-size:19px;font-weight:bold}.metrics div:last-child,.hint{background:#e4f6f2;color:#08766e}.hint{padding:13px;border-radius:10px;margin-top:12px;font-size:14px}.wide{width:100%}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:left}td,th{padding:11px;border-bottom:1px solid #dfebed}th{font-size:12px;background:#f1f6f8}td button{padding:4px 9px}#journal{margin:18px 0}#chart{max-height:355px}#error{color:#9d431c;font-size:13px}#stage:fullscreen{display:flex;flex-direction:column;justify-content:center}#stage:fullscreen svg{max-height:80vh}#report{white-space:pre-wrap}#journal h3{margin-top:20px} [hidden]{display:none!important}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:10px}.night svg{max-height:440px}#tabs button{padding:9px}#tabs{gap:0}#modes button{font-size:12px}.night .row{gap:6px}}
+@media print{header,#heading,#tabs,#work,#actions,#counter,footer,button,.no{display:none!important}#journal,#report,#graph{display:block!important;border:0;padding:0}main{width:100%}td,th{padding:5px;font-size:11px}.scroll{overflow:visible}#chart{max-height:210px}body{font-size:12px}tr,#graph{break-inside:avoid}}
+</style>
+<div id="heading" style="margin-top:22px"><div class="row"><div class="cap">8 клас · Лабораторна робота № 10</div><div id="modes"><button>Учень</button><button>Демонстрація</button><button>Дослідник</button></div></div><h1>Визначення ККД електричного нагрівника</h1><p>Яка частка електричної енергії йде на нагрівання води?</p></div>
+<nav id="tabs"></nav>
+<style>
+.grid{grid-template-columns:minmax(0,1.85fr) minmax(310px,1fr)}.grid>*{min-width:0}.night .row{gap:6px}.night #flip{background:#7de3ca;color:#103b42;font-size:14px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:65vh}.night small{color:#cbe3e7}.night b{color:#86e5ce;font-size:14px}#tabs button{white-space:nowrap}.fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fields label{margin:0;font-size:13px}.fields input{width:100%;padding:8px;margin-top:4px}.fields label:last-child{grid-column:1/-1}#error{margin-top:8px;color:#954510}.good{color:#087e77!important}.grid h2{margin-top:0}.seg svg{width:54px;margin:0 auto 3px}#faces button{padding:6px 2px}summary{cursor:pointer}#report{overflow-wrap:anywhere}#stage figure{margin:0}#stage figcaption{color:#c0d6dc;font-size:12px;padding:10px 0;border-top:1px solid #315260}#table{font-variant-numeric:tabular-nums}#compare{gap:12px;display:flex;flex-wrap:wrap;margin:12px 0}#compare div{flex:1;min-width:125px;padding:12px;background:#e9f6f4;border-radius:10px}#compare small{margin-bottom:4px}#material{max-width:100%}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:12px}.night svg{max-height:430px}}@media print{#graph{break-inside:avoid}#chart{max-height:230px}#report{white-space:pre-wrap}#journal h2{font-size:16px}td,th{padding:4px}#graphLink{display:none}}
+</style><style>
+#stage{align-self:start}#stage #run{background:#7ce5cd;color:#123c44;font-size:15px}#stage figcaption{color:#c1d8df;font-size:12px;margin-top:12px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:64vh}#stage input{width:100%;padding:0;accent-color:#7ce5cd}#stage b{font-size:14px}#stage .row{gap:6px}#rig{max-height:590px}#panel h2{margin-top:0}#panel label{font-size:14px;margin:8px 0 5px}#panel select,#panel input[type=range]{width:100%;padding:6px}#panel input[type=range]{padding:0}.bath{padding:10px 13px 7px;margin:9px 0;border-radius:12px;background:#e6f5fc;color:#18597d}.hot{background:#fff1e5;color:#974818}.bath input[type=range]{accent-color:#2282ac}.hot input[type=range]{accent-color:#c36027}.bath output{font-weight:700}.bath .row{gap:4px}.metrics{margin:10px 0}.metrics div{font-size:17px}#manual label{display:block}#manual input{padding:7px;width:100%}#manual{margin-bottom:10px}#comparison,.eq{background:#e9f6f3;border-radius:12px;padding:14px;color:#145e5a;margin:15px 0}.eq{font-size:18px;font-weight:650}li{margin-bottom:9px}#error{font-size:13px}#key{font-size:13px;font-weight:600}#chart{max-height:300px}summary{cursor:pointer}#plotPick{max-width:100%}#table{font-size:13px}td,th{padding:8px}.no{display:block}
+@media(max-width:470px){#stage .row button{font-size:12px;padding:8px}#stage #run{font-size:13px}#stage{padding:9px}.night svg{min-height:0}}@media print{#table td,#table th{font-size:9px;padding:4px}#table table{white-space:normal}.no{display:none!important}}
+</style>
+<style>
+#panel .seg button{padding:9px}#panel label{display:block}#panel .row{display:flex}#metrics b{display:block;font-size:21px;margin-top:4px}#metrics{grid-template-columns:1fr 1fr}.reference{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:8px 0}.reference span{display:flex;justify-content:space-between;background:#eef5f6;border-radius:8px;padding:7px 9px;font-size:13px}#panel input[type=text]{width:100%;padding:9px}#panel .choice{border-top:1px solid #dce8ea;margin-top:10px}#stage .row button{font-size:13px;padding:9px}#stage #run{font-size:14px}#stage .row{gap:6px}#stage:fullscreen{overflow:auto}#response{margin:8px 0}#panel .bath{padding:8px 12px}.reference b{color:#0c776f}#stage figcaption{line-height:1.5}#key{line-height:1.6}#identified{font-size:13px;margin:5px 0;color:#497080}#panel h2{font-size:18px}.titlebar{display:flex;align-items:center;justify-content:space-between;gap:5px}#showRef{font-size:12px;padding:6px 9px}
+</style>
+<style>#stage .row{flex-wrap:wrap}#panel select{width:100%;padding:9px}#panel .metrics div{font-size:14px}#rig [role=button]{cursor:pointer}#rig [role=button]:focus{outline:3px solid orange}.wire{animation:flow 1.3s linear infinite}@keyframes flow{to{stroke-dashoffset:-32}}@media(prefers-reduced-motion:reduce){.wire{animation:none}}#stage #run{padding:12px 18px}#panel .seg button{flex:1}#stage #rig{max-height:570px}#panel #hint{line-height:1.45}</style>
+<style>#stage .seg{margin:10px 0}#stage .seg button{color:#dbf0fa;font-size:15px;padding:10px}#panel .seg button{font-size:14px}#panel .wide{margin-top:10px}#stage #rig{max-height:490px}#stage small{color:#cde5ed}#panel small{display:block;line-height:1.5;color:#486977}#panel #measure b{display:block;font-size:20px;margin-top:5px}#panel h3{margin:14px 0 6px}#panel select{font-size:14px}#stage .bath{background:#214758;color:#c3e4ee}#stage .bath input{accent-color:#ffd285}#stage output{color:#ffd285}#stage .seg button.on{background:#80ebcd;color:#173947}</style>
+<style>#stage #rig{max-height:555px}#stage .row{gap:7px}#panel .seg button{font-size:13px;padding:10px 2px}#panel .bath{margin:5px 0;padding:6px 12px}#panel .bath label{margin:4px 0}#stage .bar{margin:10px 0}#panel #measure{gap:5px}#measure:empty{display:none}#panel #measure div{padding:8px}#panel #measure b{font-size:17px}#panel input[type=text]{padding:7px}#budget{display:flex;height:18px;border-radius:6px;overflow:hidden;print-color-adjust:exact;margin:15px 0 7px}#split{font-size:14px;line-height:1.7}</style>
+<div id="work">
+<section class="box" hidden><h2>Чи вся енергія нагріває воду?</h2><p>Виміряй, скільки електричної енергії отримує нагрівник і скільки теплоти отримує вода. Проведи два досліди з однаковими масою води, напругою і часом. Зміни лише теплоізоляцію.</p><label>Моя гіпотеза<textarea id="hyp" placeholder="Як зміняться кінцева температура води та ККД, якщо утеплити посудину?"></textarea></label><button class="btn" onclick="go(3)">Перевірити гіпотезу →</button></section>
+<section class="box" hidden><h2>Енергетичний баланс</h2><p>Корисним результатом у цій роботі вважаємо нагрівання води. Частина енергії нагріває посудину, ще частина переходить у навколишнє середовище.</p>
+<div class="eq">E = U · I · τ　　Q = c · m · (T₂ − T₁)　　η = Q / E · 100 %</div>
+<p>Підстав напругу U у вольтах, силу струму I в амперах, час τ у секундах, масу m у кілограмах. Питома теплоємність води c = 4200 Дж/(кг·°C). Тоді E та Q отримаєш у джоулях.</p>
+<p>Щоб перейти до кілоджоулів, поділи кожне значення на 1000. У відношенні Q/E обидві енергії мають бути в однакових одиницях.</p>
+<h3>Що вимірюємо?</h3><p>ККД у цьому досліді характеризує всю установку за обраний час. Зі зростанням різниці температур води й повітря зростає швидкість тепловіддачі. Краща ізоляція зменшує цей потік.</p><details><summary>Як перевірити баланс?</summary><div class="eq">E = Q + C · (T₂ − T₁) + Qдовк</div><p>C — теплоємність посудини у Дж/°C. Теплота, що надійшла до довкілля, дорівнює різниці між витраченою енергією та енергією, яку отримали вода і посудина разом.</p></details><button onclick="go(3)">До установки →</button></section>
+<section class="box" hidden><h2>Хід роботи</h2><p>Віртуальна установка містить нагрівник, посудину з водою, джерело напруги, амперметр, вольтметр, термометр і таймер.</p><ol><li>У режимі «Учень» установи 200 г води, 20 В і 180 с. Залиш посудину без ізоляції. Запиши початкову температуру.</li><li>Запусти нагрівання. Зчитай напругу й силу струму. Час можна прискорити або перейти до кінця досліду. Пауза зупиняє модельний час.</li><li>Запиши кінцеву температуру. Обчисли E, Q та η за показами приладів. Уведи енергії в кДж і ККД у відсотках. Перевір і запиши дослід.</li><li>Вибери посилену ізоляцію, залишивши решту параметрів. Повтори дослід і відкрий «Результати». Зістав графіки та поясни різницю.</li><li>У режимі «Дослідник» зміни тільки теплоємність посудини. Чому за однакової витрати електроенергії вода нагрілася інакше?</li></ol>
+<details><summary>Межі моделі</summary><p>На початку вода, посудина й повітря мають температуру 20 °C. Опір нагрівника сталий і дорівнює 4 Ом. Теплоємність посудини в базових режимах становить 90 Дж/°C. Вода добре перемішана, її температура дорівнює температурі посудини. Випаровуванням і теплоємністю нагрівника нехтуємо.</p><p>Потужність тепловіддачі дорівнює k · (T − 20 °C). Умовні значення k для трьох рівнів ізоляції становлять 2, 1 та 0,25 Вт/°C. Модель використовує рівняння (cm + C) · dT/dτ = UI − k · (T − 20 °C). Термометр відображає соті частки градуса. Журнал використовує цей відлік, а розподіл енергії будується за неокругленими даними моделі.</p></details><button onclick="go(3)">До установки →</button></section>
+<section class="grid"><div id="stage" class="night"><div class="row"><b id="state"></b><button onclick="reset()">↺ Спочатку</button><button onclick="expand()" aria-label="На весь екран">⛶</button></div>
+<svg id="rig" viewBox="0 0 700 565" role="img" aria-label="Посудина з водою, термометр, електронагрівник і графік температури"></svg>
+<div class="row"><small>Час нагрівання</small><b id="clock"></b></div>
+<input id="time" class="bar" type="range" min="0" max="180" value="0" step="1" oninput="seek(+this.value)" aria-label="Момент досліду">
+<div class="row"><button id="run" onclick="play()">Нагріти воду</button><button onclick="finish()">До кінця</button><button id="speed" onclick="faster()">Швидкість ×20</button></div>
+<figcaption>Покази U та I відповідають роботі нагрівника. Таймер зберігає їх після завершення. Повзунком можна переглянути попередні моменти досліду.</figcaption></div>
+<aside class="box" id="panel"><div class="titlebar"><h2>Умови досліду</h2><button id="showRef" onclick="go(1)">Формули</button></div>
+<div class="bath " ><label class="row" for="mass">Маса води<output id="massV"></output></label><input id="mass" type="range" min="150" max="350" step="50" value="200" oninput="reset()"></div>
+<div class="bath hot" ><label class="row" for="voltage">Напруга<output id="voltageV"></output></label><input id="voltage" type="range" min="12" max="24" step="2" value="20" oninput="reset()"></div>
+<div class="bath " ><label class="row" for="duration">Час нагрівання<output id="durationV"></output></label><input id="duration" type="range" min="120" max="300" step="60" value="180" oninput="reset()"></div>
+<div class="bath hot" id="research" hidden><label class="row" for="cap">Посудина, Дж/°C<output id="capV"></output></label><input id="cap" type="range" min="60" max="180" step="30" value="90" oninput="reset()"></div>
+<label>Теплоізоляція посудини</label><div id="ins" class="seg"><button onclick="choose(0)">Немає</button><button onclick="choose(1)">Базова</button><button onclick="choose(2)">Посилена</button></div>
+<div id="measure" class="metrics"></div>
+<div id="manual" hidden><label>Електроенергія E, кДж<input type="text" id="electric" inputmode="decimal"></label><label>Теплота води Q, кДж<input type="text" id="heat" inputmode="decimal"></label><label>ККД η, %<input type="text" id="eff" inputmode="decimal"></label><small>Для кожної відповіді використай показ термометра. Енергії округли до сотих, ККД до десятих. У проміжних діях не округлюй.</small></div>
+<button class="btn wide" onclick="record()">Перевірити й записати</button><div id="error" role="status"></div><div id="hint" class="hint"></div></aside></section>
+<section class="box" hidden><h2>Розподіл електроенергії</h2><div id="budget"></div><div id="split"></div><div id="comparison"></div><p>Вибери номер досліду над графіком. Для порівняння ізоляції залиш незмінними час, масу води, напругу й теплоємність посудини.</p><button onclick="go(3)">← До установки</button></section>
+<section class="box" hidden><h2>Висновки</h2><label>Наведи ККД для двох рівнів теплоізоляції. Як змінилася температура води за однакової витрати енергії?<textarea id="result"></textarea></label><label>Куди надійшла решта енергії? Як змінився б результат для посудини з більшою теплоємністю?<textarea id="answer"></textarea></label><button class="btn" onclick="go(6)">Сформувати звіт →</button></section>
+<section class="box" hidden><div class="row"><input id="student" placeholder="Ім’я та клас (за бажанням)"><button class="btn" onclick="print()">Друк / PDF</button></div></section></div>
+<section id="report" class="box" hidden></section>
+<section id="journal" class="box"><div class="row"><h2>Журнал вимірювань</h2><small id="counter"></small><button id="graphLink" onclick="go(4)">До графіка →</button></div><div id="table" class="scroll"></div>
+<div id="graph" hidden><h3>Температура води під час нагрівання</h3><div class="no"><label>Вибраний дослід <select id="plotPick" onchange="plotReport()"></select></label></div><svg id="chart" viewBox="0 0 660 250"></svg><div id="key"></div><p id="insight"></p></div><div id="actions" class="row" style="margin-top:16px"><button onclick="csv()">Зберегти CSV</button><button onclick="if(confirm('Очистити всі вимірювання?')){rows=[];draw()}">Очистити журнал</button><button class="btn" onclick="go(5)">Висновки →</button></div></section>
+<footer>Фізична лабораторія · Дмитро Сич · Версія 0.16 · Дані залишаються у вкладці до перезавантаження.</footer></main>
+<script>
+const $=s=>document.getElementById(s),titles=['Завдання','Теорія','Обладнання','Експеримент','Результати','Висновки','Звіт'],fmt=v=>String(Math.round(v*10)/10).replace('.',',')
+function select(id,i){[...$(id).children].forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)})}
+function go(i){pause();tab=i;select('tabs',i);[...$('work').children].forEach((s,j)=>s.hidden=i!==j);$('journal').hidden=![3,4,6].includes(i);$('graph').hidden=i===3;$('actions').hidden=i===6;$('graphLink').hidden=i!==3;$('report').hidden=i!==6;draw();$('tabs').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
+function expand(){if(document.fullscreenElement)document.exitFullscreen();else if($('stage').requestFullscreen)$('stage').requestFullscreen().catch(()=>alert('Відкрий файл у звичайній вкладці браузера.'));else alert('Скористайся масштабуванням браузера.')}
+const line=(x,y,X,Y,c,w=1)=>`<path d="M${x} ${y}L${X} ${Y}" stroke="${c}" stroke-width="${w}"/>`,txt=(x,y,t,c='#dfefef',size=14)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="${c}" font-weight="600">${t}</text>`,rect=(x,y,w,h,c,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`
+function csv(){if(!rows.length)return alert('Журнал поки порожній.');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+data().map((r,i)=>[...r,i?'Симуляція':'Джерело'].join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='lab-10.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+let tab=3,mode=1,rows=[],selected=0,iso=0,t=0,speed=20,frame=0,last=0
+const fixed=(v,n=2)=>v.toFixed(n).replace('.',','),letters='АБВ',mint='#78edd1',blue='#8ad6ff',gold='#ffbc79'
+$('tabs').innerHTML=titles.map((s,i)=>'<button onclick="go('+i+')">0'+(i+1)+'　'+s+'</button>').join('')
+;[...$('modes').children].forEach((b,i)=>b.onclick=()=>{if(mode!==i){mode=i;reset()}go(3)})
+function circle(x,y,r,fill,stroke,w=3){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+w+'"/>'}
+function message(s,ok=false){$('error').style.color=ok?'#087063':'#a23e23';$('error').textContent=s}
+const round=(x,n=2)=>Math.round(x*10**n+1e-8)/10**n
+const names=['Без ізоляції','Базова','Посилена'],colors=['#bd551b','#176da1','#07806e']
+function temp(r,x){return 20-r.P*Math.expm1(-r.k*x/r.H)/r.k}
+function model(m,U,d,C,i){
+let I=U/4,P=U*I,k=[2,1,.25][i],H=4.2*m+C,E=P*d,r={m,U,d,C,i,I,P,k,H,E}
+let delta=temp(r,d)-20,T=round(20+delta),Q=4.2*m*(T-20),eta=100*Q/E
+return {...r,T,Q,eta,parts:[4.2*m*delta,C*delta,E-H*delta]}}
+function read(){return model(+$('mass').value,+$('voltage').value,+$('duration').value,mode===2?+$('cap').value:90,iso)}
+function series(r){return rows.filter(q=>['m','U','d','C'].every(k=>q[k]===r[k]))}
+function plot(r,end,dark){
+let g=dark?[r]:series(r),top=20+Math.ceil((Math.max(...g.map(q=>temp(q,q.d)))-20)/4)*4
+let X=x=>56+550*x/r.d,Y=v=>207-168*(v-20)/(top-20),c=dark?'#cce1eb':'#254756',grid=dark?'#33566a':'#d3e1e9',s=txt(27,20,'°C',c,16)+txt(634,240,'τ, с',c,15)
+for(let j=0;j<=4;j++){
+let v=20+(top-20)*j/4,y=Y(v),x=X(j*r.d/4)
+s+=line(56,y,606,y,grid)+txt(32,y+5,v,c,15)+line(x,39,x,207,grid)+txt(x,229,j*r.d/4,c,15)}
+for(let q of g){
+let pts=[],color=dark?mint:colors[q.i]
+for(let j=0;j<=80;j++){let x=j*end/80;pts.push(X(x)+','+Y(temp(q,x)))}
+s+='<polyline points="'+pts.join(' ')+'" stroke="'+color+'" stroke-width="'+(q===r?4:2.5)+'" '+(q.i===1?'stroke-dasharray="9 4"':q.i===2?'stroke-dasharray="3 3"':'')+' fill="none"/>'+circle(X(end),Y(temp(q,end)),q===r?5:3,color,color,1)}
+return s}
+function scene(r,x){
+let T=temp(r,x),level=179-(r.m-150)*.39,hot=x>0&&x<r.d,lit=hot?'#ffac62':'#93aeb9',show=x>0||frame
+let s='<defs><linearGradient id="liquid" x2="0%" y2="100%"><stop stop-color="#59c4e9"/><stop offset="1" stop-color="#236392"/></linearGradient><linearGradient id="metal"><stop stop-color="#678795"/><stop offset=".5" stop-color="#cee1e8"/><stop offset="1" stop-color="#658091"/></linearGradient></defs>'
+s+=rect(29,42,332,243,'url(#metal)',18)+rect(42,39,306,231,'#17394c',9)+rect(42,level,306,270-level,'url(#liquid)')+line(42,level,348,level,blue,3)
+if(r.i)s+='<path d="M26 66V289H364V66" fill="none" stroke="'+(r.i===1?'#85b8cc':mint)+'" stroke-width="'+(r.i===1?8:17)+'" stroke-linejoin="round"/>'
+s+=txt(192,25,names[r.i],r.i?mint:blue,17)+rect(74,52,23,196,'#dcebf2',11)+rect(81,68,9,168,'#aac2cc',4)
+let y=236-2.32*(T-20)
+s+=rect(81,y,9,239-y,'#e44e38',4)+circle(85.5,237,9,'#e44e38','#e44e38',1)
+for(let j=20;j<=90;j+=10){let v=236-2.32*(j-20);s+=line(98,v,107,v,'#f1ffff',2)+txt(124,v+5,j,'white',14)}
+s+=line(184,54,184,198,'#b7c7d6',8)+line(301,54,301,247,'#b7c7d6',8)+rect(165,42,155,25,'#587383',7)
+s+='<path d="M184 198H269Q288 211 269 222H196Q169 234 196 247H301" stroke="'+lit+'" fill="none" stroke-width="9" stroke-linecap="round"/>'
+s+=txt(194,319,r.m+' г води · '+fixed(round(T))+' °C',blue,20)
+for(let [j,label,v,c] of [[0,'Напруга',fixed(show?r.U:0)+' В',blue],[1,'Сила струму',fixed(show?r.I:0)+' А',gold],[2,'Початкова T','20,00 °C',blue],[3,'Час',fmt(x)+' с',mint]]){
+let a=397+(j%2)*143,b=45+Math.floor(j/2)*108
+s+=rect(a,b,134,96,'#21465a',12)+txt(a+67,b+30,label,'#cde2ed',16)+txt(a+67,b+69,v,c,21)}
+s+=txt(532,289,x>=r.d?'Нагрівання завершено':frame?'Нагрівник працює':x?'Час зупинено':'Готово до старту',mint,16)
+return s+'<g transform="translate(22 325) scale(1 .96)">'+plot(r,x,true)+'</g>'}
+function paint(){
+let r=read(),done=t>=r.d
+$('state').textContent=done?'Завершено':frame?'Нагрівання':t?'Пауза':'Підготовка'
+$('rig').innerHTML=scene(r,t);$('clock').textContent=fmt(t)+' / '+r.d+' с';$('time').max=r.d;$('time').value=Math.round(t)
+$('run').textContent=frame?'Пауза':done?'Повторити':t?'Продовжити':'Нагріти воду'
+$('speed').textContent='Швидкість ×'+speed
+$('measure').innerHTML=done&&mode!==0?[['E, кДж',fixed(round(r.E/1000))],['Q, кДж',fixed(round(r.Q/1000))],['Зміна T, °C',fixed(r.T-20)],['ККД',fixed(round(r.eta,1),1)+' %']].map(([k,v])=>'<div>'+k+'<b>'+v+'</b></div>').join(''):''
+$('hint').textContent=done?(mode===0?'Підстав масу в кілограмах. Для обчислення ККД використовуй неокруглені E та Q.':'Запиши результат і зміни тільки ізоляцію.'):'Вода й повітря спочатку мають 20 °C. Зміна умов почне дослід заново.'}
+function pause(){cancelAnimationFrame(frame);frame=0}
+function seek(v){pause();t=Math.min(v,read().d);message('');paint()}
+function finish(){seek(read().d)}
+function faster(){speed=speed===20?5:speed===5?40:20;paint()}
+function tick(now){t+=Math.min(.1,(now-last)/1000)*speed;last=now;if(t>=read().d)return finish();frame=requestAnimationFrame(tick);paint()}
+function play(){
+if(frame){pause();paint();return}
+if(t>=read().d)reset()
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return finish()
+last=performance.now();frame=requestAnimationFrame(tick);paint()}
+function choose(i){if(iso!==i){iso=i;reset()}}
+function reset(){pause();t=0;for(let id of ['electric','heat','eff'])$(id).value='';message('');draw()}
+function draw(){
+select('modes',mode);select('ins',iso);$('research').hidden=mode!==2;$('manual').hidden=mode!==0
+let r=read()
+for(let [id,v] of Object.entries({mass:r.m+' г',voltage:r.U+' В',duration:r.d+' с',cap:r.C}))$(id+'V').textContent=v
+paint();update()}
+function record(){
+let r=read()
+if(t<r.d)return message('Доведи нагрівання до заданого часу.')
+if(!mode)for(let [id,v,n,msg] of [['electric',r.E/1000,2,'Помнож U, I та час у секундах. Переведи джоулі в кілоджоулі.'],['heat',r.Q/1000,2,'Для Q у кДж помнож 4,2 на масу в кг та зміну температури.'],['eff',r.eta,1,'Поділи неокруглене Q на E в тих самих одиницях і помнож на 100.']]){
+let a=$(id).value.trim().replace(',','.'),x=Number(a);if(!a||!Number.isFinite(x)||Math.min(Math.abs(x-round(v,n)),Math.abs(x-v))>1e-6)return message(msg)}
+if(series(r).some(q=>q.i===iso))return message('Цей дослід уже є. Зміни умови для порівняння.')
+rows.push(r);selected=rows.length-1;update();message('Записано дослід № '+rows.length+'. Переглянь розподіл енергії у результатах.',true)}
+function data(){return [['№','Ізоляція','m, г','C, Дж/°C','U, В','I, А','τ, с','T₁, °C','T₂, °C','E, кДж','Q, кДж','η, %'],...rows.map((r,i)=>[i+1,names[r.i],r.m,r.C,r.U,fixed(r.I),r.d,'20,00',fixed(r.T),fixed(round(r.E/1000)),fixed(round(r.Q/1000)),fixed(round(r.eta,1),1)])]}
+function plotReport(){
+selected=Math.max(0,$('plotPick').selectedIndex);let r=rows[selected]
+$('report').textContent=['8 клас · № 10 · ККД електричного нагрівника','Віртуальний дослід · '+$('student').value,'Гіпотеза — '+$('hyp').value,'Висновок — '+$('result').value,'Аналіз — '+$('answer').value].join('\n')
+$('chart').hidden=!r;$('budget').hidden=!r
+if(!r){for(let id of ['chart','key','insight','budget','split'])$(id).innerHTML='';$('comparison').textContent='Запиши перший дослід.';return}
+let g=series(r).sort((a,b)=>a.i-b.i),labels=['Вода','Посудина','Довкілля'],palette=['#197bb2','#0e8678','#c96a28']
+$('chart').innerHTML=plot(r,r.d,false)
+$('budget').innerHTML=r.parts.map((v,i)=>'<div style="background:'+palette[i]+';width:'+100*v/r.E+'%"></div>').join('')
+let info=r.parts.map((v,i)=>labels[i]+' — '+fixed(round(v/1000))+' кДж ('+fixed(round(100*v/r.E,1),1)+' %)').join(' · ')
+$('split').textContent='№ '+(selected+1)+' · Баланс моделі. '+info
+let diff=g.length>1?'Від «'+names[g[0].i]+'» до «'+names[g.at(-1).i]+'» ККД зріс на '+fixed(round(g.at(-1).eta-g[0].eta,1),1)+' в. п..':'Зміни лише ізоляцію й запиши ще один дослід.'
+$('comparison').textContent=diff+' Невелика різниця між часткою енергії води в моделі та ККД за показами можлива через округлення температури.'
+$('key').innerHTML=g.map(q=>'<span style="color:'+colors[q.i]+'">'+['━━','– –','···'][q.i]+' № '+(rows.indexOf(q)+1)+' · '+names[q.i]+' · '+fixed(q.T)+' °C · '+fixed(round(q.eta,1),1)+' %</span>').join('<br>')
+$('insight').textContent='№ '+(selected+1)+' · '+info+'. '+diff}
+function update(){
+$('counter').textContent='Дослідів · '+rows.length
+$('table').innerHTML=rows.length?'<table>'+data().map((r,i)=>'<tr>'+r.map(v=>i?'<td>'+v+'</td>':'<th>'+v+'</th>').join('')+(i&&tab!==6?'<td><button aria-label="Видалити рядок" onclick="rows.splice('+(i-1)+',1);update()">×</button></td>':'')+'</tr>').join('')+'</table>':'<p>Зніми покази приладів і запиши перший дослід.</p>'
+$('plotPick').innerHTML=rows.map((r,i)=>'<option>№ '+(i+1)+' · '+names[r.i]+' · '+r.m+' г · '+r.U+' В · '+r.d+' с · C = '+r.C+'</option>').join('')
+$('plotPick').selectedIndex=Math.max(0,Math.min(selected,rows.length-1));plotReport()}
+$('student').oninput=plotReport;window.onbeforeprint=plotReport;reset();go(3)
+</script></html>
