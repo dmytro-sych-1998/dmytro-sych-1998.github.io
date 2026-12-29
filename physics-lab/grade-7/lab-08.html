@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>№ 8 · Тиск на опору · Дмитро Сич</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f7;color:#163443;font:15px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dae4e7}main,header>div{width:min(1170px,94%);margin:auto}header>div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:15px 0}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:750;line-height:1.25;letter-spacing:-.5px}.brand i{font:34px/44px Arial;background:#087f79;color:white;border-radius:13px;width:44px;text-align:center}small{font-size:12px;color:#627d89;display:block;font-weight:500;letter-spacing:0}a{color:#087770;text-decoration:none;font-weight:650}button,input,textarea,select,.btn{color:inherit;font:inherit;border:1px solid #d8e3e7;background:white;padding:10px 14px;border-radius:10px;min-width:0}button,.btn{cursor:pointer;font-weight:650;font-size:14px}button:hover,a.btn:hover{border-color:#099789;box-shadow:0 2px 9px #124c4815}button:disabled{opacity:.48;cursor:default}.on,.btn{background:#087e77;color:white;border-color:#087e77}h1,h2,h3{line-height:1.2;letter-spacing:-.6px;margin:10px 0}h1{font-size:clamp(24px,3vw,34px)}h2{font-size:21px}h3{font-size:18px}p{margin:8px 0 15px;color:#516e7d}.cap{font-size:12px;color:#087d74;letter-spacing:1.3px;font-weight:750;text-transform:uppercase}.box{border:1px solid #dbe6ea;border-radius:17px;background:white;padding:22px}.night{background:#102e3e;color:white;overflow:hidden;border-radius:18px;position:relative}.night:before{content:"";position:absolute;inset:0;background:linear-gradient(#89dfeb0b 1px,transparent 1px),linear-gradient(90deg,#89dfeb0b 1px,transparent 1px),radial-gradient(ellipse at 70% 50%,#265166,transparent 64%);background-size:25px 25px,25px 25px,auto;pointer-events:none}.night>*{position:relative}.night .cap{color:#72dac5}.night p{color:#c2d6de}footer{margin:30px 0;color:#66808c;font-size:13px}svg{display:block;width:100%}input[type=checkbox],input[type=range]{accent-color:#087e77}textarea{width:100%;min-height:95px}label{display:block;margin:12px 0}button:focus-visible,a:focus-visible{outline:3px solid #eea351} @media(max-width:620px){.brand{font-size:15px}.box{padding:15px}header a{font-size:12px}header>div{gap:6px}.brand i{width:36px;font:26px/36px Arial}body{font-size:14px}}
+</style><header><div><div class="brand"><i>⚛</i><div>Фізична лабораторія<small>Дмитро Сич</small></div></div><a href="../index.html#grade-7">← Каталог робіт</a></div></header><main>
+<style>
+#tabs,#modes,.seg{display:flex;gap:5px;overflow:auto}#tabs{border-bottom:1px solid #d4e0e4;margin:8px 0 18px}#tabs button{border:none;border-bottom:3px solid transparent;background:none;white-space:nowrap;color:#5a7484;border-radius:0}#tabs .on{color:#087f79;border-color:#087f79}#modes{background:#e4edef;border-radius:12px;padding:4px}#modes button{background:none;border:0;padding:8px 12px;font-size:13px}#modes .on{background:white;color:#087f79}.grid{display:grid;grid-template-columns:1.8fr minmax(310px,1fr);gap:17px;align-items:start}.seg button{flex:1;padding:10px 4px}.night{padding:16px}.night button{background:#214554;color:#deedf1;border:1px solid #446775;font-size:12px;padding:7px 11px}.night small{color:#bdd6de}.night svg{max-height:510px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metrics div{padding:11px;background:#f1f6f8;border-radius:10px;font-size:19px;font-weight:bold}.metrics div:last-child,.hint{background:#e4f6f2;color:#08766e}.hint{padding:13px;border-radius:10px;margin-top:12px;font-size:14px}.wide{width:100%}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:left}td,th{padding:11px;border-bottom:1px solid #dfebed}th{font-size:12px;background:#f1f6f8}td button{padding:4px 9px}#journal{margin:18px 0}#chart{max-height:355px}#error{color:#9d431c;font-size:13px}#stage:fullscreen{display:flex;flex-direction:column;justify-content:center}#stage:fullscreen svg{max-height:80vh}#report{white-space:pre-wrap}#journal h3{margin-top:20px} [hidden]{display:none!important}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:10px}.night svg{max-height:440px}#tabs button{padding:9px}#tabs{gap:0}#modes button{font-size:12px}.night .row{gap:6px}}
+@media print{header,#heading,#tabs,#work,#actions,#counter,footer,button,.no{display:none!important}#journal,#report,#graph{display:block!important;border:0;padding:0}main{width:100%}td,th{padding:5px;font-size:11px}.scroll{overflow:visible}#chart{max-height:210px}body{font-size:12px}tr,#graph{break-inside:avoid}}
+</style>
+<div id="heading" style="margin-top:22px"><div class="row"><div class="cap">7 клас · Лабораторна робота № 8</div><div id="modes"><button>Учень</button><button>Демонстрація</button><button>Дослідник</button></div></div><h1>Вимірювання тиску твердого тіла на опору</h1><p>Як збільшити тиск бруска в п’ять разів, не додаючи тягарців?</p></div>
+<nav id="tabs"></nav>
+<style>
+.grid{grid-template-columns:minmax(0,1.85fr) minmax(310px,1fr)}.grid>*{min-width:0}.night .row{gap:6px}.night #flip{background:#7de3ca;color:#103b42;font-size:14px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:65vh}.night small{color:#cbe3e7}.night b{color:#86e5ce;font-size:14px}#tabs button{white-space:nowrap}.fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fields label{margin:0;font-size:13px}.fields input{width:100%;padding:8px;margin-top:4px}.fields label:last-child{grid-column:1/-1}#error{margin-top:8px;color:#954510}.good{color:#087e77!important}.grid h2{margin-top:0}.seg svg{width:54px;margin:0 auto 3px}#faces button{padding:6px 2px}summary{cursor:pointer}#report{overflow-wrap:anywhere}#stage figure{margin:0}#stage figcaption{color:#c0d6dc;font-size:12px;padding:10px 0;border-top:1px solid #315260}#table{font-variant-numeric:tabular-nums}#compare{gap:12px;display:flex;flex-wrap:wrap;margin:12px 0}#compare div{flex:1;min-width:125px;padding:12px;background:#e9f6f4;border-radius:10px}#compare small{margin-bottom:4px}#material{max-width:100%}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:12px}.night svg{max-height:430px}}@media print{#graph{break-inside:avoid}#chart{max-height:230px}#report{white-space:pre-wrap}#journal h2{font-size:16px}td,th{padding:4px}#graphLink{display:none}}
+</style>
+<div id="work">
+<section class="box" hidden><h2>Один брусок, три відбитки</h2><p>На снігу людина в лижах провалюється менше, ніж у черевиках. Чи можна відтворити цей ефект одним бруском?</p><h3>Мета</h3><p>Визнач середній тиск бруска на горизонтальну опору. Досліди окремо вплив площі контакту й сили тиску.</p><label>Мій прогноз<textarea id="hyp" placeholder="На якій грані брусок тиснутиме найбільше? Що зміниться, якщо подвоїти масу?"></textarea></label><button class="btn" onclick="go(3)">Перевірити прогноз →</button></section>
+<section class="box" hidden><h2>Сила і тиск</h2><p>Сила тиску діє перпендикулярно до поверхні. Для нерухомого бруска з вантажами на горизонтальному столі без інших вертикальних навантажень її модуль дорівнює F = mg. Маса m включає всі тягарці.</p><h2>p = F / S</h2><p>Середній тиск p показує, яка сила припадає на одиницю площі контакту S. Для прямокутної грані S = ab. За незмінної сили менша площа дає більший тиск.</p><div class="hint">1 Па = 1 Н/м²　·　1 см² = 0,0001 м²　·　1 кПа = 1000 Па</div><h3>Приклад</h3><p>Якщо сила дорівнює 6 Н, а площа становить 30 см², то S = 0,003 м². Отже, p = 6 / 0,003 = 2000 Па.</p><p>Глибина вм’ятини залежить і від властивостей опори. Порівнюй відбитки на тому самому матеріалі.</p></section>
+<section class="box" hidden><h2>Обладнання та хід роботи</h2><p>Прямокутний брусок масою 200 г, три додаткові тягарці по 100 г, дві шкали з ціною поділки 1 мм, пружна опора. Прийми g ≈ 10 Н/кг.</p><ol><li>Зніми додаткові тягарці. На вигляді знизу визнач горизонтальний і вертикальний розміри контактної грані в сантиметрах.</li><li>Обчисли площу, переведи її в м². Визнач силу тиску та середній тиск. Запиши дослід.</li><li>Постав брусок на дві інші грані без додаткових тягарців. Порівняй три значення тиску.</li><li>Вибери одну грань і послідовно додай 100, 200 та 300 г. Що змінилося на графіку?</li><li>У режимі дослідника зміни жорсткість опори при тих самих масі й грані. Поясни зміну відбитка.</li></ol><details><summary>Припущення моделі</summary><p>Брусок жорсткий, опора горизонтальна. Усі вантажі стоять по центру. Площа контакту дорівнює площі нижньої грані, бокові сили відсутні. Для наочності використовуємо модель незалежних пружних елементів. Прогин пропорційний тиску, а масштаб по вертикалі збільшено. Форма країв умовна. Модель не описує пластилін, реальний ґрунт чи ущільнення снігу. Усі стани рівноважні.</p></details><p>Під час реального досліду знімай тягарці перед поворотом бруска й перевіряй його стійкість.</p><button onclick="go(3)">До установки →</button></section>
+<section class="grid">
+<div class="night" id="stage"><div class="row"><b>●　Статична рівновага</b><button onclick="change(0,0)">↺ Скинути</button><button onclick="expand()" aria-label="На весь екран">⛶</button></div>
+<figure><svg id="rig" viewBox="0 0 640 436" role="img" aria-label="Вигляд бруска збоку та вимірювання контактної грані знизу"></svg><figcaption>Вм’ятину збільшено для наочності. Розміри зчитуй зі шкал праворуч. Ціна поділки 1 мм.</figcaption></figure>
+<div class="row"><button id="flip" onclick="change((face+1)%3,n)">↻ Повернути брусок</button><button onclick="change(face,n-1)">− 100 г</button><button onclick="change(face,n+1)">+ 100 г</button></div></div>
+<div class="box"><h2>Керування дослідом</h2><label>Грань на опорі</label><div class="seg" id="faces"></div><label>Додаткова маса, г</label><div class="seg" id="loads"></div>
+<div class="metrics" id="metrics"></div>
+<label id="vis"><input type="checkbox" id="visible" checked onchange="draw()"> Показати обчислення</label>
+<label id="research" hidden>Опора　<select id="material" onchange="draw()"><option>Пружна</option><option>М’якша</option><option>Жорсткіша</option></select></label>
+<div class="fields" id="manual" hidden>
+<label>Ширина, см<input id="a" inputmode="decimal"></label><label>Глибина, см<input id="b" inputmode="decimal"></label><label>Площа, м²<input id="area" inputmode="decimal"></label><label>Сила, Н<input id="force" inputmode="decimal"></label><label>Тиск, Па<input id="pressure" inputmode="decimal"></label></div>
+<button class="wide btn" style="margin-top:10px" onclick="record()">Записати вимірювання</button>
+<div id="error" role="status"></div><div class="hint" id="hint"></div></div></section>
+<section hidden class="box"><h2>Порівняння дослідів</h2><div id="compare"></div><p>Для порівняння за площею обери однакову масу. Для порівняння за силою залиш незмінною грань. Крутіша лінія відповідає меншій площі контакту.</p><button onclick="go(3)">← До досліду</button></section>
+<section class="box" hidden><h2>Що показують дані?</h2><label>Як змінюється тиск зі зміною площі за сталої маси? Наведи два відліки та обчисли їхнє відношення.<textarea id="result"></textarea></label><label>Як зміниться тиск, якщо вдвічі збільшити силу за тієї самої площі? Поясни, як працюють лижі.<textarea id="answer"></textarea></label><button class="btn" onclick="go(6)">До звіту →</button></section>
+<section hidden class="box"><div class="row"><input id="student" placeholder="Ім’я та клас (за бажанням)"><button class="btn" onclick="print()">Друк / PDF</button></div></section>
+</div>
+<section id="report" class="box" hidden></section>
+<section id="journal" class="box"><div class="row"><h2>Журнал вимірювань</h2><small id="counter"></small><button id="graphLink" onclick="go(4)">До графіка →</button></div><div id="table" class="scroll"></div>
+<div id="graph" hidden><h3>Тиск на опору за різних навантажень</h3><svg id="chart" viewBox="0 0 620 322"></svg><div id="key" class="row"></div><p id="insight"></p><small>Кожна точка відповідає записаному досліду. Лінії з’єднують результати для тієї самої грані.</small></div><div id="actions" class="row" style="margin-top:16px"><button onclick="csv()">Зберегти CSV</button><button onclick="if(confirm('Очистити всі вимірювання?')){rows=[];draw()}">Очистити журнал</button><button class="btn" onclick="go(5)">Висновки →</button></div></section>
+<footer>Фізична лабораторія · Дмитро Сич · Версія 0.4 · Дані залишаються у вкладці до перезавантаження.</footer></main>
+<script>
+const $=s=>document.getElementById(s),titles=['Завдання','Теорія','Обладнання','Експеримент','Результати','Висновки','Звіт'],fmt=v=>String(Math.round(v*10)/10).replace('.',',')
+function select(id,i){[...$(id).children].forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)})}
+function go(i){tab=i;select('tabs',i);[...$('work').children].forEach((s,j)=>s.hidden=i!==j);$('journal').hidden=![3,4,6].includes(i);$('graph').hidden=i===3;$('actions').hidden=i===6;$('graphLink').hidden=i!==3;$('report').hidden=i!==6;draw();$('tabs').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
+function expand(){if(document.fullscreenElement)document.exitFullscreen();else if($('stage').requestFullscreen)$('stage').requestFullscreen().catch(()=>alert('Відкрий файл у звичайній вкладці браузера.'));else alert('Скористайся масштабуванням браузера.')}
+const line=(x,y,X,Y,c,w=1)=>`<path d="M${x} ${y}L${X} ${Y}" stroke="${c}" stroke-width="${w}"/>`,txt=(x,y,t,c='#dfefef',size=14)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="${c}" font-weight="600">${t}</text>`,rect=(x,y,w,h,c,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`
+function csv(){if(!rows.length)return alert('Журнал поки порожній.');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+data().map((r,i)=>[...r,i?'Симуляція':'Джерело'].join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='lab-08.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+let tab=3,mode=1,n=0,face=0,rows=[]
+const labels=['А','Б','В'],colors=['#087e77','#bb581d','#6553b4'],dims=[[10,5,2],[10,2,5],[5,2,10]],fields=['a','b','area','force','pressure'],num=v=>String(+v.toFixed(6)).replace('.',',')
+function model(i,j){const [a,b,h]=dims[i],F=2+j,S=a*b/10000;return {i,j,a,b,h,F,S,p:Math.round(F/S),m:100*F}}
+$('tabs').innerHTML=titles.map((x,i)=>'<button onclick="go('+i+')">0'+(i+1)+'　'+x+'</button>').join('')
+$('faces').innerHTML=dims.map(([a,b,h],i)=>'<button onclick="change('+i+',n)"><svg viewBox="0 0 54 36" aria-hidden="true"><rect x="'+(27-a*2)+'" y="'+(32-h*2.8)+'" width="'+a*4+'" height="'+h*2.8+'" rx="2" fill="currentColor" opacity=".64"/><path d="M3 33H51" stroke="currentColor" stroke-width="2"/></svg>'+labels[i]+'</button>').join('')
+$('loads').innerHTML=[0,1,2,3].map(i=>'<button onclick="change(face,'+i+')">'+i*100+'</button>').join('')
+;[...$('modes').children].forEach((b,i)=>b.onclick=()=>{mode=i;$('visible').checked=i!==0;if(i!==2)$('material').selectedIndex=0;go(3)})
+function change(i,j){face=i;n=Math.min(3,Math.max(0,j));fields.forEach(id=>$(id).value='');draw()}
+const defs='<defs><linearGradient id="brass" x2="0%" y2="100%"><stop stop-color="#ffe1a7"/><stop offset=".12" stop-color="#eab672"/><stop offset="1" stop-color="#c7803c"/></linearGradient><linearGradient id="steel"><stop stop-color="#638497"/><stop offset=".32" stop-color="#e1eff4"/><stop offset="1" stop-color="#7594a5"/></linearGradient><linearGradient id="foam" x2="0%" y2="100%"><stop stop-color="#3b9d96"/><stop offset="1" stop-color="#17565c"/></linearGradient></defs>'
+function scene(r,show){
+let {a,b,h,p,F}=r,c=184,x=c-10.5*a,end=c+10.5*a,mat=$('material').selectedIndex,depth=p*[.004,.006,.002][mat],y=310+depth,top=y-h*21
+let s=defs+txt(182,32,'Вигляд збоку','#c4dfeb',17)+txt(497,32,'Грань '+labels[face]+' · вигляд знизу','#c4dfeb',17)
+let path='M8 310 H'+(x-20)+' Q'+(x-5)+' 310 '+x+' '+y+' H'+end+' Q'+(end+6)+' 310 '+(end+20)+' 310 H355'
+s+='<path d="'+path+'V385H8Z" fill="url(#foam)"/><path d="'+path+'" stroke="#79e8c9" stroke-width="3" fill="none"/>'
+for(let j=0;j<3;j++)s+=line(18,367+j*6,345,367+j*6,'#70c9bf',.5)
+s+=rect(5,385,353,9,'#8eafbb')+txt(180,420,['Пружна опора','М’якша опора','Жорсткіша опора'][mat],'#ace0d6',16)
+s+=rect(x,top,21*a,21*h,'url(#brass)',4)+rect(x,top,21*a,5,'#ffdc9b')+line(x,y-2,end,y-2,'#fcc692',3)+txt(c,(y+top)/2+6,'200 г','#613712',18)
+for(let i=1;i<=n;i++)s+=rect(c-51,top-21*i,102,21,'url(#steel)',4)+txt(c,top-21*i+16,'100 г','#183644',15)
+let arrow=F*6
+s+=line(c,y,c,y+arrow,'#ffbd7f',4)+'<path d="M177 '+(y+arrow-4)+'h14l-7 10Z" fill="#ffbd7f"/>'+txt(c+16,y+16,'F','#ffbf84',17)
+s+=rect(368,61,267,258,'#143745',13)
+let X=411,Y=123,u=19,w=a*u,d=b*u
+s+=rect(X,Y,w,d,'#317e79',1)
+for(let j=0;j<=a;j++)s+=line(X+j*u,Y,X+j*u,Y+d,'#61b4a8',1)
+for(let j=0;j<=b;j++)s+=line(X,Y+j*u,X+w,Y+j*u,'#61b4a8',1)
+s+='<rect x="'+X+'" y="'+Y+'" width="'+w+'" height="'+d+'" stroke="#91ffdc" stroke-width="2" fill="none"/>'
+s+=rect(403,76,209,37,'#edf1e9')+rect(374,115,30,128,'#edf1e9')
+for(let j=0;j<=100;j++){let dx=j*u/10,len=j%10===0?12:j%5===0?8:4
+s+=line(X+dx,113,X+dx,113-len,'#223f4c',j%10?.65:1.3)
+if(j<=60)s+=line(404,Y+dx,404-len,Y+dx,'#223f4c',j%10?.65:1.3)
+if(!(j%10)){s+=txt(X+dx,95,j/10,'#123747',13);if(j<=60)s+=txt(383,Y+dx+4,j/10,'#123747',13)}}
+s+='<path d="M'+(X+w)+' 104V'+(Y+d)+'H395" stroke="#ffb26d" stroke-width="2" fill="none" stroke-dasharray="4 2"/>'
+s+=txt(504,267,'Розміри в сантиметрах','#dbeef4',15)+txt(504,296,show?a+' × '+b+' см   ·   '+a*b+' см²':'Одна клітинка — 1 см²','#86e6d1',17)
+s+=rect(368,334,267,66,'#1a4151',12)+txt(502,357,'СЕРЕДНІЙ ТИСК','#c1d7e0',13)+txt(502,386,show?p+' Па':'p = F / S','#8be5cb',25)
+return s
+}
+function draw(){
+select('modes',mode);select('faces',face);select('loads',n)
+$('manual').hidden=mode!==0;$('research').hidden=mode!==2;$('vis').hidden=mode===0
+const r=model(face,n),show=mode!==0&&$('visible').checked
+$('rig').innerHTML=scene(r,show)
+$('metrics').innerHTML=['Загальна маса','Сила тиску','Площа грані','Тиск'].map((t,i)=>'<div><small>'+t+'</small>'+(i&&!show?'—':[r.m+' г',r.F+' Н',num(r.S)+' м²',r.p+' Па'][i])+'</div>').join('')
+$('error').textContent=''
+$('hint').textContent=mode===2?'Порівняй вм’ятини на різних опорах без зміни навантаження. До журналу записуємо тиск, тому кожна пара грані й маси має один рядок.':n===0?'Залиш масу 200 г та запиши покази для всіх трьох граней.':'Залиш грань незмінною. Як залежить тиск від загальної маси?'
+update()
+}
+function record(){
+let r=model(face,n),msg=$('error');msg.className=''
+if(mode===0){
+let errors=['Зчитай ширину за верхньою шкалою в сантиметрах.','Зчитай глибину за вертикальною шкалою.','Помнож розміри в сантиметрах і поділи добуток на 10 000.','Переведи загальну масу в кілограми й помнож на 10 Н/кг.','Поділи силу тиску на площу в м².']
+for(let [i,v] of [r.a,r.b,r.S,r.F,r.p].entries()){
+let field=$(fields[i]),value=Number(field.value.trim().replace(',','.'))
+if(!Number.isFinite(value)||Math.abs(value-v)>1e-9){msg.textContent=errors[i];field.focus();return}}}
+if(rows.some(z=>z.i===face&&z.j===n)){msg.textContent='Цей дослід уже є в журналі. Зміни грань або масу.';return}
+rows.push(r);update();msg.className='good';msg.textContent='Записано · грань '+labels[face]+' · '+r.m+' г'
+}
+function data(){return [['Грань','a, см','b, см','m, г','F, Н','S, м²','p, Па'],...rows.map(r=>[labels[r.i],r.a,r.b,r.m,r.F,num(r.S),r.p])]}
+function update(){
+$('counter').textContent=rows.length+' з 12 комбінацій'
+$('table').innerHTML=rows.length?'<table>'+data().map((row,i)=>'<tr>'+row.map(v=>i?'<td>'+v+'</td>':'<th>'+v+'</th>').join('')+(i&&tab!==6?'<td><button aria-label="Видалити запис" onclick="rows.splice('+(i-1)+',1);draw()">×</button></td>':'')+'</tr>').join('')+'</table>':'<p>Запиши перше вимірювання, щоб почати порівняння.</p>'
+let X=x=>72+100*x,Y=y=>270-y*.046,c='#39586a',s=txt(50,21,'p, Па',c)+txt(577,315,'F, Н',c)
+for(let i=0;i<=5;i++)s+=line(X(i),40,X(i),270,'#d4e3e6')+txt(X(i),292,i,c)+line(72,Y(1000*i),572,Y(1000*i),'#d4e3e6')+txt(39,Y(1000*i)+5,i*1000,c)
+let key=''
+labels.forEach((label,i)=>{let a=rows.filter(r=>r.i===i).sort((a,b)=>a.F-b.F),color=colors[i];if(!a.length)return
+key+='<b style="color:'+color+'">'+['●','■','▲'][i]+' '+label+' · '+a[0].a*a[0].b+' см²</b>'
+s+='<polyline fill="none" stroke="'+color+'" stroke-width="2.5" points="'+a.map(r=>X(r.F)+','+Y(r.p)).join(' ')+'"/>'
+for(let r of a){let x=X(r.F),y=Y(r.p);s+=i===0?'<circle cx="'+x+'" cy="'+y+'" r="5" fill="'+color+'"/>':i===1?rect(x-5,y-5,10,10,color,0):'<path d="M'+x+' '+(y-6)+'l6 12h-12Z" fill="'+color+'"/>'}})
+$('chart').innerHTML=s;$('key').innerHTML=key
+let note='',detail=''
+for(let j=0;j<4;j++){let a=rows.filter(r=>r.j===j).sort((x,y)=>x.p-y.p);if(a.length>=2){let lo=a[0],hi=a.at(-1);note='За маси '+lo.m+' г значення тиску на грані '+labels[hi.i]+ ' і грані '+labels[lo.i]+' співвідносяться як '+num(hi.p/lo.p)+' до 1.';break}}
+for(let i=0;i<3;i++){let a=rows.filter(r=>r.i===i).sort((x,y)=>x.F-y.F);if(a.length>=2){let lo=a[0],hi=a.at(-1);detail='На грані '+labels[i]+' збільшення сили з '+lo.F+' до '+hi.F+' Н змінило тиск із '+lo.p+' до '+hi.p+' Па.';break}}
+$('compare').innerHTML='<div><small>Стала маса</small>'+(note||'Запиши дві грані за однієї маси.')+'</div><div><small>Стала площа</small>'+(detail||'Запиши два навантаження на одній грані.')+'</div>'
+$('insight').textContent=[note,detail].filter(Boolean).join(' ')
+let first=rows[0]
+$('report').textContent=['7 клас · Лабораторна робота № 8 · '+new Date().toLocaleDateString('uk-UA'),'Вимірювання тиску твердого тіла на опору',$('student').value,'Комп’ютерна симуляція · g ≈ 10 Н/кг · поділка 1 мм · деформацію показано умовно.','Гіпотеза. '+$('hyp').value,first?'Приклад. S = '+first.a+' × '+first.b+' см² = '+num(first.S)+' м². Тиск p = '+first.F+' Н / '+num(first.S)+' м² = '+first.p+' Па.':'','Вплив площі. '+$('result').value,'Вплив сили та приклад. '+$('answer').value].join('\n')
+}
+$('student').oninput=update;window.onbeforeprint=update;go(3)
+</script></html>
