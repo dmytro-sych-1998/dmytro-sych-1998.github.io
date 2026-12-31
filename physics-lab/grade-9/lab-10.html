@@ -1,0 +1,184 @@
+<!DOCTYPE html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>№ 10 · Телескоп і мікроскоп · Дмитро Сич</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f7;color:#163443;font:15px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dae4e7}main,header>div{width:min(1170px,94%);margin:auto}header>div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:15px 0}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:750;line-height:1.25;letter-spacing:-.5px}.brand i{font:34px/44px Arial;background:#087f79;color:white;border-radius:13px;width:44px;text-align:center}small{font-size:12px;color:#627d89;display:block;font-weight:500;letter-spacing:0}a{color:#087770;text-decoration:none;font-weight:650}button,input,textarea,select,.btn{color:inherit;font:inherit;border:1px solid #d8e3e7;background:white;padding:10px 14px;border-radius:10px;min-width:0}button,.btn{cursor:pointer;font-weight:650;font-size:14px}button:hover,a.btn:hover{border-color:#099789;box-shadow:0 2px 9px #124c4815}button:disabled{opacity:.48;cursor:default}.on,.btn{background:#087e77;color:white;border-color:#087e77}h1,h2,h3{line-height:1.2;letter-spacing:-.6px;margin:10px 0}h1{font-size:clamp(24px,3vw,34px)}h2{font-size:21px}h3{font-size:18px}p{margin:8px 0 15px;color:#516e7d}.cap{font-size:12px;color:#087d74;letter-spacing:1.3px;font-weight:750;text-transform:uppercase}.box{border:1px solid #dbe6ea;border-radius:17px;background:white;padding:22px}.night{background:#102e3e;color:white;overflow:hidden;border-radius:18px;position:relative}.night:before{content:"";position:absolute;inset:0;background:linear-gradient(#89dfeb0b 1px,transparent 1px),linear-gradient(90deg,#89dfeb0b 1px,transparent 1px),radial-gradient(ellipse at 70% 50%,#265166,transparent 64%);background-size:25px 25px,25px 25px,auto;pointer-events:none}.night>*{position:relative}.night .cap{color:#72dac5}.night p{color:#c2d6de}footer{margin:30px 0;color:#66808c;font-size:13px}svg{display:block;width:100%}input[type=checkbox],input[type=range]{accent-color:#087e77}textarea{width:100%;min-height:95px}label{display:block;margin:12px 0}button:focus-visible,a:focus-visible{outline:3px solid #eea351} @media(max-width:620px){.brand{font-size:15px}.box{padding:15px}header a{font-size:12px}header>div{gap:6px}.brand i{width:36px;font:26px/36px Arial}body{font-size:14px}}
+</style><header><div><div class="brand"><i>⚛</i><div>Фізична лабораторія<small>Дмитро Сич</small></div></div><a href="../index.html#grade-9">← Каталог робіт</a></div></header><main>
+<style>
+#tabs,#modes,.seg{display:flex;gap:5px;overflow:auto}#tabs{border-bottom:1px solid #d4e0e4;margin:8px 0 18px}#tabs button{border:none;border-bottom:3px solid transparent;background:none;white-space:nowrap;color:#5a7484;border-radius:0}#tabs .on{color:#087f79;border-color:#087f79}#modes{background:#e4edef;border-radius:12px;padding:4px}#modes button{background:none;border:0;padding:8px 12px;font-size:13px}#modes .on{background:white;color:#087f79}.grid{display:grid;grid-template-columns:1.8fr minmax(310px,1fr);gap:17px;align-items:start}.seg button{flex:1;padding:10px 4px}.night{padding:16px}.night button{background:#214554;color:#deedf1;border:1px solid #446775;font-size:12px;padding:7px 11px}.night small{color:#bdd6de}.night svg{max-height:510px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metrics div{padding:11px;background:#f1f6f8;border-radius:10px;font-size:19px;font-weight:bold}.metrics div:last-child,.hint{background:#e4f6f2;color:#08766e}.hint{padding:13px;border-radius:10px;margin-top:12px;font-size:14px}.wide{width:100%}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:left}td,th{padding:11px;border-bottom:1px solid #dfebed}th{font-size:12px;background:#f1f6f8}td button{padding:4px 9px}#journal{margin:18px 0}#chart{max-height:355px}#error{color:#9d431c;font-size:13px}#stage:fullscreen{display:flex;flex-direction:column;justify-content:center}#stage:fullscreen svg{max-height:80vh}#report{white-space:pre-wrap}#journal h3{margin-top:20px} [hidden]{display:none!important}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:10px}.night svg{max-height:440px}#tabs button{padding:9px}#tabs{gap:0}#modes button{font-size:12px}.night .row{gap:6px}}
+@media print{header,#heading,#tabs,#work,#actions,#counter,footer,button,.no{display:none!important}#journal,#report,#graph{display:block!important;border:0;padding:0}main{width:100%}td,th{padding:5px;font-size:11px}.scroll{overflow:visible}#chart{max-height:210px}body{font-size:12px}tr,#graph{break-inside:avoid}}
+</style>
+<div id="heading" style="margin-top:22px"><div class="row"><div class="cap">9 клас · Лабораторна робота № 10</div><div id="modes"><button>Учень</button><button>Демонстрація</button><button>Дослідник</button></div></div><h1>Телескоп і мікроскоп</h1><p>Як дві збиральні лінзи допомагають роздивитися далеку планету й крихітну клітину?</p></div>
+<nav id="tabs"></nav>
+<style>
+.grid{grid-template-columns:minmax(0,1.85fr) minmax(310px,1fr)}.grid>*{min-width:0}.night .row{gap:6px}.night #flip{background:#7de3ca;color:#103b42;font-size:14px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:65vh}.night small{color:#cbe3e7}.night b{color:#86e5ce;font-size:14px}#tabs button{white-space:nowrap}.fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fields label{margin:0;font-size:13px}.fields input{width:100%;padding:8px;margin-top:4px}.fields label:last-child{grid-column:1/-1}#error{margin-top:8px;color:#954510}.good{color:#087e77!important}.grid h2{margin-top:0}.seg svg{width:54px;margin:0 auto 3px}#faces button{padding:6px 2px}summary{cursor:pointer}#report{overflow-wrap:anywhere}#stage figure{margin:0}#stage figcaption{color:#c0d6dc;font-size:12px;padding:10px 0;border-top:1px solid #315260}#table{font-variant-numeric:tabular-nums}#compare{gap:12px;display:flex;flex-wrap:wrap;margin:12px 0}#compare div{flex:1;min-width:125px;padding:12px;background:#e9f6f4;border-radius:10px}#compare small{margin-bottom:4px}#material{max-width:100%}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:12px}.night svg{max-height:430px}}@media print{#graph{break-inside:avoid}#chart{max-height:230px}#report{white-space:pre-wrap}#journal h2{font-size:16px}td,th{padding:4px}#graphLink{display:none}}
+</style><style>
+#stage{align-self:start}#stage #run{background:#7ce5cd;color:#123c44;font-size:15px}#stage figcaption{color:#c1d8df;font-size:12px;margin-top:12px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:64vh}#stage input{width:100%;padding:0;accent-color:#7ce5cd}#stage b{font-size:14px}#stage .row{gap:6px}#rig{max-height:590px}#panel h2{margin-top:0}#panel label{font-size:14px;margin:8px 0 5px}#panel select,#panel input[type=range]{width:100%;padding:6px}#panel input[type=range]{padding:0}.bath{padding:10px 13px 7px;margin:9px 0;border-radius:12px;background:#e6f5fc;color:#18597d}.hot{background:#fff1e5;color:#974818}.bath input[type=range]{accent-color:#2282ac}.hot input[type=range]{accent-color:#c36027}.bath output{font-weight:700}.bath .row{gap:4px}.metrics{margin:10px 0}.metrics div{font-size:17px}#manual label{display:block}#manual input{padding:7px;width:100%}#manual{margin-bottom:10px}#comparison,.eq{background:#e9f6f3;border-radius:12px;padding:14px;color:#145e5a;margin:15px 0}.eq{font-size:18px;font-weight:650}li{margin-bottom:9px}#error{font-size:13px}#key{font-size:13px;font-weight:600}#chart{max-height:300px}summary{cursor:pointer}#plotPick{max-width:100%}#table{font-size:13px}td,th{padding:8px}.no{display:block}
+@media(max-width:470px){#stage .row button{font-size:12px;padding:8px}#stage #run{font-size:13px}#stage{padding:9px}.night svg{min-height:0}}@media print{#table td,#table th{font-size:9px;padding:4px}#table table{white-space:normal}.no{display:none!important}}
+</style>
+<style>
+#panel .seg button{padding:9px}#panel label{display:block}#panel .row{display:flex}#metrics b{display:block;font-size:21px;margin-top:4px}#metrics{grid-template-columns:1fr 1fr}.reference{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:8px 0}.reference span{display:flex;justify-content:space-between;background:#eef5f6;border-radius:8px;padding:7px 9px;font-size:13px}#panel input[type=text]{width:100%;padding:9px}#panel .choice{border-top:1px solid #dce8ea;margin-top:10px}#stage .row button{font-size:13px;padding:9px}#stage #run{font-size:14px}#stage .row{gap:6px}#stage:fullscreen{overflow:auto}#response{margin:8px 0}#panel .bath{padding:8px 12px}.reference b{color:#0c776f}#stage figcaption{line-height:1.5}#key{line-height:1.6}#identified{font-size:13px;margin:5px 0;color:#497080}#panel h2{font-size:18px}.titlebar{display:flex;align-items:center;justify-content:space-between;gap:5px}#showRef{font-size:12px;padding:6px 9px}
+</style>
+<style>#stage .row{flex-wrap:wrap}#panel select{width:100%;padding:9px}#panel .metrics div{font-size:14px}#rig [role=button]{cursor:pointer}#rig [role=button]:focus{outline:3px solid orange}.wire{animation:flow 1.3s linear infinite}@keyframes flow{to{stroke-dashoffset:-32}}@media(prefers-reduced-motion:reduce){.wire{animation:none}}#stage #run{padding:12px 18px}#panel .seg button{flex:1}#stage #rig{max-height:570px}#panel #hint{line-height:1.45}</style>
+<style>#stage .seg{margin:10px 0}#stage .seg button{color:#dbf0fa;font-size:15px;padding:10px}#panel .seg button{font-size:14px}#panel .wide{margin-top:10px}#stage #rig{max-height:490px}#stage small{color:#cde5ed}#panel small{display:block;line-height:1.5;color:#486977}#panel #measure b{display:block;font-size:20px;margin-top:5px}#panel h3{margin:14px 0 6px}#panel select{font-size:14px}#stage .bath{background:#214758;color:#c3e4ee}#stage .bath input{accent-color:#ffd285}#stage output{color:#ffd285}#stage .seg button.on{background:#80ebcd;color:#173947}</style>
+<style>
+#stage #rig{max-height:550px}.ion{animation:quiver .38s ease-in-out infinite alternate}.electron{animation:drift var(--period) linear infinite}@keyframes quiver{from{transform:translate(var(--dx),var(--dy))}to{transform:translate(calc(-1 * var(--dx)),calc(-1 * var(--dy)))}}@keyframes drift{to{transform:translateX(-600px)}}#rig.still *{animation-play-state:paused}#panel .bath{margin-top:14px}#panel .seg button{padding:10px 5px}#stage .seg button{font-size:14px;padding:10px 3px}#stage figcaption{font-size:13px}#measure div{padding:9px}#stage .bath input{width:100%}
+@media(prefers-reduced-motion:reduce){.ion,.electron{animation:none}}
+</style>
+<style>
+#stage .row{flex-wrap:wrap}#stage #rig{max-height:520px;touch-action:none;user-select:none}#rig [data-drag]{cursor:grab}#stage .row button{padding:9px}#panel #measure b{font-size:17px}#panel .seg button{padding:8px 3px;font-size:13px}#manual label{display:block;margin:8px 0}#panel .wide{margin-top:10px}#panel .bath{margin:6px 0;padding:8px 12px}#panel .bath label{margin:4px 0}#panel input[type=range]{width:100%}#panel .metrics div{padding:9px}#panel .metrics{margin:9px 0}#stage label{font-size:13px;color:#d3eff9}#stage input[type=checkbox]{width:auto;accent-color:#7ce5cd}#stage figcaption{font-size:13px}#panel #manual input{padding:7px}#guide{font-size:14px;color:#215567;margin:10px 0}#panel .prediction{background:#f2edff;color:#56348a}#panel .prediction input{accent-color:#794ab6}#stage .seg button{color:white}#panel small{line-height:1.5}
+</style>
+<style>#manual input[type=checkbox]{width:auto}#panel select{width:100%;padding:8px}#panel .row{gap:6px}#panel .row label{flex:1}#panel .row button{align-self:end}#panel .seg{flex-wrap:wrap}#panel .metrics b{font-size:16px}#panel .metrics div{min-width:0}#panel #error{min-height:22px}#stage svg{display:block;width:100%}#stage{align-self:start}</style>
+<style>#stage #rig{max-height:620px}#rig [data-key]{cursor:ew-resize}#panel .seg button{font-size:14px}#panel output{font-weight:bold}#panel .metrics b{display:block}#panel .metrics div{font-size:14px}#panel #hint{margin:10px 0}#panel .seg{flex-wrap:wrap}#panel .bath{margin:10px 0}#stage:fullscreen #rig{max-height:70vh}</style>
+<style>#stage #rig{max-height:570px}#panel .bath{margin:8px 0}#panel .bath label{font-size:14px}#panel .violet{background:#f2edff;color:#64349d}#panel .violet input{accent-color:#7c50ac}#panel .metrics{margin:10px 0}#panel .metrics b{display:block}#panel .metrics div{font-size:14px}#panel #hint{font-size:14px}#panel #guide{margin:6px 0}#rig [data-key]{touch-action:none;cursor:ew-resize}#stage .row label{font-size:14px}#stage:fullscreen #rig{max-height:68vh}</style>
+<style>#stage #rig{max-height:570px}#panel .row label{min-width:110px}#panel .seg button{font-size:14px}#panel .seg{margin:8px 0}#panel #measure div{font-size:14px}#panel .bath{margin-top:12px}#panel #hint{line-height:1.45;margin:8px 0}#panel #measure b{display:block;font-size:17px}#panel select{padding:7px}#stage:fullscreen #rig{max-height:68vh}#rig [data-key]{cursor:ew-resize}#work .eq{overflow-wrap:anywhere}</style>
+<div id="work">
+<section class="box" hidden><h2>Дві лінзи для двох завдань</h2><p>Склади телескоп Кеплера для спостереження за планетою та мікроскоп для дослідження клітини. Для кожного приладу підбери положення окуляра, за якого око може бачити чітко без напруження.</p><label>Моя гіпотеза<textarea id="hyp" placeholder="Як зміниться збільшення, якщо замінити окуляр лінзою з удвічі меншою фокусною відстанню?"></textarea></label><button class="btn" onclick="go(3)">Зібрати прилад →</button></section>
+<section class="box" hidden><h2>Що робить кожна лінза?</h2><p>Об’єктив утворює перевернуте дійсне проміжне зображення. Окуляр працює як лупа. Коли проміжне зображення лежить у його передній фокальній площині, промені від кожної точки виходять паралельно. Розслаблене око бачить чітке зображення.</p>
+<h3>Телескоп Кеплера</h3><p>Від дуже далекого предмета приходять майже паралельні промені. Проміжне зображення утворюється у фокальній площині об’єктива. Позначимо фокусні відстані об’єктива та окуляра через F₁ і F₂, відстань між лінзами через L, а модуль кутового збільшення через Г.</p><div class="eq">L = F₁ + F₂　·　Г = F₁ / F₂</div>
+<h3>Мікроскоп</h3><p>Предмет розташований на відстані d трохи більшій за F₁. Відстань від об’єктива до проміжного зображення b можна знайти за формулою тонкої лінзи або виміряти після наведення різкості.</p><div class="eq">b = dF₁ / (d − F₁) = L − F₂</div><p>Об’єктив збільшує зображення в b/d разів. Збільшення окуляра порівнюємо зі спостереженням неозброєним оком з умовної відстані найкращого зору 25 см.</p><div class="eq">L = b + F₂　·　Г = (b / d) × (25 / F₂)</div><p>Усі довжини в сантиметрах. Обидва прилади дають перевернуте зображення. У моделі немає призм, які повертали б його в початкове положення.</p><button onclick="go(3)">Перевірити →</button></section>
+<section class="box" hidden><h2>Хід роботи</h2><ol><li>Вибери режим «Учень» і телескоп. Візьми об’єктив F₁ = 30 см та окуляр F₂ = 5 см.</li><li>Перетягуй окуляр або рухай повзунок L. Сумісти фокальну площину окуляра з проміжним зображенням. Перевір, чи паралельні вихідні промені.</li><li>Обчисли Г = F₁ / F₂, введи значення до сотих і запиши дослід. Повтори з окулярами 4 і 8 см. Що відбувається зі збільшенням?</li><li>Перейди до мікроскопа. Для F₁ = 3 см та F₂ = 5 см наведи різкість. Знайди b = L − F₂ і обчисли Г = (b / d) × (25 / F₂). Повтори з іншими окулярами.</li><li>У «Досліднику» залиш ті самі лінзи й зміни відстань до препарату. Знову наведи різкість. Порівняй збільшення й довжину приладу.</li></ol><p>Схема показує промені від однієї точки. Використано модель ідеальних тонких лінз. Висоту зображень для наочності збільшено. Поле зору та розмиття умовні. Значення збільшення визначай за формулами.</p><button onclick="go(3)">До установки →</button></section>
+<section class="grid"><div class="night" id="stage"><div class="row"><b id="state"></b><button onclick="reset()">↺ Спочатку</button><button onclick="expand()" aria-label="На весь екран">⛶</button></div>
+<svg id="rig" viewBox="0 0 720 520" role="img" aria-label="Хід променів у дволінзовому приладі й умовне поле зору"></svg>
+<div class="row"><label><input id="rays" type="checkbox" checked onchange="paint()"> Промені</label><label><input id="planes" type="checkbox" checked onchange="paint()"> Фокальні площини</label></div>
+<figcaption>Перетягуй окуляр за блакитну ручку. Зелена стрілка — проміжне зображення. Фіолетовий пунктир — передня фокальна площина окуляра. Внизу показано умовний вигляд об’єкта.</figcaption></div>
+<aside class="box" id="panel"><div class="titlebar"><h2>Оптична система</h2><button onclick="go(1)">Теорія</button></div>
+<div class="seg" id="systems"><button onclick="choose(0)">Телескоп</button><button onclick="choose(1)">Мікроскоп</button></div>
+<div class="row"><label>Об’єктив F₁<select id="objective" onchange="change()"></select></label><label>Окуляр F₂<select id="eye" onchange="change()"><option value="4">4 см</option><option value="5">5 см</option><option value="8">8 см</option></select></label></div>
+<div id="research"><label>Положення препарату<select id="ratio" onchange="change()"><option value="2">d = 1,5 F₁</option><option value="4">d = 1,25 F₁</option><option value="5">d = 1,2 F₁</option></select></label></div>
+<div id="spec" class="hint"></div>
+<div class="bath hot"><label class="row" for="lengthL">Між лінзами L <output id="lv"></output></label><input type="range" id="lengthL" step="0.1" oninput="change()"></div>
+<div class="seg"><button onclick="stepL(-1)">−1</button><button onclick="stepL(-.1)">−0,1</button><button onclick="stepL(.1)">+0,1</button><button onclick="stepL(1)">+1 см</button></div>
+<div id="hint" class="hint" role="status"></div><div id="measure" class="metrics"></div>
+<button class="wide" id="auto" onclick="focusRig()">Навести різкість</button>
+<div id="manual"><label>Кутове збільшення Г, разів<input id="mag" type="text" inputmode="decimal" placeholder="До сотих"></label></div>
+<button class="btn wide" id="save" onclick="record()">Записати дослід</button><div id="error" role="status"></div><button onclick="go(4)">До графіка →</button></aside></section>
+<section class="box" hidden><h2>Як вибір окуляра впливає на збільшення?</h2><div id="comparison"></div><p>Вибери дослід під таблицею. Щоб порівняти окуляри, залиш той самий об’єктив і положення предмета. Перевір, як змінилося Г під час переходу від F₂ = 8 см до F₂ = 4 см.</p><button onclick="go(3)">← До установки</button></section>
+<section class="box" hidden><h2>Висновки</h2><label>Де кожен об’єктив створює проміжне зображення? Як ти встановив положення окуляра?<textarea id="result"></textarea></label><label>Порівняй два досліди з різними окулярами. Чому для мікроскопа важливо враховувати відстань до препарату?<textarea id="answer"></textarea></label><button class="btn" onclick="go(6)">Сформувати звіт →</button></section>
+<section class="box" hidden><div class="row"><input id="student" placeholder="Ім’я та клас (за бажанням)"><button class="btn" onclick="print()">Друк / PDF</button></div></section></div>
+<section id="report" class="box" hidden></section>
+<section id="journal" class="box"><div class="row"><h2>Журнал вимірювань</h2><small id="counter"></small><button id="graphLink" onclick="go(4)">До графіка →</button></div><div id="table" class="scroll"></div>
+<div id="graph" hidden><h3>Збільшення та фокусна відстань окуляра</h3><div class="no"><label>Вибраний дослід <select id="plotPick" onchange="plotReport()"></select></label></div><svg id="chart" viewBox="0 0 660 270"></svg><div id="key"></div><p id="insight"></p></div><div id="actions" class="row" style="margin-top:16px"><button onclick="csv()">Зберегти CSV</button><button onclick="if(confirm('Очистити всі вимірювання?')){rows=[];draw()}">Очистити журнал</button><button class="btn" onclick="go(5)">Висновки →</button></div></section>
+<footer>Фізична лабораторія · Дмитро Сич · Версія 0.26 · Дані залишаються у вкладці до перезавантаження.</footer></main>
+<script>
+const $=s=>document.getElementById(s),titles=['Завдання','Теорія','Обладнання','Експеримент','Результати','Висновки','Звіт'],fmt=v=>String(Math.round(v*10)/10).replace('.',',')
+function select(id,i){[...$(id).children].forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)})}
+function go(i){pause();tab=i;select('tabs',i);[...$('work').children].filter(el=>el.tagName==='SECTION').forEach((s,j)=>s.hidden=i!==j);$('journal').hidden=![3,4,6].includes(i);$('graph').hidden=i===3;$('actions').hidden=i===6;$('graphLink').hidden=i!==3;$('report').hidden=i!==6;draw();$('tabs').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
+function expand(){if(document.fullscreenElement)document.exitFullscreen();else if($('stage').requestFullscreen)$('stage').requestFullscreen().catch(()=>alert('Відкрий файл у звичайній вкладці браузера.'));else alert('Скористайся масштабуванням браузера.')}
+const line=(x,y,X,Y,c,w=1)=>`<path d="M${x} ${y}L${X} ${Y}" stroke="${c}" stroke-width="${w}"/>`,txt=(x,y,t,c='#dfefef',size=14)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="${c}" font-weight="600">${t}</text>`,rect=(x,y,w,h,c,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`
+function csv(){if(!rows.length)return alert('Журнал поки порожній.');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+data().map((r,i)=>[...r,i?'Симуляція':'Джерело'].join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='grade-9-lab-10.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+let tab=3,mode=1,rows=[],selected=0,revealed=false
+const fixed=(v,n=2)=>v.toFixed(n).replace('.',','),letters='АБВ',mint='#78edd1',blue='#8ad6ff',gold='#ffbc79'
+function pause(){drag=null}
+$('tabs').innerHTML=titles.map((s,i)=>'<button onclick="go('+i+')">0'+(i+1)+'　'+s+'</button>').join('')
+;[...$('modes').children].forEach((b,i)=>b.onclick=()=>{if(mode!==i){mode=i;reset()}go(3)})
+function circle(x,y,r,fill,stroke,w=3){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+w+'"/>'}
+function message(s,ok=false){$('error').style.color=ok?'#087063':'#a23e23';$('error').textContent=s}
+const round=(x,n=2)=>Math.round(x*10**n+1e-8)/10**n
+function arrow(x,y,h,c){
+let sign=Math.sign(h),k=Math.min(10,Math.abs(h)*.4)
+return line(x,y,x,y+h-sign*k*.6,c,5)+'<path d="M'+x+' '+(y+h)+'l-8 '+(-sign*k)+'h16Z" fill="'+c+'"/>'}
+let kind=0,drag=null
+const O=165,Y=155,purple='#d7adff',clamp=(x,a,b)=>Math.max(a,Math.min(x,b))
+function model(i,A,E,k,L){
+let d=i?A*(1+1/k):null,b=i?A*(k+1):A,target=b+E,G=(i?k*25:A)/E
+return {i,A,E,k,L,d,b,target,G,name:i?'Мікроскоп':'Телескоп',sharp:Math.abs(L-target)<.00001,scale:Math.min(22,410/(b+10))}}
+function read(){return model(kind,+$('objective').value,+$('eye').value,+$('ratio').value,+$('lengthL').value)}
+function trace(r,h){
+let z=r.i?r.k*6:23,s=r.i?(h+6)/r.d:z/r.A,t=s-h/r.A,u=h+t*r.L
+return {s,t,u,out:t-u/r.E}}
+function specimen(m){
+if(m){
+let a='<ellipse rx="46" ry="33" fill="#247d80" stroke="#84f4d3" stroke-width="3"/><ellipse rx="39" ry="27" fill="#23616c" stroke="#5accc0"/>'+circle(-13,-6,12,'#976cb6','#efbffc',2)+circle(-16,-8,4,'#efd0ff','none')
+for(let [x,y,q] of [[17,11,40],[9,-17,10],[25,-6,-40],[-16,16,-20],[-32,0,70]])a+='<ellipse transform="translate('+x+' '+y+') rotate('+q+')" rx="7" ry="3.5" fill="#a5ed93" stroke="#5cd992"/>'
+return a}
+return '<g transform="rotate(-24)"><ellipse rx="55" ry="12" fill="none" stroke="#ffe8b7" stroke-width="5"/>'+circle(0,0,31,'#eea16a','#ffd49a',1)+'<path d="M-26 -14Q0 -7 26 -14M-23 19Q0 25 23 19" fill="none" stroke="#c07050" stroke-width="5"/><path d="M-55 0A55 12 0 0 0 55 0" stroke="#ffe8b7" stroke-width="5" fill="none"/></g>'+circle(-36,-32,4,'#e7eeff','none')}
+function scene(r){
+let sc=r.scale,P=O+r.b*sc,Q=O+r.L*sc,Z=Q-r.E*sc,H=r.i?6*r.k:23,B=r.i?O-r.d*sc:12,blur=r.sharp?0:Math.min(7,1.2+Math.abs(r.L-r.target)*1.6)
+let s='<defs><clipPath id="bench"><rect x="6" y="43" width="708" height="216"/></clipPath><filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="'+blur+'"/></filter><clipPath id="field"><circle cx="569" cy="415" r="78"/></clipPath></defs>'
+s+=txt(O,25,'Об’єктив',blue,17)+txt(Q,25,'Окуляр',blue,17)+line(6,Y,714,Y,'#7697a8',1.5)
+if($('planes').checked)s+='<g stroke-dasharray="5 5">'+line(P,46,P,258,mint,2)+line(Z,42,Z,260,purple,3)+'</g>'
+s+='<g clip-path="url(#bench)">'
+if($('rays').checked)for(let h of (r.i?[-24,0,24]:[-49,0,49])){
+let a=trace(r,h)
+s+=line(B,Y+h-a.s*(O-B)/sc,O,Y+h,gold,2)+line(O,Y+h,Q,Y+a.u,gold,2)+line(Q,Y+a.u,714,Y+a.u+a.out*(714-Q)/sc,mint,2.5)}
+s+='</g>'
+if(r.i)s+=arrow(B,Y,-6,gold)+rect(B-4,Y+3,8,33,'#9bb6c6')+txt(Math.max(51,B),Y+56,'Препарат',gold,13)
+else s+=txt(64,59,'Здалеку →',gold,14)
+s+=arrow(P,Y,H,mint)+circle(P,Y+H,3,mint,'white',1)
+for(let x of [O,Q]){
+let eye=x===Q
+s+='<g '+(eye?'data-key="eye"':'')+'><ellipse cx="'+x+'" cy="'+Y+'" rx="'+(eye?9:13)+'" ry="93" fill="#66cfff" fill-opacity=".26" stroke="'+blue+'" stroke-width="2.5"/>'+line(x,248,x,267,blue,4)+rect(x-14,264,28,10,eye?mint:blue,4)+rect(x-15,48,30,228,'transparent')+'</g>'}
+s+=line(O,290,Q,290,blue,1.5)+line(O,282,O,298,blue,2)+line(Q,282,Q,298,blue,2)+txt((O+Q)/2,314,'L = '+fixed(r.L,1)+' см',blue,16)
+s+=line(20,327,700,327,'#406274')+circle(112,415,67,'#081d30','#527286',3)+circle(569,415,80,'#081d30',r.sharp?mint:blue,3)
+let art=specimen(r.i),size=r.i?.5+.027*r.G:.35+.088*r.G
+s+='<g transform="translate(112 415) scale(.5)">'+art+'</g><g clip-path="url(#field)"><g transform="translate(569 415) rotate(180) scale('+size+')" '+(blur?'filter="url(#soft)"':'')+'>'+art+'</g></g>'
+return s+txt(112,512,'Об’єкт',gold,16)+txt(569,512,'В окулярі',mint,16)+txt(326,394,r.sharp?'Чітке зображення':'Поза фокусом',r.sharp?mint:gold,19)+txt(326,426,r.sharp?'Промені паралельні':r.L<r.target?'Окуляр праворуч →':'← Окуляр ліворуч','#d7eaff',15)+txt(326,456,'Умовний масштаб','#9bbdcf',14)}
+function paint(){$('rig').innerHTML=scene(read())}
+function coord(e){let svg=$('rig'),p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return (p.matrixTransform(svg.getScreenCTM().inverse()).x-O)/read().scale}
+$('rig').onpointerdown=e=>{if(!e.target.closest('[data-key]'))return;e.preventDefault();drag={id:e.pointerId,offset:coord(e)-read().L};$('rig').setPointerCapture(e.pointerId)}
+$('rig').onpointermove=e=>{if(drag&&drag.id===e.pointerId)setL(coord(e)-drag.offset)}
+$('rig').onpointerup=$('rig').onpointercancel=$('rig').onlostpointercapture=pause
+function setL(l){let b=read().b;$('lengthL').value=clamp(round(l,1),b+2,b+10);change()}
+function stepL(v){setL(read().L+v)}
+function focusRig(){setL(read().target)}
+function choose(i){
+kind=i
+$('objective').innerHTML=(i?[2,3,4]:[20,30,40]).map(v=>'<option value="'+v+'">'+v+' см</option>').join('')
+$('objective').value=i?3:30;$('eye').value=5;$('ratio').value=4
+let t=$('lengthL'),b=read().b;t.min=b+2;t.max=b+10;t.value=b+(mode===1?5:7)
+change()}
+function reset(){$('rays').checked=$('planes').checked=true;choose(0);update()}
+function change(){
+let r=read(),t=$('lengthL')
+t.min=r.b+2;t.max=r.b+10;t.value=clamp(r.L,r.b+2,r.b+10)
+$('mag').value='';message('');renderRig()}
+function draw(){renderRig();update()}
+function renderRig(){
+let r=read()
+select('modes',mode);select('systems',kind)
+$('state').textContent=r.i?'Мікроскоп · клітина':'Телескоп Кеплера · планета'
+$('research').hidden=!(mode===2&&kind)
+$('spec').textContent=r.i?'Від препарату до об’єктива d = '+fixed(r.d,2)+' см.':'Далекий об’єкт. Вхідні промені паралельні.'
+$('lv').textContent=fixed(r.L,1)+' см'
+$('auto').hidden=$('measure').hidden=!mode;$('manual').hidden=mode!==0
+$('measure').innerHTML='<div>Різкість за L<b>'+fmt(r.target)+' см</b></div><div>Г у фокусі<b>'+fixed(r.G)+'×</b></div>'
+$('hint').textContent=r.sharp?(kind?'Знайди b = L − F₂. Обчисли Г = (b / d) × (25 / F₂).':'Обчисли Г = F₁ / F₂. Порівняй орієнтацію об’єкта та зображення.'):'Сумісти проміжне зображення з передньою фокальною площиною окуляра.'
+$('save').textContent=mode?'Записати дослід':'Перевірити й записати'
+paint()}
+function record(){
+let r=read()
+if(!r.sharp)return message('Спочатку наведи різкість, змінивши L.')
+if(!mode){
+let t=$('mag').value.trim().replace(',','.')
+if(!/^\d+(\.\d+)?$/.test(t)||Math.abs(+t-r.G)>.005001)return message('Перевір обчислення. Запиши додатне число до сотих без знака ×.')}
+if(series(r).some(t=>t.E===r.E))return message('Дослід уже є в журналі. Вибери інший окуляр.')
+rows.push(r);selected=rows.length-1;update();message('Записано № '+rows.length+' · Г ≈ '+fixed(r.G)+'×',true)}
+function series(r){return rows.filter(t=>t.i===r.i&&t.A===r.A&&t.d===r.d).sort((a,b)=>a.E-b.E)}
+function data(){return [['№','Прилад','F₁, см','F₂, см','d, см','b, см','L, см','Г, разів'],...rows.map((r,i)=>[i+1,r.name,r.A,r.E,r.i?fixed(r.d,2):'∞',r.b,r.L,fixed(r.G)])]}
+function compare(r){
+let a=series(r),p=a[0],q=a[a.length-1]
+return r.name+' · F₁ = '+r.A+' см'+(r.i?', d = '+fixed(r.d,2)+' см':'')+'. '+(a.length<2?'Запиши дослід з іншим окуляром.':'Для окуляра '+p.E+' см збільшення становить '+fixed(p.G)+'×, а для '+q.E+' см — '+fixed(q.G)+'×. Відношення збільшень ≈ '+fixed(p.G/q.G)+'.')}
+function chart(r){
+let top=Math.ceil(r.G*r.E/4),x=v=>68+118*(v-4),y=v=>222-185*v/top,c='#294958',s=txt(34,20,'Г, ×',c)+txt(593,246,'F₂, см',c)
+for(let i=4;i<=8;i++)s+=line(x(i),37,x(i),222,'#d1e0e9')+txt(x(i),245,i,c)
+for(let j=0;j<=4;j++){let v=top*j/4;s+=line(68,y(v),540,y(v),'#d1e0e9')+txt(35,y(v)+5,fixed(v),c)}
+let path=''
+for(let i=80;i<=160;i++){let e=i/20;path+=(path?'L':'M')+x(e)+' '+y(r.G*r.E/e)}
+s+='<path d="'+path+'" stroke="#3279a5" stroke-width="3" fill="none"/>'
+for(let t of series(r))s+=circle(x(t.E),y(t.G),5,'#078275','white',1)
+return s+circle(x(r.E),y(r.G),9,'none','#e78239',2)}
+function plotReport(){
+selected=Math.max(0,$('plotPick').selectedIndex);let r=rows[selected]
+$('report').textContent=['9 клас · № 10 · Телескоп і мікроскоп','Віртуальний дослід · '+$('student').value,'Гіпотеза — '+$('hyp').value,'Висновок — '+$('result').value,'Аналіз — '+$('answer').value].join('\n')
+$('chart').hidden=!r;$('chart').innerHTML=r?chart(r):''
+$('key').textContent=r?'Крива показує модель для вибраного приладу за сталих параметрів об’єктива й предмета. Кільце позначає вибраний дослід.':''
+$('comparison').textContent=r?compare(r):'Запиши перший дослід.'
+$('insight').textContent=r?compare(r):''}
+function update(){
+$('counter').textContent='Дослідів · '+rows.length
+$('table').innerHTML=rows.length?'<table>'+data().map((r,i)=>'<tr>'+r.map(v=>i?'<td>'+v+'</td>':'<th>'+v+'</th>').join('')+(i&&tab!==6?'<td><button aria-label="Видалити рядок" onclick="rows.splice('+(i-1)+',1);update()">×</button></td>':'')+'</tr>').join('')+'</table>':'<p>Зніми покази приладів і запиши перший дослід.</p>'
+$('plotPick').innerHTML=rows.map((r,i)=>'<option>№ '+(i+1)+' · '+r.name+' · L = '+fmt(r.L)+' см'+'</option>').join('')
+$('plotPick').selectedIndex=Math.max(0,Math.min(selected,rows.length-1));plotReport()}
+$('student').oninput=plotReport;window.onbeforeprint=plotReport;reset();go(3)
+</script></html>

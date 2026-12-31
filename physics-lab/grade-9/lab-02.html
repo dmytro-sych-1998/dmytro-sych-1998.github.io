@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>№ 2 · Електроліз · Дмитро Сич</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f7;color:#163443;font:15px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dae4e7}main,header>div{width:min(1170px,94%);margin:auto}header>div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:15px 0}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:750;line-height:1.25;letter-spacing:-.5px}.brand i{font:34px/44px Arial;background:#087f79;color:white;border-radius:13px;width:44px;text-align:center}small{font-size:12px;color:#627d89;display:block;font-weight:500;letter-spacing:0}a{color:#087770;text-decoration:none;font-weight:650}button,input,textarea,select,.btn{color:inherit;font:inherit;border:1px solid #d8e3e7;background:white;padding:10px 14px;border-radius:10px;min-width:0}button,.btn{cursor:pointer;font-weight:650;font-size:14px}button:hover,a.btn:hover{border-color:#099789;box-shadow:0 2px 9px #124c4815}button:disabled{opacity:.48;cursor:default}.on,.btn{background:#087e77;color:white;border-color:#087e77}h1,h2,h3{line-height:1.2;letter-spacing:-.6px;margin:10px 0}h1{font-size:clamp(24px,3vw,34px)}h2{font-size:21px}h3{font-size:18px}p{margin:8px 0 15px;color:#516e7d}.cap{font-size:12px;color:#087d74;letter-spacing:1.3px;font-weight:750;text-transform:uppercase}.box{border:1px solid #dbe6ea;border-radius:17px;background:white;padding:22px}.night{background:#102e3e;color:white;overflow:hidden;border-radius:18px;position:relative}.night:before{content:"";position:absolute;inset:0;background:linear-gradient(#89dfeb0b 1px,transparent 1px),linear-gradient(90deg,#89dfeb0b 1px,transparent 1px),radial-gradient(ellipse at 70% 50%,#265166,transparent 64%);background-size:25px 25px,25px 25px,auto;pointer-events:none}.night>*{position:relative}.night .cap{color:#72dac5}.night p{color:#c2d6de}footer{margin:30px 0;color:#66808c;font-size:13px}svg{display:block;width:100%}input[type=checkbox],input[type=range]{accent-color:#087e77}textarea{width:100%;min-height:95px}label{display:block;margin:12px 0}button:focus-visible,a:focus-visible{outline:3px solid #eea351} @media(max-width:620px){.brand{font-size:15px}.box{padding:15px}header a{font-size:12px}header>div{gap:6px}.brand i{width:36px;font:26px/36px Arial}body{font-size:14px}}
+</style><header><div><div class="brand"><i>⚛</i><div>Фізична лабораторія<small>Дмитро Сич</small></div></div><a href="../index.html#grade-9">← Каталог робіт</a></div></header><main>
+<style>
+#tabs,#modes,.seg{display:flex;gap:5px;overflow:auto}#tabs{border-bottom:1px solid #d4e0e4;margin:8px 0 18px}#tabs button{border:none;border-bottom:3px solid transparent;background:none;white-space:nowrap;color:#5a7484;border-radius:0}#tabs .on{color:#087f79;border-color:#087f79}#modes{background:#e4edef;border-radius:12px;padding:4px}#modes button{background:none;border:0;padding:8px 12px;font-size:13px}#modes .on{background:white;color:#087f79}.grid{display:grid;grid-template-columns:1.8fr minmax(310px,1fr);gap:17px;align-items:start}.seg button{flex:1;padding:10px 4px}.night{padding:16px}.night button{background:#214554;color:#deedf1;border:1px solid #446775;font-size:12px;padding:7px 11px}.night small{color:#bdd6de}.night svg{max-height:510px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metrics div{padding:11px;background:#f1f6f8;border-radius:10px;font-size:19px;font-weight:bold}.metrics div:last-child,.hint{background:#e4f6f2;color:#08766e}.hint{padding:13px;border-radius:10px;margin-top:12px;font-size:14px}.wide{width:100%}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:left}td,th{padding:11px;border-bottom:1px solid #dfebed}th{font-size:12px;background:#f1f6f8}td button{padding:4px 9px}#journal{margin:18px 0}#chart{max-height:355px}#error{color:#9d431c;font-size:13px}#stage:fullscreen{display:flex;flex-direction:column;justify-content:center}#stage:fullscreen svg{max-height:80vh}#report{white-space:pre-wrap}#journal h3{margin-top:20px} [hidden]{display:none!important}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:10px}.night svg{max-height:440px}#tabs button{padding:9px}#tabs{gap:0}#modes button{font-size:12px}.night .row{gap:6px}}
+@media print{header,#heading,#tabs,#work,#actions,#counter,footer,button,.no{display:none!important}#journal,#report,#graph{display:block!important;border:0;padding:0}main{width:100%}td,th{padding:5px;font-size:11px}.scroll{overflow:visible}#chart{max-height:210px}body{font-size:12px}tr,#graph{break-inside:avoid}}
+</style>
+<div id="heading" style="margin-top:22px"><div class="row"><div class="cap">9 клас · Лабораторна робота № 2</div><div id="modes"><button>Учень</button><button>Демонстрація</button><button>Дослідник</button></div></div><h1>Визначення електрохімічного еквівалента міді</h1><p>Чи можна отримати однакову масу міді за різної сили струму?</p></div>
+<nav id="tabs"></nav>
+<style>
+.grid{grid-template-columns:minmax(0,1.85fr) minmax(310px,1fr)}.grid>*{min-width:0}.night .row{gap:6px}.night #flip{background:#7de3ca;color:#103b42;font-size:14px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:65vh}.night small{color:#cbe3e7}.night b{color:#86e5ce;font-size:14px}#tabs button{white-space:nowrap}.fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fields label{margin:0;font-size:13px}.fields input{width:100%;padding:8px;margin-top:4px}.fields label:last-child{grid-column:1/-1}#error{margin-top:8px;color:#954510}.good{color:#087e77!important}.grid h2{margin-top:0}.seg svg{width:54px;margin:0 auto 3px}#faces button{padding:6px 2px}summary{cursor:pointer}#report{overflow-wrap:anywhere}#stage figure{margin:0}#stage figcaption{color:#c0d6dc;font-size:12px;padding:10px 0;border-top:1px solid #315260}#table{font-variant-numeric:tabular-nums}#compare{gap:12px;display:flex;flex-wrap:wrap;margin:12px 0}#compare div{flex:1;min-width:125px;padding:12px;background:#e9f6f4;border-radius:10px}#compare small{margin-bottom:4px}#material{max-width:100%}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:12px}.night svg{max-height:430px}}@media print{#graph{break-inside:avoid}#chart{max-height:230px}#report{white-space:pre-wrap}#journal h2{font-size:16px}td,th{padding:4px}#graphLink{display:none}}
+</style><style>
+#stage{align-self:start}#stage #run{background:#7ce5cd;color:#123c44;font-size:15px}#stage figcaption{color:#c1d8df;font-size:12px;margin-top:12px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:64vh}#stage input{width:100%;padding:0;accent-color:#7ce5cd}#stage b{font-size:14px}#stage .row{gap:6px}#rig{max-height:590px}#panel h2{margin-top:0}#panel label{font-size:14px;margin:8px 0 5px}#panel select,#panel input[type=range]{width:100%;padding:6px}#panel input[type=range]{padding:0}.bath{padding:10px 13px 7px;margin:9px 0;border-radius:12px;background:#e6f5fc;color:#18597d}.hot{background:#fff1e5;color:#974818}.bath input[type=range]{accent-color:#2282ac}.hot input[type=range]{accent-color:#c36027}.bath output{font-weight:700}.bath .row{gap:4px}.metrics{margin:10px 0}.metrics div{font-size:17px}#manual label{display:block}#manual input{padding:7px;width:100%}#manual{margin-bottom:10px}#comparison,.eq{background:#e9f6f3;border-radius:12px;padding:14px;color:#145e5a;margin:15px 0}.eq{font-size:18px;font-weight:650}li{margin-bottom:9px}#error{font-size:13px}#key{font-size:13px;font-weight:600}#chart{max-height:300px}summary{cursor:pointer}#plotPick{max-width:100%}#table{font-size:13px}td,th{padding:8px}.no{display:block}
+@media(max-width:470px){#stage .row button{font-size:12px;padding:8px}#stage #run{font-size:13px}#stage{padding:9px}.night svg{min-height:0}}@media print{#table td,#table th{font-size:9px;padding:4px}#table table{white-space:normal}.no{display:none!important}}
+</style>
+<style>
+#panel .seg button{padding:9px}#panel label{display:block}#panel .row{display:flex}#metrics b{display:block;font-size:21px;margin-top:4px}#metrics{grid-template-columns:1fr 1fr}.reference{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:8px 0}.reference span{display:flex;justify-content:space-between;background:#eef5f6;border-radius:8px;padding:7px 9px;font-size:13px}#panel input[type=text]{width:100%;padding:9px}#panel .choice{border-top:1px solid #dce8ea;margin-top:10px}#stage .row button{font-size:13px;padding:9px}#stage #run{font-size:14px}#stage .row{gap:6px}#stage:fullscreen{overflow:auto}#response{margin:8px 0}#panel .bath{padding:8px 12px}.reference b{color:#0c776f}#stage figcaption{line-height:1.5}#key{line-height:1.6}#identified{font-size:13px;margin:5px 0;color:#497080}#panel h2{font-size:18px}.titlebar{display:flex;align-items:center;justify-content:space-between;gap:5px}#showRef{font-size:12px;padding:6px 9px}
+</style>
+<style>#stage .row{flex-wrap:wrap}#panel select{width:100%;padding:9px}#panel .metrics div{font-size:14px}#rig [role=button]{cursor:pointer}#rig [role=button]:focus{outline:3px solid orange}.wire{animation:flow 1.3s linear infinite}@keyframes flow{to{stroke-dashoffset:-32}}@media(prefers-reduced-motion:reduce){.wire{animation:none}}#stage #run{padding:12px 18px}#panel .seg button{flex:1}#stage #rig{max-height:570px}#panel #hint{line-height:1.45}</style>
+<style>#stage .seg{margin:10px 0}#stage .seg button{color:#dbf0fa;font-size:15px;padding:10px}#panel .seg button{font-size:14px}#panel .wide{margin-top:10px}#stage #rig{max-height:490px}#stage small{color:#cde5ed}#panel small{display:block;line-height:1.5;color:#486977}#panel #measure b{display:block;font-size:20px;margin-top:5px}#panel h3{margin:14px 0 6px}#panel select{font-size:14px}#stage .bath{background:#214758;color:#c3e4ee}#stage .bath input{accent-color:#ffd285}#stage output{color:#ffd285}#stage .seg button.on{background:#80ebcd;color:#173947}</style>
+<style>
+#stage #rig{max-height:550px}.ion{animation:quiver .38s ease-in-out infinite alternate}.electron{animation:drift var(--period) linear infinite}@keyframes quiver{from{transform:translate(var(--dx),var(--dy))}to{transform:translate(calc(-1 * var(--dx)),calc(-1 * var(--dy)))}}@keyframes drift{to{transform:translateX(-600px)}}#rig.still *{animation-play-state:paused}#panel .bath{margin-top:14px}#panel .seg button{padding:10px 5px}#stage .seg button{font-size:14px;padding:10px 3px}#stage figcaption{font-size:13px}#measure div{padding:9px}#stage .bath input{width:100%}
+@media(prefers-reduced-motion:reduce){.ion,.electron{animation:none}}
+</style>
+<style>#stage #rig{max-height:520px}#stage .row{flex-wrap:wrap}#stage .row button{padding:10px}#stage #run{font-size:14px}#stage progress{width:100%;accent-color:#7ce5cd;margin:10px 0}#panel .bath{padding:8px 12px}#panel .metrics{margin:10px 0}#panel #measure b{font-size:17px}#panel .row{flex-wrap:wrap}#panel #manual input{padding:7px}#panel .seg button{padding:9px 3px}#panel .wide{margin-top:10px}#panel small{line-height:1.4}#panel select{width:100%}</style>
+<div id="work">
+<section class="box" hidden><h2>Той самий заряд за різний час</h2><p>Знайди масу міді, що осідає на катоді під час проходження заряду 1 Кл. Порівняй два досліди. У першому струм становить 1 А протягом 300 с, у другому — 0,5 А протягом 600 с.</p><label>Моя гіпотеза<textarea id="hyp" placeholder="У якому досліді маса катода збільшиться більше? Обґрунтуй прогноз."></textarea></label><button class="btn" onclick="go(3)">До установки →</button></section>
+<section class="box" hidden><h2>Як заряд пов’язаний з масою осаду?</h2><p>У розчині купрум(ІІ) сульфату йони Cu²⁺ рухаються до від’ємного катода, приймають електрони й утворюють металеву мідь. На додатному мідному аноді атоми міді віддають електрони й переходять у розчин.</p>
+<div class="eq">Катод (−)　Cu²⁺ + 2e⁻ → Cu<br>Анод (+)　Cu → Cu²⁺ + 2e⁻</div>
+<p>За першим законом Фарадея маса осаду Δm прямо пропорційна заряду q, що пройшов через електроліт. За сталої сили струму I протягом часу t маємо</p>
+<div class="eq">q = I · t　　Δm = m₂ − m₁　　k = Δm / q</div>
+<p>m₁ і m₂ — маси сухого катода до й після досліду. Помнож їхню різницю в грамах на 1000, щоб отримати міліграми. Поділи масу осаду в міліграмах на заряд у кулонах. Результат k у мг/Кл показує, скільки міліграмів міді виділяється на кожен кулон.</p>
+<p>На графіку Δm(q) коефіцієнт k дорівнює нахилу прямої через початок координат. Для переведення мг/Кл у кг/Кл помнож число на 10⁻⁶.</p><button onclick="go(3)">До установки →</button></section>
+<section class="box" hidden><h2>Хід роботи</h2><p>Віртуальна установка містить джерело сталого струму, амперметр, таймер, електролітичну ванну з двома мідними електродами та електронні ваги.</p>
+<ol><li>Вибери режим «Учень» і пару 1 А · 300 с. Зваж сухий катод, запиши m₁.</li><li>Запусти електроліз. Простеж, куди рухаються йони та як змінюються електроди. Можна прискорити час або перейти до завершення.</li><li>Після вимкнення струму повторно зваж катод. Модель автоматично враховує його промивання й висушування.</li><li>Обчисли q, Δm та k. Запиши дослід до зміни умов.</li><li>Повтори для 0,5 А · 600 с і 2 А · 300 с. Порівняй перші два записи, потім з’ясуй, що дає подвоєння заряду.</li><li>У режимі «Дослідник» порівняй результати для одного заряду з різним кроком ваг. Чому похибка округлення особливо помітна для малого осаду?</li></ol>
+<details><summary>Межі моделі</summary><p>У кожній спробі початкова маса катода дорівнює 12,500 г. Увесь струм бере участь у перенесенні міді. Зменшення маси анода дорівнює приросту маси катода. Струм і час вважаємо точними. Ваги округлюють показ до найближчої поділки. Інших похибок немає. Товщина осаду збільшена для наочності. Показано напрям міграції йонів, без відтворення теплового руху й дифузії.</p></details><button onclick="go(3)">Почати →</button></section>
+<section class="grid"><div class="night" id="stage"><div class="row"><b id="state"></b><button onclick="reset()">↺ Спочатку</button><button onclick="expand()" aria-label="На весь екран">⛶</button></div>
+<svg id="rig" viewBox="0 0 700 490" role="img" aria-label="Ванна з мідними електродами, рух йонів, таймер та ваги"></svg>
+<div class="row"><small>Час електролізу</small><b id="clock"></b></div><progress id="bar" value="0" max="300" aria-label="Перебіг досліду"></progress>
+<div class="row"><button id="run" onclick="play()">Зважити катод</button><button id="finish" onclick="finish()">До кінця</button><button id="speed" onclick="faster()">×30</button></div>
+<figcaption>Йони Cu²⁺ рухаються до катода, SO₄²⁻ — до анода. Товщина осаду умовна. Ваги показують масу сухого катода.</figcaption></div>
+<aside class="box" id="panel"><div class="titlebar"><h2>Умови досліду</h2><button id="showRef" onclick="go(1)">Формули</button></div>
+<div class="bath hot"><label class="row" for="amps">Сила струму <output id="iv"></output></label><input type="range" id="amps" min="0.5" max="3" step="0.5" value="1" oninput="reset()"></div>
+<div class="bath"><label class="row" for="duration">Тривалість <output id="dv"></output></label><input type="range" id="duration" min="60" max="600" step="60" value="300" oninput="reset()"></div>
+<div class="seg" id="sets"><button onclick="preset(1,300)">1 А · 300 с</button><button onclick="preset(.5,600)">0,5 А · 600 с</button><button onclick="preset(2,300)">2 А · 300 с</button></div>
+<div id="research" hidden><label>Крок ваг<select id="step" onchange="reset()"><option value="0.1">0,1 мг</option><option value="1" selected>1 мг</option><option value="10">10 мг</option></select></label></div>
+<div class="metrics" id="measure"></div>
+<div id="manual" hidden><label>Заряд q, Кл<input type="text" id="charge" inputmode="decimal"></label><label>Приріст маси Δm, мг<input type="text" id="gain" inputmode="decimal"></label><label>Еквівалент k, мг/Кл<input type="text" id="coeff" inputmode="decimal"></label><small>Обчисли за відліками ваг. Округли k до тисячних.</small></div>
+<button class="btn wide" onclick="record()">Перевірити й записати</button><div id="error" role="status"></div><div id="hint" class="hint"></div></aside></section>
+<section class="box" hidden><h2>Перевірка закону Фарадея</h2><div id="comparison"></div><p>Вибери вимірювання над графіком. Для однакового заряду та однакового кроку ваг точки можуть збігатися. У журналі кожен дослід має окремий рядок.</p><button onclick="go(3)">← До установки</button></section>
+<section class="box" hidden><h2>Висновки</h2><label>Порівняй дві спроби з однаковим зарядом. Чи підтвердилася гіпотеза? Наведи обчислене k з одиницями.<textarea id="result"></textarea></label><label>Що сталося з масою осаду після подвоєння заряду? Як крок ваг вплинув на результат?<textarea id="answer"></textarea></label><button class="btn" onclick="go(6)">Сформувати звіт →</button></section>
+<section class="box" hidden><div class="row"><input id="student" placeholder="Ім’я та клас (за бажанням)"><button class="btn" onclick="print()">Друк / PDF</button></div></section></div>
+<section id="report" class="box" hidden></section>
+<section id="journal" class="box"><div class="row"><h2>Журнал вимірювань</h2><small id="counter"></small><button id="graphLink" onclick="go(4)">До графіка →</button></div><div id="table" class="scroll"></div>
+<div id="graph" hidden><h3>Маса осаду та електричний заряд</h3><div class="no"><label>Вибраний дослід <select id="plotPick" onchange="plotReport()"></select></label></div><svg id="chart" viewBox="0 0 660 250"></svg><div id="key"></div><p id="insight"></p></div><div id="actions" class="row" style="margin-top:16px"><button onclick="csv()">Зберегти CSV</button><button onclick="if(confirm('Очистити всі вимірювання?')){rows=[];draw()}">Очистити журнал</button><button class="btn" onclick="go(5)">Висновки →</button></div></section>
+<footer>Фізична лабораторія · Дмитро Сич · Версія 0.18 · Дані залишаються у вкладці до перезавантаження.</footer></main>
+<script>
+const $=s=>document.getElementById(s),titles=['Завдання','Теорія','Обладнання','Експеримент','Результати','Висновки','Звіт'],fmt=v=>String(Math.round(v*10)/10).replace('.',',')
+function select(id,i){[...$(id).children].forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)})}
+function go(i){pause();tab=i;select('tabs',i);[...$('work').children].forEach((s,j)=>s.hidden=i!==j);$('journal').hidden=![3,4,6].includes(i);$('graph').hidden=i===3;$('actions').hidden=i===6;$('graphLink').hidden=i!==3;$('report').hidden=i!==6;draw();$('tabs').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
+function expand(){if(document.fullscreenElement)document.exitFullscreen();else if($('stage').requestFullscreen)$('stage').requestFullscreen().catch(()=>alert('Відкрий файл у звичайній вкладці браузера.'));else alert('Скористайся масштабуванням браузера.')}
+const line=(x,y,X,Y,c,w=1)=>`<path d="M${x} ${y}L${X} ${Y}" stroke="${c}" stroke-width="${w}"/>`,txt=(x,y,t,c='#dfefef',size=14)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="${c}" font-weight="600">${t}</text>`,rect=(x,y,w,h,c,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`
+function csv(){if(!rows.length)return alert('Журнал поки порожній.');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+data().map((r,i)=>[...r,i?'Симуляція':'Джерело'].join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='grade-9-lab-02.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+let tab=3,mode=1,rows=[],selected=0,phase=0,t=0,frame=0,last=0,speed=30
+const fixed=(v,n=2)=>v.toFixed(n).replace('.',','),letters='АБВ',mint='#78edd1',blue='#8ad6ff',gold='#ffbc79'
+function pause(){cancelAnimationFrame(frame);frame=0}
+$('tabs').innerHTML=titles.map((s,i)=>'<button onclick="go('+i+')">0'+(i+1)+'　'+s+'</button>').join('')
+;[...$('modes').children].forEach((b,i)=>b.onclick=()=>{if(mode!==i){mode=i;reset()}go(3)})
+function circle(x,y,r,fill,stroke,w=3){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+w+'"/>'}
+function wire(path,flow){return '<path d="'+path+'" fill="none" stroke="'+(flow? '#338c87':'#83a6b6')+'" stroke-width="5" stroke-linejoin="round"/>'+(flow?'<path class="wire" d="'+path+'" stroke="'+mint+'" fill="none" stroke-width="4" stroke-dasharray="10 22"/>':'')}
+function message(s,ok=false){$('error').style.color=ok?'#087063':'#a23e23';$('error').textContent=s}
+const round=(x,n=2)=>Math.round(x*10**n+1e-8)/10**n
+const K=.329
+function model(I,d,step){
+let q=I*d,dm=round(Math.round(K*q/step+1e-9)*step,1),k=dm/q
+return {I,d,step,q,dm,k,m1:12.5,m2:12.5+dm/1000,digits:3-Math.log10(step)}}
+function read(){return model(+$('amps').value,+$('duration').value,mode===2?+$('step').value:1)}
+function scene(r){
+let s='<defs><linearGradient id="cu"><stop stop-color="#a85532"/><stop offset=".45" stop-color="#ffd2a4"/><stop offset="1" stop-color="#b96339"/></linearGradient><linearGradient id="liq" x2="0%" y2="100%"><stop stop-color="#248bb9"/><stop offset="1" stop-color="#155078"/></linearGradient></defs>'
+let wet=phase===2||phase===3,w=26*r.I*t/1800,b=phase===1||phase===4
+s+=rect(20,166,410,290,'#a5c7d7',24)+rect(30,155,390,290,'#183e52',14)+rect(30,217,390,228,'url(#liq)',12)+line(30,217,420,217,blue,3)
+s+=wire('M200 54H88V159',frame)+wire('M362 159V54H245',frame)+line(200,25,200,83,'white',6)+line(245,39,245,69,'white',8)+txt(177,38,'+',gold,22)+txt(269,38,'−',blue,22)
+s+=rect(31,94,114,36,'#173948',9)+rect(299,94,126,36,'#173948',9)+txt(88,119,'Анод (+)',gold,18)+txt(362,119,'Катод (−)',blue,18)
+s+=rect(62,142,52,75,'url(#cu)')+rect(62+w/2,216,52-w,188,'url(#cu)')
+if(wet)s+=rect(336,142,52,262,'url(#cu)')+rect(336-w/2,217,w/2,187,'#fc9a60')+rect(388,217,w/2,187,'#fc9a60')
+else s+=rect(338,138,48,26,'#9cb7bf',6)
+for(let i=0;i<4;i++){
+let positive=i%2===0,v=(t*r.I/40+i*.27)%1,x=153+144*(positive?v:1-v),y=246+46*i
+s+=rect(x-30,y-17,60,34,positive?'#ffe1ba':'#afe8ff',17)+txt(x,y+5,positive?'Cu²⁺':'SO₄²⁻','#14354a',15)}
+s+=txt(222,433,'Розчин CuSO₄','#cfedfa',16)+txt(226,479,'Cu²⁺ → катод     ·     SO₄²⁻ → анод',blue,16)
+s+=rect(458,22,222,120,'#21495c',15)+txt(569,52,'Амперметр',gold,17)+txt(569,91,fixed(frame?r.I:0,1)+' А',gold,32)+txt(569,122,'Задано '+fixed(r.I,1)+' А','#dbeaf1',16)
+s+=rect(458,157,222,74,'#21495c',15)+txt(569,182,'Час електролізу',blue,16)+txt(569,215,fmt(t)+' с',blue,24)
+if(phase===0){s+=rect(210,111,33,91,'url(#cu)')+txt(227,97,'Сухий катод',blue,15)}if(b){s+=rect(541,247,56,88,'url(#cu)',5)+rect(536,315,66,22,'url(#cu)',3);if(phase===4)s+=rect(535,312,68,5,'#ffc286')}
+else s+=txt(569,295,phase===0?'Ваги готові':'Катод у ванні','#d5e9ef',17)
+s+=rect(479,337,180,14,'#d8e8e9',6)+rect(460,353,218,100,'#71909d',12)+rect(472,365,194,49,'#0c303b',8)+txt(569,398,fixed(b?(phase===1?r.m1:r.m2):0,r.digits)+' г',mint,25)+txt(569,440,'Крок '+fmt(r.step)+' мг','#ffffff',16)
+return s}
+function paint(){
+let r=read(),done=phase===4
+$('state').textContent=['Підготовка','Початкова маса',frame?'Електроліз':'Пауза','Струм вимкнено','Кінцева маса'][phase]
+$('rig').innerHTML=scene(r);$('clock').textContent=fmt(t)+' / '+r.d+' с';$('bar').max=r.d;$('bar').value=t
+$('run').textContent=['Зважити катод','Запустити електроліз',frame?'Пауза':'Продовжити','Зважити повторно','Повторити'][phase]
+$('finish').hidden=phase!==2;$('speed').textContent='Швидкість ×'+speed
+let items=[['До досліду',phase?fixed(r.m1,r.digits)+' г':'—'],['Після досліду',done?fixed(r.m2,r.digits)+' г':'—']]
+if(mode&&done)items.push(['Заряд',r.q+' Кл'],['Осад',fmt(r.dm)+' мг'],['k, мг/Кл',fixed(round(r.k,3),3)],['Крок ваг',fmt(r.step)+' мг'])
+$('measure').innerHTML=items.map(([k,v])=>'<div>'+k+'<b>'+v+'</b></div>').join('')
+$('hint').textContent=['Зваж катод до занурення. Зміна умов розпочинає нову спробу.','Початкову масу зафіксовано. Запусти електроліз.','Простеж за рухом йонів Cu²⁺ до катода.','Вийми та зваж сухий катод кнопкою «Зважити повторно».','Збережи результат перед зміною умов.'][phase]}
+function faster(){speed=speed===30?60:speed===60?10:30;paint()}
+function finish(){if(phase!==2)return;pause();t=read().d;phase=3;paint()}
+function tick(now){t+=Math.min(.1,(now-last)/1000)*speed;last=now;if(t>=read().d)return finish();frame=requestAnimationFrame(tick);paint()}
+function play(){
+message('')
+if(frame){pause();paint();return}
+if(phase===4)return reset()
+if(phase===0||phase===3){phase++;paint();return}
+phase=2
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return finish()
+last=performance.now();frame=requestAnimationFrame(tick);paint()}
+function preset(I,d){$('amps').value=I;$('duration').value=d;reset()}
+function reset(){pause();phase=t=0;for(let id of ['charge','gain','coeff'])$(id).value='';message('');draw()}
+function draw(){
+let r=read();select('modes',mode);select('sets',[[1,300],[.5,600],[2,300]].findIndex(([i,d])=>r.I===i&&r.d===d))
+$('manual').hidden=mode!==0;$('research').hidden=mode!==2;$('iv').textContent=fmt(r.I)+' А';$('dv').textContent=r.d+' с'
+paint();update()}
+function record(){
+if(phase!==4)return message('Заверши електроліз та зваж катод повторно.')
+let r=read()
+if(!mode)for(let [id,v,msg] of [['charge',r.q,'Помнож силу струму в амперах на час у секундах.'],['gain',r.dm,'Відніми початкову масу від кінцевої та переведи грами в міліграми.'],['coeff',r.k,'Поділи масу осаду в мг на заряд у Кл. Округли до тисячних.']]){
+let a=$(id).value.trim().replace(',','.'),x=Number(a)
+if(!a||!Number.isFinite(x)||Math.min(Math.abs(x-round(v,3)),Math.abs(x-v))>1e-7)return message(msg)}
+if(rows.some(q=>q.I===r.I&&q.d===r.d&&q.step===r.step))return message('Ці умови вже записано. Зміни силу струму, час або крок ваг.')
+rows.push(r);selected=rows.length-1;update();message('Дослід № '+rows.length+' записано.',true)}
+function data(){return [['№','I, А','t, с','Крок, мг','m₁, г','m₂, г','q, Кл','Δm, мг','k, мг/Кл'],...rows.map((r,i)=>[i+1,fmt(r.I),r.d,fmt(r.step),fixed(r.m1,r.digits),fixed(r.m2,r.digits),r.q,fmt(r.dm),fixed(round(r.k,3),3)])]}
+function plot(r){
+let max=Math.max(...rows.map(q=>q.q)),top=Math.ceil(Math.max(max*K,...rows.map(q=>q.dm))/4)*4,X=q=>64+538*q/max,Y=m=>211-172*m/top,c='#294958'
+let s=txt(39,18,'Δm, мг',c)+txt(625,247,'q, Кл',c)
+for(let j=0;j<=4;j++){let x=X(j*max/4),y=Y(j*top/4);s+=line(64,y,602,y,'#d3e1e9')+txt(40,y+5,j*top/4,c)+line(x,39,x,211,'#d3e1e9')+txt(x,230,fmt(j*max/4),c)}
+s+=line(64,211,602,Y(max*K),'#087d78',3)
+for(let q of rows)s+=circle(X(q.q),Y(q.dm),5,'#c65d21','white',1)
+return s+circle(X(r.q),Y(r.dm),10,'none','#112e40',2)}
+function compare(r){
+let a=rows.find(q=>q.q===r.q&&q.I!==r.I&&q.step===r.step),b=rows.find(q=>q.q===r.q&&q.step!==r.step)
+return (a?'Досліди № '+(rows.indexOf(a)+1)+' і № '+(selected+1)+' дали по '+fmt(r.dm)+' мг міді за однакового заряду '+r.q+' Кл. ':'Для порівняння запиши пари 1 А · 300 с та 0,5 А · 600 с з однаковим кроком ваг. ')+(b?'За кроку '+fmt(b.step)+' мг для того самого заряду отримано k ≈ '+fixed(round(b.k,3),3)+' мг/Кл.':'')}
+function plotReport(){
+selected=Math.max(0,$('plotPick').selectedIndex);let r=rows[selected]
+$('report').textContent=['9 клас · № 2 · Електрохімічний еквівалент міді','Віртуальний дослід · '+$('student').value,'Гіпотеза — '+$('hyp').value,'Висновок — '+$('result').value,'Аналіз — '+$('answer').value].join('\n')
+$('chart').hidden=!r;$('chart').innerHTML=r?plot(r):''
+$('key').textContent=r?'№ '+(selected+1)+' · '+fmt(r.dm)+' мг / '+r.q+' Кл ≈ '+fixed(round(r.k,3),3)+' мг/Кл. Лінія — модель для k = 0,329 мг/Кл. Точки — відліки ваг, кільце — вибраний дослід.':''
+$('comparison').textContent=r?compare(r):'Зваж катод до і після електролізу та запиши першу спробу.'
+$('insight').textContent=r?'Відхилення від моделі через округлення показів ваг — '+fixed(Math.abs(r.k/K-1)*100)+' %. '+compare(r):''}
+function update(){
+$('counter').textContent='Дослідів · '+rows.length
+$('table').innerHTML=rows.length?'<table>'+data().map((r,i)=>'<tr>'+r.map(v=>i?'<td>'+v+'</td>':'<th>'+v+'</th>').join('')+(i&&tab!==6?'<td><button aria-label="Видалити рядок" onclick="rows.splice('+(i-1)+',1);update()">×</button></td>':'')+'</tr>').join('')+'</table>':'<p>Зніми покази приладів і запиши перший дослід.</p>'
+$('plotPick').innerHTML=rows.map((r,i)=>'<option>№ '+(i+1)+' · '+fmt(r.I)+' А · '+r.d+' с · крок '+fmt(r.step)+' мг</option>').join('')
+$('plotPick').selectedIndex=Math.max(0,Math.min(selected,rows.length-1));plotReport()}
+$('student').oninput=plotReport;window.onbeforeprint=plotReport;reset();go(3)
+</script></html>

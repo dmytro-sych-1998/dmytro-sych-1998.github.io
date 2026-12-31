@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>№ 4 · Електромагніт · Дмитро Сич</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f7;color:#163443;font:15px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dae4e7}main,header>div{width:min(1170px,94%);margin:auto}header>div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:15px 0}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:750;line-height:1.25;letter-spacing:-.5px}.brand i{font:34px/44px Arial;background:#087f79;color:white;border-radius:13px;width:44px;text-align:center}small{font-size:12px;color:#627d89;display:block;font-weight:500;letter-spacing:0}a{color:#087770;text-decoration:none;font-weight:650}button,input,textarea,select,.btn{color:inherit;font:inherit;border:1px solid #d8e3e7;background:white;padding:10px 14px;border-radius:10px;min-width:0}button,.btn{cursor:pointer;font-weight:650;font-size:14px}button:hover,a.btn:hover{border-color:#099789;box-shadow:0 2px 9px #124c4815}button:disabled{opacity:.48;cursor:default}.on,.btn{background:#087e77;color:white;border-color:#087e77}h1,h2,h3{line-height:1.2;letter-spacing:-.6px;margin:10px 0}h1{font-size:clamp(24px,3vw,34px)}h2{font-size:21px}h3{font-size:18px}p{margin:8px 0 15px;color:#516e7d}.cap{font-size:12px;color:#087d74;letter-spacing:1.3px;font-weight:750;text-transform:uppercase}.box{border:1px solid #dbe6ea;border-radius:17px;background:white;padding:22px}.night{background:#102e3e;color:white;overflow:hidden;border-radius:18px;position:relative}.night:before{content:"";position:absolute;inset:0;background:linear-gradient(#89dfeb0b 1px,transparent 1px),linear-gradient(90deg,#89dfeb0b 1px,transparent 1px),radial-gradient(ellipse at 70% 50%,#265166,transparent 64%);background-size:25px 25px,25px 25px,auto;pointer-events:none}.night>*{position:relative}.night .cap{color:#72dac5}.night p{color:#c2d6de}footer{margin:30px 0;color:#66808c;font-size:13px}svg{display:block;width:100%}input[type=checkbox],input[type=range]{accent-color:#087e77}textarea{width:100%;min-height:95px}label{display:block;margin:12px 0}button:focus-visible,a:focus-visible{outline:3px solid #eea351} @media(max-width:620px){.brand{font-size:15px}.box{padding:15px}header a{font-size:12px}header>div{gap:6px}.brand i{width:36px;font:26px/36px Arial}body{font-size:14px}}
+</style><header><div><div class="brand"><i>⚛</i><div>Фізична лабораторія<small>Дмитро Сич</small></div></div><a href="../index.html#grade-9">← Каталог робіт</a></div></header><main>
+<style>
+#tabs,#modes,.seg{display:flex;gap:5px;overflow:auto}#tabs{border-bottom:1px solid #d4e0e4;margin:8px 0 18px}#tabs button{border:none;border-bottom:3px solid transparent;background:none;white-space:nowrap;color:#5a7484;border-radius:0}#tabs .on{color:#087f79;border-color:#087f79}#modes{background:#e4edef;border-radius:12px;padding:4px}#modes button{background:none;border:0;padding:8px 12px;font-size:13px}#modes .on{background:white;color:#087f79}.grid{display:grid;grid-template-columns:1.8fr minmax(310px,1fr);gap:17px;align-items:start}.seg button{flex:1;padding:10px 4px}.night{padding:16px}.night button{background:#214554;color:#deedf1;border:1px solid #446775;font-size:12px;padding:7px 11px}.night small{color:#bdd6de}.night svg{max-height:510px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metrics div{padding:11px;background:#f1f6f8;border-radius:10px;font-size:19px;font-weight:bold}.metrics div:last-child,.hint{background:#e4f6f2;color:#08766e}.hint{padding:13px;border-radius:10px;margin-top:12px;font-size:14px}.wide{width:100%}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:left}td,th{padding:11px;border-bottom:1px solid #dfebed}th{font-size:12px;background:#f1f6f8}td button{padding:4px 9px}#journal{margin:18px 0}#chart{max-height:355px}#error{color:#9d431c;font-size:13px}#stage:fullscreen{display:flex;flex-direction:column;justify-content:center}#stage:fullscreen svg{max-height:80vh}#report{white-space:pre-wrap}#journal h3{margin-top:20px} [hidden]{display:none!important}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:10px}.night svg{max-height:440px}#tabs button{padding:9px}#tabs{gap:0}#modes button{font-size:12px}.night .row{gap:6px}}
+@media print{header,#heading,#tabs,#work,#actions,#counter,footer,button,.no{display:none!important}#journal,#report,#graph{display:block!important;border:0;padding:0}main{width:100%}td,th{padding:5px;font-size:11px}.scroll{overflow:visible}#chart{max-height:210px}body{font-size:12px}tr,#graph{break-inside:avoid}}
+</style>
+<div id="heading" style="margin-top:22px"><div class="row"><div class="cap">9 клас · Лабораторна робота № 4</div><div id="modes"><button>Учень</button><button>Демонстрація</button><button>Дослідник</button></div></div><h1>Дослідження властивостей електромагніта</h1><p>Що змінює силу дії електромагніта, а що визначає його полюси?</p></div>
+<nav id="tabs"></nav>
+<style>
+.grid{grid-template-columns:minmax(0,1.85fr) minmax(310px,1fr)}.grid>*{min-width:0}.night .row{gap:6px}.night #flip{background:#7de3ca;color:#103b42;font-size:14px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:65vh}.night small{color:#cbe3e7}.night b{color:#86e5ce;font-size:14px}#tabs button{white-space:nowrap}.fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fields label{margin:0;font-size:13px}.fields input{width:100%;padding:8px;margin-top:4px}.fields label:last-child{grid-column:1/-1}#error{margin-top:8px;color:#954510}.good{color:#087e77!important}.grid h2{margin-top:0}.seg svg{width:54px;margin:0 auto 3px}#faces button{padding:6px 2px}summary{cursor:pointer}#report{overflow-wrap:anywhere}#stage figure{margin:0}#stage figcaption{color:#c0d6dc;font-size:12px;padding:10px 0;border-top:1px solid #315260}#table{font-variant-numeric:tabular-nums}#compare{gap:12px;display:flex;flex-wrap:wrap;margin:12px 0}#compare div{flex:1;min-width:125px;padding:12px;background:#e9f6f4;border-radius:10px}#compare small{margin-bottom:4px}#material{max-width:100%}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:12px}.night svg{max-height:430px}}@media print{#graph{break-inside:avoid}#chart{max-height:230px}#report{white-space:pre-wrap}#journal h2{font-size:16px}td,th{padding:4px}#graphLink{display:none}}
+</style><style>
+#stage{align-self:start}#stage #run{background:#7ce5cd;color:#123c44;font-size:15px}#stage figcaption{color:#c1d8df;font-size:12px;margin-top:12px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:64vh}#stage input{width:100%;padding:0;accent-color:#7ce5cd}#stage b{font-size:14px}#stage .row{gap:6px}#rig{max-height:590px}#panel h2{margin-top:0}#panel label{font-size:14px;margin:8px 0 5px}#panel select,#panel input[type=range]{width:100%;padding:6px}#panel input[type=range]{padding:0}.bath{padding:10px 13px 7px;margin:9px 0;border-radius:12px;background:#e6f5fc;color:#18597d}.hot{background:#fff1e5;color:#974818}.bath input[type=range]{accent-color:#2282ac}.hot input[type=range]{accent-color:#c36027}.bath output{font-weight:700}.bath .row{gap:4px}.metrics{margin:10px 0}.metrics div{font-size:17px}#manual label{display:block}#manual input{padding:7px;width:100%}#manual{margin-bottom:10px}#comparison,.eq{background:#e9f6f3;border-radius:12px;padding:14px;color:#145e5a;margin:15px 0}.eq{font-size:18px;font-weight:650}li{margin-bottom:9px}#error{font-size:13px}#key{font-size:13px;font-weight:600}#chart{max-height:300px}summary{cursor:pointer}#plotPick{max-width:100%}#table{font-size:13px}td,th{padding:8px}.no{display:block}
+@media(max-width:470px){#stage .row button{font-size:12px;padding:8px}#stage #run{font-size:13px}#stage{padding:9px}.night svg{min-height:0}}@media print{#table td,#table th{font-size:9px;padding:4px}#table table{white-space:normal}.no{display:none!important}}
+</style>
+<style>
+#panel .seg button{padding:9px}#panel label{display:block}#panel .row{display:flex}#metrics b{display:block;font-size:21px;margin-top:4px}#metrics{grid-template-columns:1fr 1fr}.reference{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:8px 0}.reference span{display:flex;justify-content:space-between;background:#eef5f6;border-radius:8px;padding:7px 9px;font-size:13px}#panel input[type=text]{width:100%;padding:9px}#panel .choice{border-top:1px solid #dce8ea;margin-top:10px}#stage .row button{font-size:13px;padding:9px}#stage #run{font-size:14px}#stage .row{gap:6px}#stage:fullscreen{overflow:auto}#response{margin:8px 0}#panel .bath{padding:8px 12px}.reference b{color:#0c776f}#stage figcaption{line-height:1.5}#key{line-height:1.6}#identified{font-size:13px;margin:5px 0;color:#497080}#panel h2{font-size:18px}.titlebar{display:flex;align-items:center;justify-content:space-between;gap:5px}#showRef{font-size:12px;padding:6px 9px}
+</style>
+<style>#stage .row{flex-wrap:wrap}#panel select{width:100%;padding:9px}#panel .metrics div{font-size:14px}#rig [role=button]{cursor:pointer}#rig [role=button]:focus{outline:3px solid orange}.wire{animation:flow 1.3s linear infinite}@keyframes flow{to{stroke-dashoffset:-32}}@media(prefers-reduced-motion:reduce){.wire{animation:none}}#stage #run{padding:12px 18px}#panel .seg button{flex:1}#stage #rig{max-height:570px}#panel #hint{line-height:1.45}</style>
+<style>#stage .seg{margin:10px 0}#stage .seg button{color:#dbf0fa;font-size:15px;padding:10px}#panel .seg button{font-size:14px}#panel .wide{margin-top:10px}#stage #rig{max-height:490px}#stage small{color:#cde5ed}#panel small{display:block;line-height:1.5;color:#486977}#panel #measure b{display:block;font-size:20px;margin-top:5px}#panel h3{margin:14px 0 6px}#panel select{font-size:14px}#stage .bath{background:#214758;color:#c3e4ee}#stage .bath input{accent-color:#ffd285}#stage output{color:#ffd285}#stage .seg button.on{background:#80ebcd;color:#173947}</style>
+<style>
+#stage #rig{max-height:550px}.ion{animation:quiver .38s ease-in-out infinite alternate}.electron{animation:drift var(--period) linear infinite}@keyframes quiver{from{transform:translate(var(--dx),var(--dy))}to{transform:translate(calc(-1 * var(--dx)),calc(-1 * var(--dy)))}}@keyframes drift{to{transform:translateX(-600px)}}#rig.still *{animation-play-state:paused}#panel .bath{margin-top:14px}#panel .seg button{padding:10px 5px}#stage .seg button{font-size:14px;padding:10px 3px}#stage figcaption{font-size:13px}#measure div{padding:9px}#stage .bath input{width:100%}
+@media(prefers-reduced-motion:reduce){.ion,.electron{animation:none}}
+</style>
+<style>
+#stage .row{flex-wrap:wrap}#stage #rig{max-height:540px}#stage .row button{padding:10px}#panel #measure b{font-size:17px}#panel .seg button{padding:10px 5px;font-size:13px}#manual label{display:block;margin:9px 0}#panel .wide{margin:10px 0}#panel .bath{margin:6px 0;padding:8px 12px}#panel .bath label{margin:4px 0}#panel .bath input{width:100%}#panel select{width:100%}#stage label{cursor:pointer;color:#c9e7f1;font-size:14px}#stage input[type=checkbox]{width:auto;accent-color:#7be2ce}#chart{max-height:320px}#stage figcaption{font-size:13px}
+</style>
+<div id="work">
+<section class="box" hidden><h2>Вдвічі більше витків чи вдвічі більший струм?</h2><p>Досліди, як змінюється магнітне поле котушки, коли ти змінюєш кількість витків, силу струму або осердя. Порівняй два способи підсилити поле та визнач, як поміняти місцями полюси.</p><label>Моя гіпотеза<textarea id="hyp" placeholder="Порівняй котушки на 200 витків за 1 А та на 100 витків за 2 А. Що покаже датчик за однакових довжини й осердя?"></textarea></label><button class="btn" onclick="go(3)">Перевірити гіпотезу →</button></section>
+<section class="box" hidden><h2>Як працює котушка?</h2><p>Навколо кожного витка зі струмом існує магнітне поле. Усередині котушки внески витків додаються. Магнітну індукцію B вимірюють у теслах. Наш датчик показує її модуль у мілітеслах, 1 мТл = 0,001 Тл.</p>
+<h3>Правило правої руки</h3><p>Обхопи котушку правою рукою так, щоб зігнуті пальці вказували напрям струму у витках. Відставлений великий палець покаже на північний полюс N. Назовні лінії поля виходять із N і входять у S. Усередині котушки напрям протилежний.</p>
+<p>М’яке залізо намагнічується та підсилює поле. Сталева кулька притягується до обох полюсів. Напрям поля можна визначити за компасом. Його червоний кінець спрямований уздовж місцевого поля.</p>
+<details><summary>Додатково · математична модель</summary><div class="eq">B ≈ μ₀ · k · N · I / ℓ</div><p>N у формулі — кількість витків, I — модуль сили струму в амперах, ℓ — довжина котушки в метрах. Беремо μ₀ ≈ 4π · 10⁻⁷ Тл·м/А. Для котушки без осердя k = 1. Для м’якого заліза задаємо умовне п’ятикратне підсилення k = 5. Це параметр навчальної установки. Він залежить від геометрії та матеріалу реального осердя.</p><p>У моделі довгої котушки за сталої довжини та однакового осердя рівні добутки N · I дають однаковий модуль B у центрі.</p></details><button onclick="go(3)">До установки →</button></section>
+<section class="box" hidden><h2>Хід роботи</h2><p>Обладнання — регульоване джерело струму, котушки, залізне осердя, компас, датчик магнітної індукції та сталева кулька на нитці.</p>
+<ol><li>У режимі «Учень» обери котушку на 100 витків без осердя, задай 1 А та замкни ключ. Визнач правий полюс за компасом і правилом правої руки. Запиши показ датчика.</li><li>За тієї самої сили струму вибери 200 витків. Після заміни котушки замкни ключ знову. Порівняй покази.</li><li>Поверни 100 витків і задай 2 А. Зістав із попереднім дослідом. Чи підтвердилася гіпотеза?</li><li>Додай осердя з м’якого заліза. Збережи результат. Зміни напрям струму кнопкою під схемою. Порівняй полюси, показ датчика та положення кульки.</li><li>У «Досліднику» зміни довжину котушки за незмінних N та I. Перевір, чи збережеться попередня залежність.</li></ol>
+<details><summary>Межі симуляції</summary><p>Джерело підтримує заданий струм. Порівнюємо усталені стани. Нехтуємо нагріванням, насиченням, залишковою намагніченістю й полем Землі. Після вимкнення струму компас показано без визначеного напряму. Число ліній, витків на малюнку та відхилення кульки умовні. Кулька ілюструє притягання, а кількісні висновки робимо за показом датчика в центрі. Крок датчика становить 0,01 мТл.</p></details><button onclick="go(3)">До установки →</button></section>
+<section class="grid"><div class="night" id="stage"><div class="row"><b id="state"></b><button id="run" onclick="toggleKey()">Замкнути ключ</button><button onclick="expand()" aria-label="На весь екран">⛶</button></div>
+<svg id="rig" viewBox="0 0 700 505" role="img" aria-label="Котушка зі струмом, компас ліворуч, підвішена сталева кулька праворуч і датчик поля"></svg>
+<div class="row"><button onclick="flip()">⇄ Змінити напрям струму</button><label><input id="lines" type="checkbox" checked onchange="paint()"> Лінії поля</label></div>
+<figcaption>Помаранчеві стрілки вказують напрям струму на передньому боці котушки. Бірюзові стрілки показують напрям поля зовні. Червоний кінець стрілки компаса — північний.</figcaption></div>
+<aside class="box" id="panel"><div class="titlebar"><h2>Котушка</h2><button id="showRef" onclick="go(1)">Теорія</button></div>
+<div class="bath"><label class="row" for="turns">Кількість витків <output id="nv"></output></label><input type="range" id="turns" min="100" max="600" step="50" value="100" oninput="replaceCoil()"></div>
+<div class="bath hot"><label class="row" for="current">Сила струму <output id="iv"></output></label><input type="range" id="current" min="0.5" max="3" step="0.5" value="1" oninput="change()"></div>
+<label>Осердя</label><div class="seg" id="cores"><button onclick="core(0)">Без осердя</button><button onclick="core(1)">М’яке залізо</button></div>
+<div class="bath" id="research" hidden><label class="row" for="lengthCm">Довжина <output id="lv"></output></label><input type="range" id="lengthCm" min="15" max="35" step="5" value="20" oninput="change()"></div>
+<div class="metrics" id="measure"></div>
+<div id="manual" hidden><label>Показ датчика B, мТл<input id="reading" type="text" inputmode="decimal"></label><label>Правий полюс котушки<select id="pole"><option value="">Визнач за компасом</option><option value="N">Північний N</option><option value="S">Південний S</option></select></label></div>
+<button class="btn wide" onclick="record()">Перевірити й записати</button><div id="error" role="status"></div><div id="hint" class="hint"></div><button onclick="go(4)">До графіка →</button> <button onclick="reset()">↺ Спочатку</button></aside></section>
+<section class="box" hidden><h2>Порівняння дослідів</h2><div id="comparison"></div><p>Вибери запис над графіком. Щоб дослідити одну змінну, залиш усі інші параметри сталими. За однакових значень N · I та B точки збігаються.</p><button onclick="go(3)">← До установки</button></section>
+<section class="box" hidden><h2>Висновки</h2><label>Як змінювалося поле зі зміною кількості витків і струму? Порівняй два досліди за однакового добутку N · I.<textarea id="result"></textarea></label><label>Що змінилося після додавання осердя та після зміни напряму струму? Чому за кулькою не можна визначити полюс?<textarea id="answer"></textarea></label><button class="btn" onclick="go(6)">Сформувати звіт →</button></section>
+<section class="box" hidden><div class="row"><input id="student" placeholder="Ім’я та клас (за бажанням)"><button class="btn" onclick="print()">Друк / PDF</button></div></section></div>
+<section id="report" class="box" hidden></section>
+<section id="journal" class="box"><div class="row"><h2>Журнал вимірювань</h2><small id="counter"></small><button id="graphLink" onclick="go(4)">До графіка →</button></div><div id="table" class="scroll"></div>
+<div id="graph" hidden><h3>Магнітна індукція та добуток N · I</h3><div class="no"><label>Вибраний дослід <select id="plotPick" onchange="plotReport()"></select></label></div><svg id="chart" viewBox="0 0 660 270"></svg><div id="key"></div><p id="insight"></p></div><div id="actions" class="row" style="margin-top:16px"><button onclick="csv()">Зберегти CSV</button><button onclick="if(confirm('Очистити всі вимірювання?')){rows=[];draw()}">Очистити журнал</button><button class="btn" onclick="go(5)">Висновки →</button></div></section>
+<footer>Фізична лабораторія · Дмитро Сич · Версія 0.20 · Дані залишаються у вкладці до перезавантаження.</footer></main>
+<script>
+const $=s=>document.getElementById(s),titles=['Завдання','Теорія','Обладнання','Експеримент','Результати','Висновки','Звіт'],fmt=v=>String(Math.round(v*10)/10).replace('.',',')
+function select(id,i){[...$(id).children].forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)})}
+function go(i){pause();tab=i;select('tabs',i);[...$('work').children].forEach((s,j)=>s.hidden=i!==j);$('journal').hidden=![3,4,6].includes(i);$('graph').hidden=i===3;$('actions').hidden=i===6;$('graphLink').hidden=i!==3;$('report').hidden=i!==6;draw();$('tabs').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
+function expand(){if(document.fullscreenElement)document.exitFullscreen();else if($('stage').requestFullscreen)$('stage').requestFullscreen().catch(()=>alert('Відкрий файл у звичайній вкладці браузера.'));else alert('Скористайся масштабуванням браузера.')}
+const line=(x,y,X,Y,c,w=1)=>`<path d="M${x} ${y}L${X} ${Y}" stroke="${c}" stroke-width="${w}"/>`,txt=(x,y,t,c='#dfefef',size=14)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="${c}" font-weight="600">${t}</text>`,rect=(x,y,w,h,c,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`
+function csv(){if(!rows.length)return alert('Журнал поки порожній.');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+data().map((r,i)=>[...r,i?'Симуляція':'Джерело'].join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='grade-9-lab-04.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+let tab=3,mode=1,rows=[],selected=0,reverse=false,on=false
+const fixed=(v,n=2)=>v.toFixed(n).replace('.',','),letters='АБВ',mint='#78edd1',blue='#8ad6ff',gold='#ffbc79'
+function pause(){}
+$('tabs').innerHTML=titles.map((s,i)=>'<button onclick="go('+i+')">0'+(i+1)+'　'+s+'</button>').join('')
+;[...$('modes').children].forEach((b,i)=>b.onclick=()=>{if(mode!==i){mode=i;reset()}go(3)})
+function circle(x,y,r,fill,stroke,w=3){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+w+'"/>'}
+function wire(path,flow){return '<path d="'+path+'" fill="none" stroke="'+(flow? '#338c87':'#83a6b6')+'" stroke-width="5" stroke-linejoin="round"/>'+(flow?'<path class="wire" d="'+path+'" stroke="'+mint+'" fill="none" stroke-width="4" stroke-dasharray="10 22"/>':'')}
+function message(s,ok=false){$('error').style.color=ok?'#087063':'#a23e23';$('error').textContent=s}
+const round=(x,n=2)=>Math.round(x*10**n+1e-8)/10**n
+let iron=0
+function model(N,I,L,c,rev){
+let x=N*I,B=4*Math.PI*1e-4*x*(c?5:1)/(L/100)
+return {N,I,L,c,rev,x,B,b:round(B),pole:rev?'S':'N',name:c?'Залізо':'Без осердя'}}
+function read(){return model(+$('turns').value,+$('current').value,mode===2?+$('lengthCm').value:20,iron,reverse)}
+function arrow(x,y,d,c){return '<path transform="translate('+x+' '+y+') rotate('+d+')" d="M-10 -7L10 0L-10 7Z" fill="'+c+'"/>'}
+function scene(r){
+let s='<defs><linearGradient id="coil" x2="0%" y2="100%"><stop stop-color="#a64c22"/><stop offset=".26" stop-color="#ffd8a4"/><stop offset=".55" stop-color="#d97a38"/><stop offset=".85" stop-color="#ffbd76"/><stop offset="1" stop-color="#91441d"/></linearGradient><linearGradient id="steel" x2="0%" y2="100%"><stop stop-color="#6e8896"/><stop offset=".4" stop-color="#d5e3eb"/><stop offset="1" stop-color="#567184"/></linearGradient></defs>'
+let w=262+4*(r.L-15),l=350-w/2,h=350+w/2,Y=243,n=4+r.N/50,p=(w-16)/n,ang=on?.42*r.B/(r.B+3):0
+s+=txt(350,25,r.N+' витків · '+r.L+' см · '+r.name,blue,18)
+if(on&&$('lines').checked){
+let count=2+Math.min(4,Math.floor(Math.sqrt(r.B)))
+for(let i=0;i<count;i++){
+let d=80+98*i/(count-1),b=66+42*i/(count-1)
+for(let sign of [-1,1]){
+let y=Y+sign*d
+s+='<path d="M'+h+' '+Y+' C'+(h+b)+' '+Y+' '+(h+b)+' '+y+' 350 '+y+' S'+(l-b)+' '+Y+' '+l+' '+Y+'" stroke="#62e2cd" stroke-width="2" opacity=".8" fill="none"/>'+arrow(350,y,r.rev?0:180,mint)
+}}}
+for(let j=0;j<n-1;j++){let x=l+8+p*j
+s+=line(x+p*.65,299,x+p,187,'#955230',Math.min(18,p*.59))}
+s+=rect(l-25,Y-32,w+50,64,r.c?'url(#steel)':'#294e64',9)
+if(!r.c)s+=rect(l-20,Y-26,w+40,52,'#102e3e',7)
+for(let j=0;j<n;j++){
+let x=l+8+p*j
+s+='<path d="M'+x+' 187 L'+(x+p*.65)+' 299" fill="none" stroke="url(#coil)" stroke-width="'+Math.min(20,p*.68)+'" stroke-linecap="round"/>'
+if(on&&(j===1||j===Math.floor(n/2)||j===n-2))s+=rect(x+p*.32-10,Y-22,20,44,'#592b1c',8)+arrow(x+p*.32,Y,r.rev?-90:90,'#ffc16c')
+}
+if(on&&mode!==0)for(let [x,a] of [[l-12,r.rev?'N':'S'],[h+12,r.pole]])s+=rect(x-15,Y-20,30,40,a==='N'?'#cd5549':'#287cc2',6)+txt(x,Y+7,a,'white',19)
+s+=circle(63,Y,47,'#183d51','#8db8c9',4)+circle(63,Y,39,'#e1edf0','#102c38',1)
+if(on)s+='<g transform="translate(63 243) rotate('+(r.rev?180:0)+')"><path d="M-34 0 L0 -9V9Z" fill="#2863a7"/><path d="M34 0L0 -9V9Z" fill="#d93331"/></g>'
+else s+=txt(63,249,'—','#254154',22)
+s+=circle(63,Y,4,'#15394c','#15394c',1)+txt(63,318,'Компас',blue,16)
+let x=644-158*Math.sin(ang),y=85+158*Math.cos(ang)
+s+=rect(613,75,62,10,'#9fb7c7')+line(644,85,x,y,'#d4e1e7',2)+circle(x,y,17,'url(#steel)','#cfe7f3',2)+txt(627,318,'Кулька',blue,16)
+s+=rect(29,440,642,60,'#21495a',12)+txt(137,463,'Сила струму',blue,15)+txt(137,489,fmt(on?r.I:0)+' А',gold,21)+txt(350,463,'Датчик у центрі',blue,15)+txt(350,489,fixed(on?r.b:0)+' мТл',mint,21)+txt(553,463,'Струм спереду',blue,15)+txt(553,489,!on?'—':r.rev?'↑ Вгору':'↓ Вниз',gold,20)
+return s}
+function toggleKey(){on=!on;change()}
+function flip(){reverse=!reverse;change()}
+function core(i){iron=i;change()}
+function replaceCoil(){on=false;change()}
+function reset(){iron=0;on=reverse=false;$('turns').value=100;$('current').value=1;$('lengthCm').value=20;$('lines').checked=true;change()}
+function change(){$('reading').value=$('pole').value='';message('');draw()}
+function paint(){$('rig').innerHTML=scene(read())}
+function draw(){
+let r=read()
+select('modes',mode);select('cores',iron)
+$('research').hidden=mode!==2;$('manual').hidden=mode!==0
+$('nv').textContent=r.N;$('iv').textContent=fmt(r.I)+' А';$('lv').textContent=r.L+' см'
+$('state').textContent=on?'Коло замкнене':'Коло розімкнене';$('run').textContent=on?'Розімкнути ключ':'Замкнути ключ'
+paint()
+$('measure').innerHTML='<div>Добуток N · I<b>'+(on?r.x:0)+' А</b></div><div>Індукція B<b>'+fixed(on?r.b:0)+' мТл</b></div>'
+$('hint').textContent=!on?'Замкни ключ. Заміна котушки розмикає коло.':mode===0?'Компас стоїть ліворуч. Його червоний кінець указує напрям поля в цій точці.':'Зміни лише один параметр і порівняй показ датчика. Запиши відліки до та після зміни.'
+update()}
+function record(){
+if(!on)return message('Спершу замкни ключ.')
+let r=read()
+if(!mode){
+let a=$('reading').value.trim().replace(',','.')
+if(!a||Number(a)!==r.b)return message('Перевір показ датчика в мілітеслах.')
+if($('pole').value!==r.pole)return message('Застосуй правило правої руки. Великий палець указує на полюс N.')}
+if(rows.some(q=>['N','I','L','c','rev'].every(k=>q[k]===r[k])))return message('Такий дослід уже є. Зміни один параметр.')
+rows.push(r);selected=rows.length-1;update();message('Дослід № '+rows.length+' записано.',true)}
+function data(){return [['№','Витки','I, А','N · I, А','ℓ, см','Осердя','Струм спереду','Правий полюс','B, мТл'],...rows.map((r,i)=>[i+1,r.N,fmt(r.I),r.x,r.L,r.name,r.rev?'Вгору':'Вниз',r.pole,fixed(r.b)])]}
+function plot(r){
+let g=rows.filter(q=>q.L===r.L).sort((a,b)=>a.x-b.x),max=Math.ceil(Math.max(...g.map(q=>q.x))/100)*100,top=Math.ceil(Math.max(...g.map(q=>q.b))*2)/2,X=x=>65+530*x/max,Y=b=>220-170*b/top,c='#294958',s=txt(36,20,'B, мТл',c,14)+txt(608,263,'N · I, А',c,14)
+for(let j=0;j<=4;j++){let x=X(j*max/4),y=Y(j*top/4);s+=line(65,y,595,y,'#cfe0e5')+txt(33,y+4,String(j*top/4).replace('.',','),c,13)+line(x,50,x,220,'#cfe0e5')+txt(x,240,j*max/4,c,14)}
+for(let i of [0,1]){
+let a=g.filter(q=>q.c===i),color=i?'#b4511e':'#136f9c'
+if(a.length>1)s+='<polyline points="'+a.map(q=>X(q.x)+','+Y(q.b)).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="2.5" '+(i?'stroke-dasharray="8 4"':'')+'/>'
+for(let q of a)s+=i?rect(X(q.x)-5,Y(q.b)-5,10,10,color,1):circle(X(q.x),Y(q.b),5,color,'white',1)}
+return s+circle(X(r.x),Y(r.b),10,'none','#123547',2)}
+function compare(r){
+let list=[]
+for(let q of rows){
+let diff=['N','I','c','L','rev'].filter(k=>r[k]!==q[k]),a=rows.indexOf(q)+1
+if(diff.length===1){let k=diff[0];list.push('№ '+a+' · '+({N:'Інша кількість витків',I:'Інший струм',L:'Інша довжина',c:'Інше осердя',rev:'Зворотний напрям'})[k]+' — '+fixed(q.b)+' мТл, праворуч '+q.pole+'.')}
+else if(q.x===r.x&&q.L===r.L&&q.c===r.c&&q.N!==r.N)list.unshift('№ '+a+' · Такий самий добуток N · I за інших N та I. Датчик показує '+fixed(q.b)+' мТл.')}
+return '№ '+(rows.indexOf(r)+1)+' · '+fixed(r.b)+' мТл, праворуч '+r.pole+'. '+(list.slice(0,4).join(' ')||'Запиши ще один дослід, змінивши один параметр.')}
+function plotReport(){
+selected=Math.max(0,$('plotPick').selectedIndex);let r=rows[selected]
+$('report').textContent=['9 клас · № 4 · Електромагніт','Віртуальний дослід · '+$('student').value,'Гіпотеза — '+$('hyp').value,'Висновок — '+$('result').value,'Аналіз — '+$('answer').value].join('\n')
+$('chart').hidden=!r;$('chart').innerHTML=r?plot(r):''
+$('key').textContent=r?'Довжина котушки — '+r.L+' см. Сині круги — без осердя, помаранчеві квадрати — залізо. Кільце позначає вибраний запис.':''
+$('comparison').textContent=r?compare(r):'Запиши перший дослід.'
+$('insight').textContent=r?compare(r):''}
+function update(){
+$('counter').textContent='Дослідів · '+rows.length
+$('table').innerHTML=rows.length?'<table>'+data().map((r,i)=>'<tr>'+r.map(v=>i?'<td>'+v+'</td>':'<th>'+v+'</th>').join('')+(i&&tab!==6?'<td><button aria-label="Видалити рядок" onclick="rows.splice('+(i-1)+',1);update()">×</button></td>':'')+'</tr>').join('')+'</table>':'<p>Зніми покази приладів і запиши перший дослід.</p>'
+$('plotPick').innerHTML=rows.map((r,i)=>'<option>№ '+(i+1)+' · '+r.N+' витків · '+fmt(r.I)+' А · '+r.name+' · '+r.L+' см · '+r.pole+'</option>').join('')
+$('plotPick').selectedIndex=Math.max(0,Math.min(selected,rows.length-1));plotReport()}
+$('student').oninput=plotReport;window.onbeforeprint=plotReport;reset();go(3)
+</script></html>

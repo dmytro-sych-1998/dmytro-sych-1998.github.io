@@ -1,0 +1,171 @@
+<!DOCTYPE html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>№ 8 · Збиральна лінза · Дмитро Сич</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f7;color:#163443;font:15px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dae4e7}main,header>div{width:min(1170px,94%);margin:auto}header>div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:15px 0}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:750;line-height:1.25;letter-spacing:-.5px}.brand i{font:34px/44px Arial;background:#087f79;color:white;border-radius:13px;width:44px;text-align:center}small{font-size:12px;color:#627d89;display:block;font-weight:500;letter-spacing:0}a{color:#087770;text-decoration:none;font-weight:650}button,input,textarea,select,.btn{color:inherit;font:inherit;border:1px solid #d8e3e7;background:white;padding:10px 14px;border-radius:10px;min-width:0}button,.btn{cursor:pointer;font-weight:650;font-size:14px}button:hover,a.btn:hover{border-color:#099789;box-shadow:0 2px 9px #124c4815}button:disabled{opacity:.48;cursor:default}.on,.btn{background:#087e77;color:white;border-color:#087e77}h1,h2,h3{line-height:1.2;letter-spacing:-.6px;margin:10px 0}h1{font-size:clamp(24px,3vw,34px)}h2{font-size:21px}h3{font-size:18px}p{margin:8px 0 15px;color:#516e7d}.cap{font-size:12px;color:#087d74;letter-spacing:1.3px;font-weight:750;text-transform:uppercase}.box{border:1px solid #dbe6ea;border-radius:17px;background:white;padding:22px}.night{background:#102e3e;color:white;overflow:hidden;border-radius:18px;position:relative}.night:before{content:"";position:absolute;inset:0;background:linear-gradient(#89dfeb0b 1px,transparent 1px),linear-gradient(90deg,#89dfeb0b 1px,transparent 1px),radial-gradient(ellipse at 70% 50%,#265166,transparent 64%);background-size:25px 25px,25px 25px,auto;pointer-events:none}.night>*{position:relative}.night .cap{color:#72dac5}.night p{color:#c2d6de}footer{margin:30px 0;color:#66808c;font-size:13px}svg{display:block;width:100%}input[type=checkbox],input[type=range]{accent-color:#087e77}textarea{width:100%;min-height:95px}label{display:block;margin:12px 0}button:focus-visible,a:focus-visible{outline:3px solid #eea351} @media(max-width:620px){.brand{font-size:15px}.box{padding:15px}header a{font-size:12px}header>div{gap:6px}.brand i{width:36px;font:26px/36px Arial}body{font-size:14px}}
+</style><header><div><div class="brand"><i>⚛</i><div>Фізична лабораторія<small>Дмитро Сич</small></div></div><a href="../index.html#grade-9">← Каталог робіт</a></div></header><main>
+<style>
+#tabs,#modes,.seg{display:flex;gap:5px;overflow:auto}#tabs{border-bottom:1px solid #d4e0e4;margin:8px 0 18px}#tabs button{border:none;border-bottom:3px solid transparent;background:none;white-space:nowrap;color:#5a7484;border-radius:0}#tabs .on{color:#087f79;border-color:#087f79}#modes{background:#e4edef;border-radius:12px;padding:4px}#modes button{background:none;border:0;padding:8px 12px;font-size:13px}#modes .on{background:white;color:#087f79}.grid{display:grid;grid-template-columns:1.8fr minmax(310px,1fr);gap:17px;align-items:start}.seg button{flex:1;padding:10px 4px}.night{padding:16px}.night button{background:#214554;color:#deedf1;border:1px solid #446775;font-size:12px;padding:7px 11px}.night small{color:#bdd6de}.night svg{max-height:510px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.metrics div{padding:11px;background:#f1f6f8;border-radius:10px;font-size:19px;font-weight:bold}.metrics div:last-child,.hint{background:#e4f6f2;color:#08766e}.hint{padding:13px;border-radius:10px;margin-top:12px;font-size:14px}.wide{width:100%}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:left}td,th{padding:11px;border-bottom:1px solid #dfebed}th{font-size:12px;background:#f1f6f8}td button{padding:4px 9px}#journal{margin:18px 0}#chart{max-height:355px}#error{color:#9d431c;font-size:13px}#stage:fullscreen{display:flex;flex-direction:column;justify-content:center}#stage:fullscreen svg{max-height:80vh}#report{white-space:pre-wrap}#journal h3{margin-top:20px} [hidden]{display:none!important}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:10px}.night svg{max-height:440px}#tabs button{padding:9px}#tabs{gap:0}#modes button{font-size:12px}.night .row{gap:6px}}
+@media print{header,#heading,#tabs,#work,#actions,#counter,footer,button,.no{display:none!important}#journal,#report,#graph{display:block!important;border:0;padding:0}main{width:100%}td,th{padding:5px;font-size:11px}.scroll{overflow:visible}#chart{max-height:210px}body{font-size:12px}tr,#graph{break-inside:avoid}}
+</style>
+<div id="heading" style="margin-top:22px"><div class="row"><div class="cap">9 клас · Лабораторна робота № 8</div><div id="modes"><button>Учень</button><button>Демонстрація</button><button>Дослідник</button></div></div><h1>Визначення фокусної відстані та оптичної сили збиральної лінзи</h1><p>Де поставити екран, щоб отримати чітке зображення?</p></div>
+<nav id="tabs"></nav>
+<style>
+.grid{grid-template-columns:minmax(0,1.85fr) minmax(310px,1fr)}.grid>*{min-width:0}.night .row{gap:6px}.night #flip{background:#7de3ca;color:#103b42;font-size:14px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:65vh}.night small{color:#cbe3e7}.night b{color:#86e5ce;font-size:14px}#tabs button{white-space:nowrap}.fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fields label{margin:0;font-size:13px}.fields input{width:100%;padding:8px;margin-top:4px}.fields label:last-child{grid-column:1/-1}#error{margin-top:8px;color:#954510}.good{color:#087e77!important}.grid h2{margin-top:0}.seg svg{width:54px;margin:0 auto 3px}#faces button{padding:6px 2px}summary{cursor:pointer}#report{overflow-wrap:anywhere}#stage figure{margin:0}#stage figcaption{color:#c0d6dc;font-size:12px;padding:10px 0;border-top:1px solid #315260}#table{font-variant-numeric:tabular-nums}#compare{gap:12px;display:flex;flex-wrap:wrap;margin:12px 0}#compare div{flex:1;min-width:125px;padding:12px;background:#e9f6f4;border-radius:10px}#compare small{margin-bottom:4px}#material{max-width:100%}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.night{padding:12px}.night svg{max-height:430px}}@media print{#graph{break-inside:avoid}#chart{max-height:230px}#report{white-space:pre-wrap}#journal h2{font-size:16px}td,th{padding:4px}#graphLink{display:none}}
+</style><style>
+#stage{align-self:start}#stage #run{background:#7ce5cd;color:#123c44;font-size:15px}#stage figcaption{color:#c1d8df;font-size:12px;margin-top:12px}#stage:fullscreen{overflow:auto}#stage:fullscreen svg{max-height:64vh}#stage input{width:100%;padding:0;accent-color:#7ce5cd}#stage b{font-size:14px}#stage .row{gap:6px}#rig{max-height:590px}#panel h2{margin-top:0}#panel label{font-size:14px;margin:8px 0 5px}#panel select,#panel input[type=range]{width:100%;padding:6px}#panel input[type=range]{padding:0}.bath{padding:10px 13px 7px;margin:9px 0;border-radius:12px;background:#e6f5fc;color:#18597d}.hot{background:#fff1e5;color:#974818}.bath input[type=range]{accent-color:#2282ac}.hot input[type=range]{accent-color:#c36027}.bath output{font-weight:700}.bath .row{gap:4px}.metrics{margin:10px 0}.metrics div{font-size:17px}#manual label{display:block}#manual input{padding:7px;width:100%}#manual{margin-bottom:10px}#comparison,.eq{background:#e9f6f3;border-radius:12px;padding:14px;color:#145e5a;margin:15px 0}.eq{font-size:18px;font-weight:650}li{margin-bottom:9px}#error{font-size:13px}#key{font-size:13px;font-weight:600}#chart{max-height:300px}summary{cursor:pointer}#plotPick{max-width:100%}#table{font-size:13px}td,th{padding:8px}.no{display:block}
+@media(max-width:470px){#stage .row button{font-size:12px;padding:8px}#stage #run{font-size:13px}#stage{padding:9px}.night svg{min-height:0}}@media print{#table td,#table th{font-size:9px;padding:4px}#table table{white-space:normal}.no{display:none!important}}
+</style>
+<style>
+#panel .seg button{padding:9px}#panel label{display:block}#panel .row{display:flex}#metrics b{display:block;font-size:21px;margin-top:4px}#metrics{grid-template-columns:1fr 1fr}.reference{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:8px 0}.reference span{display:flex;justify-content:space-between;background:#eef5f6;border-radius:8px;padding:7px 9px;font-size:13px}#panel input[type=text]{width:100%;padding:9px}#panel .choice{border-top:1px solid #dce8ea;margin-top:10px}#stage .row button{font-size:13px;padding:9px}#stage #run{font-size:14px}#stage .row{gap:6px}#stage:fullscreen{overflow:auto}#response{margin:8px 0}#panel .bath{padding:8px 12px}.reference b{color:#0c776f}#stage figcaption{line-height:1.5}#key{line-height:1.6}#identified{font-size:13px;margin:5px 0;color:#497080}#panel h2{font-size:18px}.titlebar{display:flex;align-items:center;justify-content:space-between;gap:5px}#showRef{font-size:12px;padding:6px 9px}
+</style>
+<style>#stage .row{flex-wrap:wrap}#panel select{width:100%;padding:9px}#panel .metrics div{font-size:14px}#rig [role=button]{cursor:pointer}#rig [role=button]:focus{outline:3px solid orange}.wire{animation:flow 1.3s linear infinite}@keyframes flow{to{stroke-dashoffset:-32}}@media(prefers-reduced-motion:reduce){.wire{animation:none}}#stage #run{padding:12px 18px}#panel .seg button{flex:1}#stage #rig{max-height:570px}#panel #hint{line-height:1.45}</style>
+<style>#stage .seg{margin:10px 0}#stage .seg button{color:#dbf0fa;font-size:15px;padding:10px}#panel .seg button{font-size:14px}#panel .wide{margin-top:10px}#stage #rig{max-height:490px}#stage small{color:#cde5ed}#panel small{display:block;line-height:1.5;color:#486977}#panel #measure b{display:block;font-size:20px;margin-top:5px}#panel h3{margin:14px 0 6px}#panel select{font-size:14px}#stage .bath{background:#214758;color:#c3e4ee}#stage .bath input{accent-color:#ffd285}#stage output{color:#ffd285}#stage .seg button.on{background:#80ebcd;color:#173947}</style>
+<style>
+#stage #rig{max-height:550px}.ion{animation:quiver .38s ease-in-out infinite alternate}.electron{animation:drift var(--period) linear infinite}@keyframes quiver{from{transform:translate(var(--dx),var(--dy))}to{transform:translate(calc(-1 * var(--dx)),calc(-1 * var(--dy)))}}@keyframes drift{to{transform:translateX(-600px)}}#rig.still *{animation-play-state:paused}#panel .bath{margin-top:14px}#panel .seg button{padding:10px 5px}#stage .seg button{font-size:14px;padding:10px 3px}#stage figcaption{font-size:13px}#measure div{padding:9px}#stage .bath input{width:100%}
+@media(prefers-reduced-motion:reduce){.ion,.electron{animation:none}}
+</style>
+<style>
+#stage .row{flex-wrap:wrap}#stage #rig{max-height:520px;touch-action:none;user-select:none}#rig [data-drag]{cursor:grab}#stage .row button{padding:9px}#panel #measure b{font-size:17px}#panel .seg button{padding:8px 3px;font-size:13px}#manual label{display:block;margin:8px 0}#panel .wide{margin-top:10px}#panel .bath{margin:6px 0;padding:8px 12px}#panel .bath label{margin:4px 0}#panel input[type=range]{width:100%}#panel .metrics div{padding:9px}#panel .metrics{margin:9px 0}#stage label{font-size:13px;color:#d3eff9}#stage input[type=checkbox]{width:auto;accent-color:#7ce5cd}#stage figcaption{font-size:13px}#panel #manual input{padding:7px}#guide{font-size:14px;color:#215567;margin:10px 0}#panel .prediction{background:#f2edff;color:#56348a}#panel .prediction input{accent-color:#794ab6}#stage .seg button{color:white}#panel small{line-height:1.5}
+</style>
+<style>#manual input[type=checkbox]{width:auto}#panel select{width:100%;padding:8px}#panel .row{gap:6px}#panel .row label{flex:1}#panel .row button{align-self:end}#panel .seg{flex-wrap:wrap}#panel .metrics b{font-size:16px}#panel .metrics div{min-width:0}#panel #error{min-height:22px}#stage svg{display:block;width:100%}#stage{align-self:start}</style>
+<style>#stage #rig{max-height:620px}#rig [data-key]{cursor:ew-resize}#panel .seg button{font-size:14px}#panel output{font-weight:bold}#panel .metrics b{display:block}#panel .metrics div{font-size:14px}#panel #hint{margin:10px 0}#panel .seg{flex-wrap:wrap}#panel .bath{margin:10px 0}#stage:fullscreen #rig{max-height:70vh}</style>
+<div id="work">
+<section class="box" hidden><h2>Три досліди з однією лінзою</h2><p>На оптичній лаві є три лінзи. Обери одну з них. Змінюючи відстань від предмета до лінзи, тричі отримай чітке зображення й визнач фокусну відстань та оптичну силу.</p><label>Моя гіпотеза<textarea id="hyp" placeholder="Що станеться із зображенням, якщо наблизити лінзу до предмета?"></textarea></label><button class="btn" onclick="go(3)">До установки →</button></section>
+<section class="box" hidden><h2>Формула тонкої лінзи</h2><p>Позначимо відстань від предмета до лінзи через d, відстань від лінзи до чіткого дійсного зображення через f, а фокусну відстань через F.</p><div class="eq">1/F = 1/d + 1/f</div><p>Предмет стоїть на нульовій поділці. Тому d дорівнює координаті лінзи, а f — різниці координат екрана та лінзи за умови, що зображення чітке.</p><div class="eq">F = df / (d + f)　·　D = 100 / F</div><p>Тут відстані задано в сантиметрах, а оптичну силу D — у діоптріях. Якщо F виражено в метрах, D = 1/F. Лінійне збільшення за модулем дорівнює |f| / d.</p><details open><summary>Коли зображення не вдається зловити на екрані?</summary><p>За d = F промені від однієї точки виходять паралельно. За d &lt; F вони розходяться, а їхні продовження перетинаються з боку предмета. Так утворюється пряме уявне зображення. За d &gt; F зображення дійсне, однак може опинитися за кінцем лави.</p></details><button onclick="go(3)">Перевірити →</button></section>
+<section class="box" hidden><h2>Оптична лава</h2><ol><li>Обери «Учень» та лінзу Б. Предмет стоїть на позначці 0 см. Установи лінзу на 45 см.</li><li>Пересувай екран до появи чіткої перевернутої стрілки. Для точного наведення використай клавіші ← і → на повзунку або кнопки кроку.</li><li>Від координати екрана відніми координату лінзи. Введи отриману відстань f та обчислене значення F з точністю до 0,1 см.</li><li>Повтори для d = 30 см і 25 см. Зістав розміри зображень та порівняй отримані значення F у «Результатах».</li><li>У режимі «Дослідник» перевір, що відбувається за d = F та d &lt; F. Поясни, чому в обох випадках екран не допомагає.</li></ol><p>Використовуємо модель тонкої лінзи і два промені від вершини стрілки. Розмиття на екрані показано умовно. Крок екрана 0,1 см, за різке приймаємо найближче доступне положення.</p><button onclick="go(3)">До установки →</button></section>
+<section class="grid"><div class="night" id="stage"><div class="row"><b id="state"></b><button onclick="reset()">↺ Спочатку</button><button onclick="expand()" aria-label="На весь екран">⛶</button></div>
+<svg id="rig" viewBox="0 0 720 526" role="img" aria-label="Оптична лава зі стрілкою, лінзою, екраном і сантиметровою шкалою"></svg>
+<div class="row"><label><input type="checkbox" id="rays" checked onchange="paint()"> Промені</label><label id="marks"><input type="checkbox" id="focus" checked onchange="paint()"> Фокуси</label></div>
+<figcaption>Потягни блакитну лінзу або білий екран. Стрілка зліва — предмет. Нижче видно екран спереду. Пунктир показує продовження променів.</figcaption></div>
+<aside class="box" id="panel"><div class="titlebar"><h2>Налаштування</h2><button onclick="go(1)">Теорія</button></div>
+<div class="seg" id="lenses"></div>
+<div class="bath hot"><label class="row" for="lens">Лінза <output id="lv"></output></label><input type="range" id="lens" min="5" max="70" step="1" oninput="change()"></div>
+<div class="bath"><label class="row" for="screenPos">Екран <output id="sv"></output></label><input type="range" id="screenPos" max="120" step="0.1" oninput="change()"></div>
+<div class="seg"><button onclick="shiftBy(-1)">−1</button><button onclick="shiftBy(-.1)">−0,1</button><button onclick="shiftBy(.1)">+0,1</button><button onclick="shiftBy(1)">+1 см</button></div>
+<div id="hint" class="hint" role="status"></div>
+<div id="research"><div class="seg"><button onclick="preset(.4)">d &lt; F</button><button onclick="preset(1)">d = F</button><button onclick="preset(1.5)">F &lt; d &lt; 2F</button><button onclick="preset(2)">d = 2F</button><button onclick="preset(3)">d &gt; 2F</button></div></div>
+<div id="measure" class="metrics"></div><button class="wide" id="autoFocus" onclick="focusScreen()">Навести різкість</button>
+<div id="manual"><label>Від лінзи до зображення f, см<input id="dist" type="text" inputmode="decimal"></label><label>Фокусна відстань F, см<input id="focal" type="text" inputmode="decimal"></label></div>
+<button class="btn wide" onclick="record()">Перевірити й записати</button><div id="error" role="status"></div><button onclick="go(4)">До графіка →</button></aside></section>
+<section class="box" hidden><h2>Порівняй вимірювання</h2><div id="comparison"></div><p>Для кожної лінзи графік і середнє обчислюються окремо. Вибери рядок під таблицею, щоб змінити серію.</p><button onclick="go(3)">← До установки</button></section>
+<section class="box" hidden><h2>Висновки</h2><label>Які F і D ти отримав? Як змінюються відстань до зображення та його розмір, коли предмет наближається до фокуса з боку d &gt; F?<textarea id="result"></textarea></label><label>Чим відрізняються випадки d = F і d &lt; F? Як крок шкали впливає на результат?<textarea id="answer"></textarea></label><button class="btn" onclick="go(6)">Сформувати звіт →</button></section>
+<section class="box" hidden><div class="row"><input id="student" placeholder="Ім’я та клас (за бажанням)"><button class="btn" onclick="print()">Друк / PDF</button></div></section></div>
+<section id="report" class="box" hidden></section>
+<section id="journal" class="box"><div class="row"><h2>Журнал вимірювань</h2><small id="counter"></small><button id="graphLink" onclick="go(4)">До графіка →</button></div><div id="table" class="scroll"></div>
+<div id="graph" hidden><h3>Відстань до зображення f залежно від d</h3><div class="no"><label>Вибраний дослід <select id="plotPick" onchange="plotReport()"></select></label></div><svg id="chart" viewBox="0 0 660 270"></svg><div id="key"></div><p id="insight"></p></div><div id="actions" class="row" style="margin-top:16px"><button onclick="csv()">Зберегти CSV</button><button onclick="if(confirm('Очистити всі вимірювання?')){rows=[];draw()}">Очистити журнал</button><button class="btn" onclick="go(5)">Висновки →</button></div></section>
+<footer>Фізична лабораторія · Дмитро Сич · Версія 0.24 · Дані залишаються у вкладці до перезавантаження.</footer></main>
+<script>
+const $=s=>document.getElementById(s),titles=['Завдання','Теорія','Обладнання','Експеримент','Результати','Висновки','Звіт'],fmt=v=>String(Math.round(v*10)/10).replace('.',',')
+function select(id,i){[...$(id).children].forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)})}
+function go(i){pause();tab=i;select('tabs',i);[...$('work').children].filter(el=>el.tagName==='SECTION').forEach((s,j)=>s.hidden=i!==j);$('journal').hidden=![3,4,6].includes(i);$('graph').hidden=i===3;$('actions').hidden=i===6;$('graphLink').hidden=i!==3;$('report').hidden=i!==6;draw();$('tabs').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
+function expand(){if(document.fullscreenElement)document.exitFullscreen();else if($('stage').requestFullscreen)$('stage').requestFullscreen().catch(()=>alert('Відкрий файл у звичайній вкладці браузера.'));else alert('Скористайся масштабуванням браузера.')}
+const line=(x,y,X,Y,c,w=1)=>`<path d="M${x} ${y}L${X} ${Y}" stroke="${c}" stroke-width="${w}"/>`,txt=(x,y,t,c='#dfefef',size=14)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="${c}" font-weight="600">${t}</text>`,rect=(x,y,w,h,c,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`
+function csv(){if(!rows.length)return alert('Журнал поки порожній.');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+data().map((r,i)=>[...r,i?'Симуляція':'Джерело'].join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='grade-9-lab-08.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+let tab=3,mode=1,rows=[],selected=0,revealed=false
+const fixed=(v,n=2)=>v.toFixed(n).replace('.',','),letters='АБВ',mint='#78edd1',blue='#8ad6ff',gold='#ffbc79'
+function pause(){dragging=false}
+$('tabs').innerHTML=titles.map((s,i)=>'<button onclick="go('+i+')">0'+(i+1)+'　'+s+'</button>').join('')
+;[...$('modes').children].forEach((b,i)=>b.onclick=()=>{if(mode!==i){mode=i;reset()}go(3)})
+function circle(x,y,r,fill,stroke,w=3){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+w+'"/>'}
+function message(s,ok=false){$('error').style.color=ok?'#087063':'#a23e23';$('error').textContent=s}
+const round=(x,n=2)=>Math.round(x*10**n+1e-8)/10**n
+let lensId=1,drag=null
+const Fs=[10,15,20],minmax=(v,a,b)=>Math.max(a,Math.min(b,v)),X=v=>54+5*v
+function model(i,d,x){
+let F=Fs[i],f=d===F?null:d*F/(d-F),s=round(x-d,1),target=f===null?null:d+f,ok=d>F&&target<=120,sharp=ok&&Math.abs(s-f)<=.050001
+return {i,name:letters[i],F,d,x,f,s,target,ok,sharp,h:s*d/x}}
+function read(){return model(lensId,+$('lens').value,+$('screenPos').value)}
+function arrow(x,y,h,c){
+let sign=Math.sign(h),k=Math.min(10,Math.abs(h)*.4)
+return line(x,y,x,y+h-sign*k*.6,c,5)+'<path d="M'+x+' '+(y+h)+'l-8 '+(-sign*k)+'h16Z" fill="'+c+'"/>'}
+function scene(r){
+let L=X(r.d),S=X(r.x),O=161,H=36,b=H*r.s/r.d,a=H*(r.s/r.F-1),blur=r.sharp?0:Math.max(1.4,Math.min(13,Math.abs(a-b)*.32)),c='#b4d9e7'
+let s='<defs><filter id="soft" x="-400%" y="-400%" width="900%" height="900%"><feGaussianBlur stdDeviation="'+blur+'"/></filter><clipPath id="bench"><rect width="720" height="296" y="5"/></clipPath><clipPath id="view"><rect x="18" y="370" width="214" height="148" rx="12"/></clipPath></defs>'
+s+='<g clip-path="url(#bench)">'+line(6,O,710,O,'#7293a3',2)
+if(mode&&$('focus').checked)for(let j of [-2,-1,1,2]){
+let x=L+5*j*r.F;if(x<16||x>700||Math.abs(x-S)<13)continue
+s+=circle(x,O,4,blue,blue,1)+txt(x,O+24,Math.abs(j)===1?'F':'2F',blue,14)}
+if($('rays').checked){
+s+=line(54,O-H,L,O-H,gold,2.5)+line(L,O-H,S,O+a,gold,2.5)+line(54,O-H,S,O+b,mint,2.5)
+if(r.d<r.F){
+let t=X(r.target),z=O+H*r.f/r.d
+s+='<g stroke-dasharray="7 5">'+line(L,O-H,t,z,gold,2)+line(L,O,t,z,mint,2)+'</g>'
+if(t>10)s+=arrow(t,O,z-O,'#deafff')}}
+s+=arrow(54,O,-H,gold)
+
+s+='</g>'+rect(28,303,654,47,'#d5e8eb',6)
+for(let j=0;j<=120;j++){let x=X(j);s+=line(x,304,x,j%10===0?324:j%5?311:317,'#315062',j%5?1:2);if(j%10===0)s+=txt(x,343,j,'#153a49',14)}
+s+=txt(701,342,'см',c,14)
+for(let [x,key,color] of [[L,'lens',blue],[S,'screenPos','#f1f4fc']]){
+let lens=key==='lens'
+s+='<g data-key="'+key+'">'+line(x,266,x,296,color,4)+rect(x-13,289,26,11,color,3)
+s+=lens?'<ellipse cx="'+x+'" cy="161" rx="14" ry="111" fill="#65c8ff" fill-opacity=".35" stroke="#8ad6ff" stroke-width="3"/>':rect(x-3,47,7,228,color,3)
+s+=rect(x-16,39,32,263,'transparent')+txt(x,lens?27:46,lens?'Лінза '+r.name:'Екран',color,16)+'</g>'}
+if(r.sharp)s+='<g clip-path="url(#bench)" pointer-events="none">'+arrow(S,O,b,'#09b498')+'</g>'
+s+=rect(18,370,214,148,'#e8f0e7',12)+'<g clip-path="url(#view)">'
+if(r.sharp)s+=arrow(125,444,Math.min(65,b*.73),'#126359')
+else s+='<g filter="url(#soft)">'+arrow(125,444,Math.min(65,b*.73),'#337775')+'</g>'
+s+='</g>'+txt(463,397,'Екран спереду · умовний масштаб',c,17)+txt(463,440,r.sharp?'Чітке зображення':r.ok?'Розмите зображення':'Немає різкого зображення',r.sharp?mint:gold,22)
+let label=r.sharp?(r.d===2*r.F?'Однакового розміру':r.d>2*r.F?'Зменшене':'Збільшене')+' · перевернуте':r.d===r.F?'Паралельні промені':r.d<r.F?'Уявне · пряме · збільшене':!r.ok?'За межами лави':r.x<r.target?'Відсунь екран праворуч →':'← Пересунь екран ліворуч'
+return s+txt(463,478,label,c,17)}
+function paint(){$('rig').innerHTML=scene(read())}
+function coord(e){let svg=$('rig'),p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return (p.matrixTransform(svg.getScreenCTM().inverse()).x-54)/5}
+$('rig').onpointerdown=e=>{let t=e.target.closest('[data-key]');if(!t)return;e.preventDefault();let key=t.dataset.key;drag={key,id:e.pointerId,offset:coord(e)-+$(key).value};$('rig').setPointerCapture(e.pointerId)}
+$('rig').onpointermove=e=>{if(!drag||drag.id!==e.pointerId)return;let k=drag.key,v=coord(e)-drag.offset;$(k).value=k==='lens'?minmax(Math.round(v),5,70):minmax(round(v,1),+$('lens').value+4,120);change()}
+$('rig').onpointerup=$('rig').onpointercancel=$('rig').onlostpointercapture=pause
+function reset(){lensId=1;$('lens').value=45;$('screenPos').min=49;$('screenPos').value=80;$('rays').checked=$('focus').checked=true;change();update()}
+function change(){
+let min=+$('lens').value+4
+$('screenPos').min=min;if(+$('screenPos').value<min)$('screenPos').value=min
+$('dist').value=$('focal').value='';message('');renderRig()}
+function shiftBy(n){$('screenPos').value=minmax(round(+$('screenPos').value+n,1),+$('lens').value+4,120);change()}
+function focusScreen(){let r=read();if(r.ok){$('screenPos').value=round(r.target,1);change()}}
+function preset(k){$('lens').value=Math.max(5,Fs[lensId]*k);change();focusScreen()}
+function draw(){renderRig();update()}
+function renderRig(){
+let r=read()
+select('modes',mode)
+$('lenses').innerHTML=Fs.map((F,i)=>'<button onclick="lensId='+i+';change()">'+letters[i]+(mode?' · '+F+' см':'')+'</button>').join('')
+select('lenses',lensId)
+$('lv').textContent=r.d+' см';$('sv').textContent=fixed(r.x,1)+' см'
+$('state').textContent='Оптична лава · 0–120 см'
+$('research').hidden=mode!==2;$('manual').hidden=mode!==0;$('marks').hidden=$('measure').hidden=$('autoFocus').hidden=!mode
+$('autoFocus').disabled=!r.ok
+$('measure').innerHTML='<div>f за моделлю<b>'+(r.f===null?'∞':fmt(r.f)+' см')+'</b></div><div>Оптична сила<b>+'+fixed(100/r.F,2)+' дптр</b></div>'
+$('hint').textContent=r.d===r.F?'Предмет у фокусі. Жодне положення екрана не дасть чіткого зображення.':r.d<r.F?'Зображення уявне. '+(r.target< -8.8?'Перетин продовжень лівіше за межу рисунка. ':'')+'Збільш d для проєкції на екран.':!r.ok?'Зображення за межами лави. Перемісти лінзу праворуч до 2F.':r.sharp?'Різкість наведено. Від координати екрана відніми координату лінзи.':(mode?'Для різкості встанови екран на '+fixed(round(r.target,1),1)+' см.':'Змінюй координату екрана. Біля різкого зображення використовуй крок 0,1 см.')
+paint()}
+function record(){
+let r=read()
+if(!r.sharp)return message('Для вимірювання потрібне чітке дійсне зображення.')
+if(!mode)for(let [id,v,tip] of [['dist',r.s,'f — різниця координат екрана й лінзи.'],['focal',r.h,'Перевір F = d · f / (d + f).']]){
+let t=$(id).value.trim().replace(',','.')
+if(!/^\d+(\.\d+)?$/.test(t)||Math.abs(+t-v)>.050001)return message(tip)}
+if(rows.some(q=>q.i===r.i&&q.d===r.d))return message('Це положення вже записано. Зміни відстань d.')
+rows.push(r);selected=rows.length-1;update();message('Записано № '+rows.length+' · D ≈ '+fixed(100/r.h,2)+' дптр',true)}
+function data(){return [['№','Лінза','d, см','Екран, см','f, см','F, см','D, дптр','|Γ|'],...rows.map((r,i)=>[i+1,r.name,r.d,fixed(r.x,1),fixed(r.s,1),fixed(r.h),fixed(100/r.h),fixed(r.s/r.d)])]}
+function series(r){return rows.filter(t=>t.i===r.i)}
+function compare(r){let a=series(r),m=a.reduce((s,t)=>s+t.h,0)/a.length;return 'Лінза '+r.name+' · дослідів — '+a.length+'. Середня F ≈ '+fixed(m)+' см. За нею D ≈ +'+fixed(100/m)+' дптр.'}
+function chart(r){
+let X=x=>55+7.8*x,Y=y=>226-1.9*y,c='#294958',s=txt(34,18,'f, см',c)+txt(630,250,'d, см',c)
+for(let x=0;x<=70;x+=10)s+=line(X(x),36,X(x),226,'#d1e0e9')+txt(X(x),248,x,c)
+for(let y=0;y<=100;y+=20)s+=line(55,Y(y),601,Y(y),'#d1e0e9')+txt(31,Y(y)+5,y,c)
+let path=''
+for(let d=r.F+.1;d<=70.001;d+=.1){let f=d*r.F/(d-r.F);if(f+d<=120.001)path+=(path?'L':'M')+X(d)+' '+Y(f)}
+s+='<path d="'+path+'" stroke="#3279a5" stroke-width="3" fill="none"/>'
+for(let t of series(r))s+=circle(X(t.d),Y(t.s),5,'#078275','white',1)
+return s+circle(X(r.d),Y(r.s),9,'none','#e78239',2)}
+function plotReport(){
+selected=Math.max(0,$('plotPick').selectedIndex);let r=rows[selected]
+$('report').textContent=['9 клас · № 8 · Збиральна лінза','Віртуальний дослід · '+$('student').value,'Гіпотеза — '+$('hyp').value,'Висновок — '+$('result').value,'Аналіз — '+$('answer').value].join('\n')
+$('chart').hidden=!r;$('chart').innerHTML=r?chart(r):''
+$('key').textContent=r?'Крива — модель вибраної лінзи. Точки — твої вимірювання. Кільце позначає вибраний дослід.':''
+$('comparison').textContent=r?compare(r):'Запиши перший дослід.'
+$('insight').textContent=r?compare(r):''}
+function update(){
+$('counter').textContent='Дослідів · '+rows.length
+$('table').innerHTML=rows.length?'<table>'+data().map((r,i)=>'<tr>'+r.map(v=>i?'<td>'+v+'</td>':'<th>'+v+'</th>').join('')+(i&&tab!==6?'<td><button aria-label="Видалити рядок" onclick="rows.splice('+(i-1)+',1);update()">×</button></td>':'')+'</tr>').join('')+'</table>':'<p>Зніми покази приладів і запиши перший дослід.</p>'
+$('plotPick').innerHTML=rows.map((r,i)=>'<option>№ '+(i+1)+' · '+r.name+' · d = '+r.d+' см'+'</option>').join('')
+$('plotPick').selectedIndex=Math.max(0,Math.min(selected,rows.length-1));plotReport()}
+$('student').oninput=plotReport;window.onbeforeprint=plotReport;reset();go(3)
+</script></html>
